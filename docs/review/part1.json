@@ -1,0 +1,412 @@
+{
+  "findings": [
+    {
+      "id": "p1a-011",
+      "severity": "blocker",
+      "issue": "Second defensible answer when the stem is read literally. The stem is 'Aboriginal and Torres Strait Islander peoples were included in official population estimates after'. Inclusion came after 1967, and 1967 is also after 'federation in 1901' (option a) and after 'the First Fleet arrived in 1788' (option b), so all three options complete the sentence truthfully. A careful learner could defend a or b, and the explanation for a ('Federation in 1901 did not bring ... into official population estimates') answers a causal question the stem never asks.",
+      "suggestedFix": "Ask for the event or year directly, so that only one option fits. For example: 'In which year did a Referendum lead to Aboriginal and Torres Strait Islander peoples being included in official population estimates?' with options '1967.' (correct), '1901.' and '1851.'. Or: 'Aboriginal and Torres Strait Islander peoples were first included in official estimates of the population' with options 'after a Referendum in 1967.' (correct), 'at federation in 1901.' and 'during the gold rush of 1851.'. Keep the same sourceQuote."
+    },
+    {
+      "id": "p1b-028",
+      "severity": "fix",
+      "issue": "The sourceQuote does not prove the keyed answer. 'It is sung on occasions of national importance, including at Australian citizenship ceremonies and major sporting events.' never names the anthem, because the name is in the preceding sentence. The question also tests the same fact as p1b-027 (the anthem's name), with the same three options ('Advance Australia Fair', 'The Southern Cross', 'Australia Day'). The planned second anthem fact, when it is sung (plan §8.Q-P1B), is not actually tested.",
+      "suggestedFix": "Re-stem it to test when the anthem is sung. For example: 'Australia's national anthem is sung' with options 'on occasions of national importance, such as citizenship ceremonies.' (correct), 'at the start of every meeting, after the Acknowledgement of Country.' and 'only on Anzac Day at the dawn service.'. Explain each wrong option from the booklet line. Alternatively, keep the question and extend the sourceQuote to the full line 192: \"'Advance Australia Fair' is Australia's national anthem. It is sung on occasions of national importance, including at Australian citizenship ceremonies and major sporting events.\" The duplication with p1b-027 would remain."
+    },
+    {
+      "id": "p1a-009",
+      "severity": "fix",
+      "issue": "The stem gives the answer away. It asks for the first large group 'from outside Europe', and both distractors are explicitly European: 'Irish free settlers.' and 'European migrants after World War II.'. Option b also contradicts the stem's own frame ('during the gold rush'). Explanation a asserts that Great Britain and Ireland 'are in Europe', which the booklet does not state. The stem is 16 words, over the 15-word guideline.",
+      "suggestedFix": "Test the fact from the other side. For example: 'Chinese people who arrived during the gold rush were' with options 'the first large group of migrants not from Europe.' (correct), 'the first free settlers to arrive in New South Wales.' (the booklet says early free settlers came from Great Britain and Ireland) and 'the first convicts transported to New South Wales.' (the convicts came on the First Fleet from Great Britain in 1788). Remove the 'are in Europe' claim from the explanations."
+    },
+    {
+      "id": "p1b-011",
+      "severity": "fix",
+      "issue": "The stem eliminates a distractor. It asks 'Which territory should they visit?', and option c 'Victoria.' is a state, as its own explanation admits. Because the booklet names only two mainland territories, the question becomes a 50/50. 'Parliament House' is also unqualified, and the NT and the states have their own parliament buildings. The booklet's 'Parliament House' is one of the 'national institutions ... located in Canberra'.",
+      "suggestedFix": "Ask about the city and name the national institution. For example: 'In which city are Parliament House and the High Court of Australia located?' with options 'Canberra.' (correct), 'Sydney.' and 'Melbourne.'. The explanations would say that Sydney is the capital of NSW and the nation's largest city, and that Melbourne is the capital of Victoria. The ACT lies between them."
+    },
+    {
+      "id": "p1b-015",
+      "severity": "fix",
+      "issue": "Option c 'The red bottom half of the flag.' is not a meaningful answer to 'what does the black top half represent?'. Its explanation is circular: 'the red half does not represent the black top half.'. That fails rule 10 (plausible distractors) and rule 15 (a specific, informative explanation).",
+      "suggestedFix": "Replace c with a booklet-confusable meaning, for example 'The earth.' (explanation: 'The red bottom half represents the earth, which has ceremonial significance; the black top half represents the Aboriginal peoples of Australia.') or 'The land.' (explanation: 'On the Torres Strait Islander Flag the green stripes represent the land; on the Aboriginal flag black represents the Aboriginal peoples.')."
+    },
+    {
+      "id": "p1b-024",
+      "severity": "fix",
+      "issue": "The stem gives the answer away. 'What is Australia's floral emblem?' tells the learner the answer is a flower, and the golden wattle is the only flower among the options. The opal (a gemstone) and the Southern Cross (stars) are eliminated by the stem.",
+      "suggestedFix": "Use flower distractors that are clearly wrong per the booklet. For example: 'The golden wattle.' (correct), 'The waratah.' and 'The rose.', with explanations such as 'The booklet names the golden wattle as Australia's floral emblem and national flower.'. Or re-stem to keep the cross-symbol confusion: 'The golden wattle is Australia's' with options 'national flower.' (correct), 'national gemstone.' and 'national anthem.'."
+    },
+    {
+      "id": "p1a-013",
+      "severity": "fix",
+      "issue": "Giveaway. The keyed option is 71 characters, against 49 and 37, and is the only one that answers 'recent migration and refugee programs'. Both distractors describe 1788 convict transportation ('To be transported as convicts...', 'To sail with the First Fleet in 1788.'), which contradicts 'recent' in the stem. This breaks rules 8 and 10.",
+      "suggestedFix": "Shorten the keyed option and use plausible distractors. For example, stem: 'Recent migration and refugee programs have brought people to Australia' with options 'from all over the world.' (correct; the quote is 'In recent years, our migration and refugee programs have brought people to Australia from all over the world.'), 'only from Great Britain and Ireland.' and 'only from Europe after World War II.'. Avoid 'only' if possible, for example 'mainly from Great Britain and Ireland.'. Alternatively, keep the reasons question with three similar-length reason lists, each wrong option clearly contradicted."
+    },
+    {
+      "id": "p1a-020",
+      "severity": "fix",
+      "issue": "Giveaway. The keyed option ('show respect for Aboriginal and Torres Strait Islander peoples.', 63 characters) is the longest, and it is the only one that is a respectful or plausible purpose. 'test the knowledge of visitors about local history.' and 'replace the national anthem at events.' are implausible fillers (rule 10).",
+      "suggestedFix": "Use purposes drawn from the booklet's own Part 1 text that a learner could confuse. For example: 'show respect for Aboriginal and Torres Strait Islander peoples.' (correct), 'remember Australians who served and died in wars.' (Anzac Day) and 'mark the anniversary of the arrival of the First Fleet.' (Australia Day), each explained from the booklet."
+    },
+    {
+      "id": "p1a-007",
+      "severity": "fix",
+      "issue": "Options are not parallel. The keyed option 'Captain Arthur Phillip.' is the only named person, and the distractors are generic descriptions ('a convict from the First Fleet.', 'an early free settler from Ireland.'), so the stem plus a capitalised name gives it away (rules 8 and 10).",
+      "suggestedFix": "Invert the question so that all options are parallel roles. For example: 'Captain Arthur Phillip was' with options 'the first Governor of the colony of New South Wales.' (correct), 'the leader of the first gold rush in Victoria.' and 'the first Governor of the colony of Victoria.'. The explanations would say the booklet names Phillip as first Governor of NSW and that the First Fleet set out under him (glossary)."
+    },
+    {
+      "id": "p1a-002",
+      "severity": "fix",
+      "issue": "Giveaway. The keyed option (66 characters) is the longest. It is the glossary definition verbatim, and it is the only option mentioning Aboriginal or Torres Strait Islander peoples. Settlers and post-war migrants are not a plausible meaning of 'Indigenous' to most learners.",
+      "suggestedFix": "Shorten the keyed option to 'Aboriginal and/or Torres Strait Islander peoples.' and use distractors of similar shape. For example: 'people born in Australia since federation.' and 'Australian citizens of any background.'. Explain each from the glossary definition. Alternatively, accept that this is a low-value item and swap it for a coverage gap such as 'oldest continuous cultures'."
+    },
+    {
+      "id": "p1a-006",
+      "severity": "fix",
+      "issue": "The keyed option is the longest (50 against 36 and 32), and both distractors are implausible fillers: 'transport convicts to Great Britain.' and 'start the gold rush in Victoria.' (rule 10). Explanation c also implies the gold rush was only in Victoria. The stem 'start the gold rush in Victoria' conflicts with the booklet's 'colonies of New South Wales and Victoria'. That conflict doesn't change the answer.",
+      "suggestedFix": "Use distractors that compete with the convict-settlement purpose. For example: 'establish a convict settlement in New South Wales.' (correct), 'bring free settlers to the colony of Victoria.' and 'bring migrants from Europe after World War II.'. Or ask a gap fact instead: 'How many ships were in the First Fleet?' with options '11.', '7.' and '6.'."
+    },
+    {
+      "id": "p1a-026",
+      "severity": "fix",
+      "issue": "Giveaway. The keyed option is the longest (55 characters), and both distractors, the First Fleet's arrival and the start of the gold rush, have nothing to do with a war-commemoration day (rule 10). 'also' in the stem has no antecedent within the question.",
+      "suggestedFix": "Re-stem without 'also' and use confusable day meanings. For example: 'On Anzac Day, Australians honour' with options 'the courage and commitment of all servicemen and women.' (correct), 'the contribution every Australian makes to the nation.' (that is Australia Day) and 'the people who founded the Commonwealth in 1901.'. Also avoid prompt overlap with official Q1 ('On Anzac Day, we remember')."
+    },
+    {
+      "id": "p1a-004",
+      "severity": "fix",
+      "issue": "Implausible distractors. 'In 1788, with the First Fleet.' and 'In 1901, with federation.' cannot be the arrival time of Australia's first inhabitants, which the stem itself implies is ancient. Nobody who has read the first line of Part 1 can get this wrong, so the question does not test the 65,000-40,000 figure (rule 10).",
+      "suggestedFix": "Use time-span distractors. For example: 'Between 65,000 and 40,000 years ago.' (correct), 'Between 6,500 and 4,000 years ago.' and 'Between 650 and 400 years ago.'. Keep the explanations tied to the archaeological-record sentence, and do not mention 'approximately 65,000 years' in the same item (§7.5)."
+    },
+    {
+      "id": "p1a-016",
+      "severity": "fix",
+      "issue": "Both distractors are absurd and contradict the stem's purpose: 'avoid contact with Australian society.' and 'keep their own language only.' A learner can answer without having read the booklet (rule 10).",
+      "suggestedFix": "Use plausible-sounding but wrong purposes. For example: 'participate in Australian society.' (correct), 'qualify to vote in federal elections.' and 'replace the other languages spoken in Australia.' The explanation for the last would say the booklet says other languages are also valued. Alternatively, make it about English's status: 'English is part of Australia's' with options 'national identity.' (correct, from 'It is part of our national identity.'), 'official religion.' and 'Constitution.'. Avoid the Part 4 English topic overlap."
+    },
+    {
+      "id": "p1a-022",
+      "severity": "fix",
+      "issue": "Both distractors ('a public holiday in only one state.', 'a public holiday held only in Canberra.') test the fact p1a-023 already tests (a public holiday in every state and territory). Both rely on the 'only' qualifier tell, and the keyed option is the longest. Meanwhile the main Australia Day fact, what it is the anniversary of, is untested anywhere in the bank.",
+      "suggestedFix": "Rework it into the 'what Australia Day marks' question. For example: 'Australia Day is the anniversary of' with options 'the arrival of the First Fleet from Great Britain in 1788.' (correct, from 'It is the anniversary of the arrival of the First Fleet from Great Britain in 1788.'), 'the federation of the colonies in 1901.' and 'the landing at Gallipoli in 1915.'. Test 'biggest annual public holiday' with a different set of distractors or drop it."
+    },
+    {
+      "id": "p1a-012",
+      "severity": "fix",
+      "issue": "Explanation a says 'so British migrants were not the only group', which implies British migrants were part of the post-war wave. The booklet says only that the wave was non-British, so the explanation is inaccurate. Option a's 'only' and option c's 'Convicts' are tells (rule 10).",
+      "suggestedFix": "Use the booklet's own contrast. For example: 'Non-British migrants, mainly from Europe.' (correct), 'Mainly British migrants, encouraged by government programs.' (the booklet links that to the first half of the 20th century) and 'Chinese gold seekers.' (the 1851 gold rush). Rewrite explanation a: 'The booklet says the post-war wave was non-British migration; programs to encourage British migrants were in the first half of the 20th century.'"
+    },
+    {
+      "id": "p1a-017",
+      "severity": "fix",
+      "issue": "The options are yes/no/no, so the lone 'Yes' with the longest text stands out. 'Is it allowed for a visitor...' is a clumsy yes/no stem (rule 7, short direct stem), and the keyed option repeats the rule verbatim ('anyone can deliver').",
+      "suggestedFix": "Use a scenario with three parallel people. For example: 'Sam, who has just moved interstate, is chairing a community meeting. What can Sam deliver at the start?' with options 'An Acknowledgement of Country.' (correct), 'A Welcome to Country.' and 'A Welcome to Country in English.'. For both wrong options, explain that a Welcome to Country, in any language, is performed by an Aboriginal or Torres Strait Islander custodian of the local region. Keep the difficulty at 3."
+    },
+    {
+      "id": "p1a-019",
+      "severity": "fix",
+      "issue": "Explanation b ('...not by the Chair') overstates the booklet. The booklet never says a Chair cannot be a custodian; it distinguishes the practices by who performs them and what they do. The real distinction is that a Welcome welcomes visitors to the custodian's land, while an Acknowledgement pays respect to Traditional Custodians. Distractor c 'An Anzac Day service.' is a filler (rule 10).",
+      "suggestedFix": "Rewrite explanation b: 'A Welcome to Country is performed by an Aboriginal or Torres Strait Islander custodian of the local region, welcoming visitors to their traditional land; paying respect to Traditional Custodians is an Acknowledgement of Country.' Replace c with a confusable term, for example 'A smoking ceremony.' (the booklet lists it as one form a Welcome to Country can take), with the explanation saying so."
+    },
+    {
+      "id": "p1b-003",
+      "severity": "fix",
+      "issue": "The stem is 18 words, over the 15-word guideline (rule 7). It reuses Uluru as the NT icon, which p1b-010 also tests and p1b-008 uses as a distractor. Uluru is the bank's only NT icon fact and is used three times, while Kata Tjuta and Kings Canyon and every other state's icons are never keyed. The question shares its topic slot (p1-states-capitals) with capitals that remain untested: Sydney, Brisbane, Adelaide and Hobart.",
+      "suggestedFix": "Make it a plain capitals question on an untested capital. For example: 'What is the capital city of Tasmania?' with options 'Hobart.' (correct, quote 'Tasmania's capital city is Hobart.'), 'Darwin.' and 'Adelaide.'. Or keep the scenario but use another icon, for example 'Ana is visiting the Barossa Valley. Which state is she in?' with options South Australia, Western Australia and Victoria."
+    },
+    {
+      "id": "p1b-010",
+      "severity": "nit",
+      "issue": "Duplicates p1b-003's underlying fact (Uluru is a Northern Territory icon), and Uluru also appears as a distractor in p1b-008. That leaves Kata Tjuta and Kings Canyon and all the state icons untested.",
+      "suggestedFix": "Key a different icon. For example: 'Which is a Northern Territory icon?' with options 'Kings Canyon.' (correct), 'The Bay of Fires.' (Tasmania) and 'The Flinders Ranges.' (South Australia)."
+    },
+    {
+      "id": "p1b-014",
+      "severity": "fix",
+      "issue": "The sourceQuote begins 'It represents our history of British settlement...'. Without the preceding sentence on the same line, which names the Union Jack, the quote does not prove what 'It' refers to. Distractor c 'The Southern Cross.' is not a meaning that could be represented, and its explanation describes position rather than meaning.",
+      "suggestedFix": "Extend the sourceQuote to the full line 141: \"The 'Union Jack', which is the flag of the United Kingdom is in the top left corner. It represents our history of British settlement and the laws and institutions we inherited as a result.\" Replace c with a meaning, for example 'Australia's national unity.' (explanation: 'The booklet says the Commonwealth Coat of Arms represents our national unity; the Union Jack represents our history of British settlement.')."
+    },
+    {
+      "id": "p1b-013",
+      "severity": "nit",
+      "issue": "The sourceQuote 'This star has seven points...' starts with a pronoun. The same line opens with 'The Commonwealth Star is under the Union Jack.', which names the star the stem asks about.",
+      "suggestedFix": "Extend the sourceQuote to the full line 142: 'The Commonwealth Star is under the Union Jack. This star has seven points, each point representing one of the six states and one point for the territories.'"
+    },
+    {
+      "id": "p1a-015",
+      "severity": "nit",
+      "issue": "The options are not parallel ('Fewer than 10.', 'More than 100.', 'Exactly 50.'), and 'Exactly' is an implausible tell. The stem 'are valued in Australia' is awkward. Note that any distractor above 100, for example 'About 1,000.', would NOT be clearly false per the booklet ('more than 100'), so don't 'fix' it that way.",
+      "suggestedFix": "Use 'More than 100.' (correct), 'About 10.' and 'About 50.'. Re-stem: 'How many distinct Aboriginal and Torres Strait Islander languages does the booklet mention?' or 'Australia has more than how many distinct Aboriginal and Torres Strait Islander languages?'."
+    },
+    {
+      "id": "p1a-010",
+      "severity": "nit",
+      "issue": "Weak distractors. 'the Commonwealth of Victoria.' is implausible, and 'the colony of New South Wales.' doesn't read as a federation name after the stem 'became a federation called'.",
+      "suggestedFix": "Use name-shaped distractors that are clearly wrong per the booklet. For example: 'the Commonwealth of Australia.' (correct), 'the Colony of Australia.' and 'the United States of Australia.', explaining that the booklet names the 1901 federation the Commonwealth of Australia."
+    },
+    {
+      "id": "p1a-014",
+      "severity": "nit",
+      "issue": "'French.' is not a booklet-confusable distractor (rule 10 prefers booklet alternatives) and is trivially wrong.",
+      "suggestedFix": "Replace 'French.' with a plausible alternative such as 'English and an Aboriginal language.', explaining that the booklet names English alone as the national language and says other languages are also valued."
+    },
+    {
+      "id": "p1a-023",
+      "severity": "nit",
+      "issue": "The keyFact narrows the booklet's 'every state and territory in Australia' to 'all six states and both mainland territories'. This is an inference the booklet does not make.",
+      "suggestedFix": "Use the booklet wording: 'Australia Day is a public holiday in every state and territory in Australia.'"
+    },
+    {
+      "id": "p1a-018",
+      "severity": "nit",
+      "issue": "The keyed option is the longest (47 against 41 and 31). 'held separately from any event.' is a weak distractor.",
+      "suggestedFix": "Replace b with a confusable placement, for example 'part of the Welcome and Housekeeping at meetings.' (the booklet says that is where an Acknowledgement of Country is usually delivered), and explain the difference."
+    },
+    {
+      "id": "p1b-027",
+      "severity": "nit",
+      "issue": "''Australia Day'' is an implausible anthem name (rule 10). 'The Southern Cross' also appears in p1b-028 with the same option set.",
+      "suggestedFix": "Use a song-shaped distractor that is clearly wrong per the booklet, for example ''Australians All'' or ''Girt by Sea''. Explain that the booklet names 'Advance Australia Fair' as the national anthem. 'Australians all let us rejoice' and 'girt by sea' are lines in it, which makes these good close distractors."
+    },
+    {
+      "id": "p1a-021",
+      "severity": "nit",
+      "issue": "The explanation for '1 January.' only repeats the right answer. Rule 15 asks for a specific explanation of why that option is tempting or wrong.",
+      "suggestedFix": "For example: '1 January is the date in 1901 when the colonies were united into a federation (Part 3); Australia Day is 26 January, the anniversary of the First Fleet's arrival in 1788.'"
+    },
+    {
+      "id": "p1a (bank)",
+      "severity": "fix",
+      "issue": "Rule 8 ('the correct one must NOT usually be the longest') is broken across the package. The keyed option is strictly the longest in 13 of 26 questions: p1a-002, -004, -005, -006, -013, -017, -018, -019, -020, -021, -022, -025 and -026. The conspicuous ones (p1a-002, -013, -020, -026) are listed separately. Several p1a distractors are recurring fillers drawn from unrelated eras (First Fleet, convicts, gold rush) that fail rule 10: p1a-004, -006, -012, -013, -016, -020 and -026.",
+      "suggestedFix": "When reworking these items, aim for the keyed option to be the longest in about one third of questions or fewer, and draw distractors from the same category as the answer (dates vs dates, purposes vs purposes, peoples vs peoples)."
+    },
+    {
+      "id": "p1b (bank)",
+      "severity": "nit",
+      "issue": "The keyed option is strictly the longest in 12 of 28 questions (p1b-001, -004, -007, -008, -011, -014, -015, -016, -019, -021, -027 and -028). Most differ by only a few characters on one-word answers, so this is only marginally above the one-third baseline. Explanations in p1b omit the 'Wrong.' prefix that p1a uses, so the two packages are inconsistent.",
+      "suggestedFix": "Rebalance when editing the items above. Pick one explanation convention (with or without the 'Wrong.' prefix) bank-wide."
+    }
+  ],
+  "coverageGaps": [
+    {
+      "fact": "Number of states and territories (six states, two mainland territories).",
+      "booklet quote": "There are six states and two mainland territories.",
+      "suggestedQuestion": "How many states are there in Australia? Options: 'Six.' (correct), 'Seven.' (the star's points), 'Eight.' (states plus mainland territories)."
+    },
+    {
+      "fact": "Sydney is the nation's largest city (only Canberra-as-capital is tested, and only by the official question).",
+      "booklet quote": "Sydney is the capital city of New South Wales and is the nation's largest city.",
+      "suggestedQuestion": "Which is Australia's largest city? Options: 'Sydney.' (correct), 'Canberra.' (the capital, not the largest), 'Melbourne.'"
+    },
+    {
+      "fact": "Capitals not keyed anywhere: Sydney (NSW), Brisbane (Qld), Adelaide (SA), Hobart (Tas).",
+      "booklet quote": "Queensland's capital city is Brisbane.",
+      "suggestedQuestion": "One question each, or rotate: 'What is the capital city of Queensland?' Options: 'Brisbane.' / 'Darwin.' / 'Adelaide.' Likewise Hobart ('Tasmania's capital city is Hobart.'), Adelaide ('Adelaide, the capital city, has many examples of fine colonial architecture.') and Sydney."
+    },
+    {
+      "fact": "Canberra as Australia's capital (covered only by official Q3; needs a distinct question).",
+      "booklet quote": "It is home to the nation's capital city, Canberra.",
+      "suggestedQuestion": "The Australian Capital Territory is home to: 'the nation's capital city, Canberra.' (correct) / 'the nation's largest city, Sydney.' / 'the Torres Strait Islands.'"
+    },
+    {
+      "fact": "What Australia Day marks: the anniversary of the First Fleet's arrival (untested; p1a-022 can be reworked).",
+      "booklet quote": "It is the anniversary of the arrival of the First Fleet from Great Britain in 1788.",
+      "suggestedQuestion": "Australia Day is the anniversary of: 'the arrival of the First Fleet in 1788.' (correct) / 'federation in 1901.' / 'the Gallipoli landing in 1915.'"
+    },
+    {
+      "fact": "Australian of the Year Awards are announced by the Prime Minister on Australia Day, in Canberra.",
+      "booklet quote": "During Australia Day celebrations, the Prime Minister announces the Australian of the Year Awards in Canberra.",
+      "suggestedQuestion": "Who announces the Australian of the Year Awards during Australia Day celebrations? 'The Prime Minister.' (correct) / 'The Governor of New South Wales.' / 'The Chief Minister of the ACT.'"
+    },
+    {
+      "fact": "Australia Day is marked by events including special citizenship ceremonies.",
+      "booklet quote": "Australia Day is marked by events across Australia, including special citizenship ceremonies.",
+      "suggestedQuestion": "Which events are held across Australia on Australia Day? 'Special citizenship ceremonies.' (correct) / 'Federal elections.' / 'Dawn services for servicemen and women.' (Anzac-style; keep the explanation booklet-only)."
+    },
+    {
+      "fact": "Where and when the ANZACs landed: Gallipoli, 25 April 1915, World War I (only mentioned in explanations).",
+      "booklet quote": "Anzac Day is named after the Australian and New Zealand Army Corps, which landed at Gallipoli in Türkiye during World War I on 25 April 1915.",
+      "suggestedQuestion": "Where did the Australian and New Zealand Army Corps land on 25 April 1915? 'Gallipoli.' (correct) / 'Sydney Cove.' / 'Bass Strait.' A second item can ask the war: 'World War I.' / 'World War II.' Avoid the ü by not writing Türkiye in your own text."
+    },
+    {
+      "fact": "What Anzac Day remembers (covered only by official Q1; needs a differently framed question).",
+      "booklet quote": "Anzac Day is a solemn day when we remember the sacrifice of all Australians who served and died in wars, conflicts and peacekeeping operations.",
+      "suggestedQuestion": "Which day is a solemn day to remember Australians who served and died in wars, conflicts and peacekeeping operations? 'Anzac Day.' (correct) / 'Australia Day.' / 'Federation Day.' (or another clearly-wrong day name; explain from the booklet)."
+    },
+    {
+      "fact": "Australia's first inhabitants have the oldest continuous cultures and traditions in the world.",
+      "booklet quote": "Australia's first inhabitants are the Aboriginal and Torres Strait Islander peoples, who have the oldest continuous cultures and traditions in the world.",
+      "suggestedQuestion": "Aboriginal and Torres Strait Islander peoples have: 'the oldest continuous cultures and traditions in the world.' (correct) / 'cultures that began with European settlement.' / 'a single shared language across Australia.' (the booklet says more than 100 distinct languages)."
+    },
+    {
+      "fact": "Who Australia's first inhabitants are.",
+      "booklet quote": "Australia's first inhabitants are the Aboriginal and Torres Strait Islander peoples, who have the oldest continuous cultures and traditions in the world.",
+      "suggestedQuestion": "Who were Australia's first inhabitants? 'Aboriginal and Torres Strait Islander peoples.' (correct) / 'Convicts on the First Fleet.' / 'Free settlers from Great Britain and Ireland.'"
+    },
+    {
+      "fact": "Where Torres Strait Islander people are from (only used as a distractor in p1a-003).",
+      "booklet quote": "Torres Strait Islander people are from islands between the northern tip of Queensland and Papua New Guinea.",
+      "suggestedQuestion": "Torres Strait Islander people are from: 'islands between the northern tip of Queensland and Papua New Guinea.' (correct) / 'mainland Australia and Tasmania.' (Aboriginal people) / 'islands in the Bass Strait.' Balance the option lengths."
+    },
+    {
+      "fact": "Aboriginal and Torres Strait Islander peoples have a deep connection with the land, expressed in stories, art and dance.",
+      "booklet quote": "They have a deep connection with the land, which is expressed in their stories, art and dance.",
+      "suggestedQuestion": "Aboriginal and Torres Strait Islander peoples' deep connection with the land is expressed in: 'their stories, art and dance.' (correct) / 'the Commonwealth Coat of Arms.' / 'the national anthem.'"
+    },
+    {
+      "fact": "The First Fleet was 11 ships (only in a keyFact and an explanation).",
+      "booklet quote": "European settlement started when the first 11 convict ships, which became known as the 'First Fleet', arrived from Great Britain on 26 January 1788.",
+      "suggestedQuestion": "How many convict ships were in the First Fleet? '11.' (correct) / '7.' / '6.' (booklet-confusable numbers from the star and the states)."
+    },
+    {
+      "fact": "The First Fleet landed at Sydney Cove (glossary only).",
+      "booklet quote": "The First Fleet landed at Sydney Cove on 26 January 1788.",
+      "suggestedQuestion": "Where did the First Fleet land on 26 January 1788? 'Sydney Cove.' (correct) / 'Port Arthur.' / 'Gallipoli.'"
+    },
+    {
+      "fact": "Why Britain transported convicts to New South Wales.",
+      "booklet quote": "At this time British laws were harsh and the jails could not hold the large number of people imprisoned for their crimes.",
+      "suggestedQuestion": "Why did the British Government transport convicts to New South Wales? 'British jails could not hold all the people imprisoned.' (correct) / 'Gold had been discovered in New South Wales.' (that was 1851) / 'Free settlers had asked for workers.'"
+    },
+    {
+      "fact": "Early free settlers came from Great Britain and Ireland, and this heritage has had a major influence (only a distractor in p1a-003/-007/-009).",
+      "booklet quote": "Early free settlers came from Great Britain and Ireland.",
+      "suggestedQuestion": "Where did Australia's early free settlers come from? 'Great Britain and Ireland.' (correct) / 'China.' (gold rush migrants) / 'New Zealand.'"
+    },
+    {
+      "fact": "During the gold rush, Australia's population more than doubled in 10 years.",
+      "booklet quote": "In 10 years, Australia's population more than doubled.",
+      "suggestedQuestion": "After the 1851 gold rush began, Australia's population in 10 years: 'more than doubled.' (correct) / 'fell by half.' / 'stayed about the same.'"
+    },
+    {
+      "fact": "Australia's population in 1901 was about four million (it did not include Aboriginal and Torres Strait Islander peoples).",
+      "booklet quote": "In 1901, Australia's population was about four million.",
+      "suggestedQuestion": "In 1901, Australia's population was about: 'four million.' (correct) / 'forty million.' / 'four hundred thousand.'"
+    },
+    {
+      "fact": "The national democratic institutions (national parliament, government, High Court) were established at federation under the new Constitution.",
+      "booklet quote": "It was at this time that our national democratic institutions, including our national parliament, government and the High Court were established under the new Australian Constitution.",
+      "suggestedQuestion": "When were Australia's national parliament, government and High Court established? 'In 1901, under the new Constitution.' (correct) / 'In 1788, with the First Fleet.' / 'In 1967, after a Referendum.'"
+    },
+    {
+      "fact": "Federation year 1901 as an answer (covered only by official Q4; p1a-010 puts 1901 in the stem).",
+      "booklet quote": "In 1901, the separate colonies were united into a federation of states called the Commonwealth of Australia.",
+      "suggestedQuestion": "In which year was the Commonwealth of Australia formed? '1901.' (correct) / '1788.' / '1851.' (booklet dates, unlike the official 1601/2001)."
+    },
+    {
+      "fact": "British migration programs in the first half of the 20th century.",
+      "booklet quote": "There were programs to actively encourage British migrants to settle here, and many did.",
+      "suggestedQuestion": "In the first half of the 20th century, there were programs to encourage migrants from: 'Britain.' (correct) / 'China.' / 'all over the world.' (that describes recent years)."
+    },
+    {
+      "fact": "Victoria is the smallest mainland state (only a distractor).",
+      "booklet quote": "Victoria is the smallest of the mainland states.",
+      "suggestedQuestion": "Which is the smallest of the mainland states? 'Victoria.' (correct) / 'Tasmania.' (smallest state, but not on the mainland) / 'South Australia.'"
+    },
+    {
+      "fact": "Tasmania is separated from the mainland by the Bass Strait.",
+      "booklet quote": "Tasmania is the smallest state, separated from the mainland by the Bass Strait.",
+      "suggestedQuestion": "Which state is separated from the mainland by the Bass Strait? 'Tasmania.' (correct) / 'Victoria.' / 'Queensland.' (the Torres Strait Islands lie north of Queensland)."
+    },
+    {
+      "fact": "The Great Barrier Reef runs along Queensland's coast; the Torres Strait Islands lie north of Queensland.",
+      "booklet quote": "The Torres Strait Islands lie to the north of the state and the world-famous Great Barrier Reef runs along its eastern coast.",
+      "suggestedQuestion": "In which state is the Great Barrier Reef? 'Queensland.' (correct) / 'Western Australia.' (Ningaloo Coast) / 'New South Wales.'"
+    },
+    {
+      "fact": "State icons never keyed: Victoria (MCG, 12 Apostles, Royal Exhibition Building), WA (Ningaloo Coast, Margaret River, Kimberley), SA (Barossa Valley, Flinders Ranges), Tasmania (Cradle Mountain, Port Arthur, Bay of Fires), NSW (Sydney Harbour Bridge).",
+      "booklet quote": "Victoria's icons include the Melbourne Cricket Ground, the 12 Apostles, and the Royal Exhibition Building.",
+      "suggestedQuestion": "Several items, for example: 'The Barossa Valley and the Flinders Ranges are icons of which state?' 'South Australia.' / 'Western Australia.' / 'Victoria.' And: 'Port Arthur and Cradle Mountain are icons of which state?' 'Tasmania.' / 'Victoria.' / 'New South Wales.'"
+    },
+    {
+      "fact": "State features: WA's desert east, agricultural south-west and mining; Victoria's gold-rush buildings; SA's wine regions and colonial architecture; Queensland's rainforests.",
+      "booklet quote": "The east of the state is mostly desert, while the south-west is a rich agricultural and wine-growing area.",
+      "suggestedQuestion": "Which state is home to many large mining projects and a rich agricultural and wine-growing south-west? 'Western Australia.' (correct) / 'Tasmania.' / 'Victoria.'"
+    },
+    {
+      "fact": "The High Court of Australia is located in Canberra (only via the reworked p1b-011).",
+      "booklet quote": "Several national institutions are located in Canberra, including Parliament House and the High Court of Australia.",
+      "suggestedQuestion": "In which city is the High Court of Australia located? 'Canberra.' (correct) / 'Sydney.' / 'Melbourne.'"
+    },
+    {
+      "fact": "Who performs a Welcome to Country (covered only by official Q5; needs a scenario framing).",
+      "booklet quote": "A Welcome to Country is a cultural practice performed by an Aboriginal or Torres Strait Islander custodian of the local region, welcoming visitors to their traditional land.",
+      "suggestedQuestion": "At a festival, an Aboriginal custodian of the local region welcomes visitors to their traditional land. What is this called? 'A Welcome to Country.' (correct) / 'An Acknowledgement of Country.' / 'A citizenship ceremony.'"
+    },
+    {
+      "fact": "Forms a Welcome to Country can take.",
+      "booklet quote": "A Welcome to Country can take place through many forms, including songs, dances, smoking ceremonies or speeches in traditional language or English.",
+      "suggestedQuestion": "A Welcome to Country can include: 'songs, dances or smoking ceremonies.' (correct) / 'singing the national anthem.' / 'raising the National Flag.' (balance the option lengths)."
+    },
+    {
+      "fact": "The traditional purpose of a Welcome to Country (a safe journey for visitors).",
+      "booklet quote": "This was traditionally performed to ensure visitors had a safe and protected journey during their time on that land.",
+      "suggestedQuestion": "Traditionally, a Welcome to Country was performed to: 'ensure visitors had a safe and protected journey.' (correct) / 'mark the start of a new year.' / 'remember those who died in wars.'"
+    },
+    {
+      "fact": "Who usually delivers an Acknowledgement of Country at meetings, and when.",
+      "booklet quote": "An Acknowledgement of Country is usually delivered as part of the Welcome and Housekeeping at meetings and events.",
+      "suggestedQuestion": "At meetings and events, an Acknowledgement of Country is generally delivered by: 'the Chair or Master of Ceremonies.' (correct, sourceQuote 'At meetings/events, this would generally be done by the Chair or Master of Ceremonies.') / 'a judge or magistrate.' / 'the Governor-General.'"
+    },
+    {
+      "fact": "The three officially recognised flags (National Flag, Aboriginal Flag, Torres Strait Islander Flag), and each state and territory has its own flag.",
+      "booklet quote": "Other flags that are officially recognised and may be flown in the community include the Australian Aboriginal Flag and the Torres Strait Islander Flag.",
+      "suggestedQuestion": "Besides the Australian National Flag, which flags are officially recognised? 'The Australian Aboriginal Flag and the Torres Strait Islander Flag.' (correct) / 'Only the flag of the United Kingdom.' / 'None; only the National Flag may be flown.' Balance the lengths."
+    },
+    {
+      "fact": "Meaning of the Commonwealth Star's points (one point for the territories).",
+      "booklet quote": "The Commonwealth Star is under the Union Jack. This star has seven points, each point representing one of the six states and one point for the territories.",
+      "suggestedQuestion": "On the Commonwealth Star, the seventh point represents: 'the territories.' (correct) / 'the federation.' / 'the Aboriginal and Torres Strait Islander peoples.'"
+    },
+    {
+      "fact": "The Southern Cross on the National Flag (a group of stars in the southern sky, on the right); the Union Jack is in the top left corner.",
+      "booklet quote": "The Southern Cross, on the right, is a group of stars that can be seen in the southern sky.",
+      "suggestedQuestion": "What is the Southern Cross on the National Flag? 'A group of stars seen in the southern sky.' (correct) / 'A symbol for all Torres Strait Islanders.' (the dancer's headdress) / 'A symbol of the six states.'"
+    },
+    {
+      "fact": "Aboriginal Flag colours (covered only by official Q2; needs a reverse framing).",
+      "booklet quote": "The Australian Aboriginal Flag is black, red and yellow.",
+      "suggestedQuestion": "Which flag is black, red and yellow? 'The Australian Aboriginal Flag.' (correct) / 'The Torres Strait Islander Flag.' / 'The Australian National Flag.'"
+    },
+    {
+      "fact": "Torres Strait Islander Flag colours.",
+      "booklet quote": "The Torres Strait Islander Flag is green, blue, black and white.",
+      "suggestedQuestion": "What are the colours of the Torres Strait Islander Flag? 'Green, blue, black and white.' (correct) / 'Black, red and yellow.' / 'Blue, white and red.'"
+    },
+    {
+      "fact": "On the Torres Strait Islander Flag, the black lines represent the people and the white dancer's headdress is a symbol for all Torres Strait Islanders.",
+      "booklet quote": "The white dancer's headdress in the centre is a symbol for all Torres Strait Islanders.",
+      "suggestedQuestion": "On the Torres Strait Islander Flag, the white dancer's headdress is: 'a symbol for all Torres Strait Islanders.' (correct) / 'a symbol of the sea.' / 'a symbol of the sun.' Add a second item for the black lines (the Torres Strait Islander people)."
+    },
+    {
+      "fact": "The points of the white star on the Torres Strait Islander Flag represent the island groups (only a distractor).",
+      "booklet quote": "The points of the white star represent the island groups in the Torres Strait, and the colour white symbolises peace.",
+      "suggestedQuestion": "On the Torres Strait Islander Flag, the points of the white star represent: 'the island groups in the Torres Strait.' (correct) / 'the six states and the territories.' (National Flag) / 'peace.'"
+    },
+    {
+      "fact": "What the Commonwealth Coat of Arms is and represents.",
+      "booklet quote": "The Commonwealth Coat of Arms is the official symbol of the Commonwealth of Australia. It represents our national unity. It identifies the authority and property of the Commonwealth of Australia.",
+      "suggestedQuestion": "What is the official symbol of the Commonwealth of Australia? 'The Commonwealth Coat of Arms.' (correct) / 'The golden wattle.' / 'The opal.' Or: 'The Commonwealth Coat of Arms represents' 'our national unity.' / 'our British heritage.' / 'the sea.'"
+    },
+    {
+      "fact": "The background of the Coat of Arms is the golden wattle.",
+      "booklet quote": "The background is the golden wattle, Australia's national flower.",
+      "suggestedQuestion": "What forms the background of the Commonwealth Coat of Arms? 'The golden wattle.' (correct) / 'The Southern Cross.' / 'The Union Jack.'"
+    },
+    {
+      "fact": "Golden wattle details: grows mainly in south-eastern Australia, golden yellow flowers in spring; each state and territory has its own floral emblem.",
+      "booklet quote": "This small tree grows mainly in south-eastern Australia. It has bright green leaves and many golden yellow flowers in spring.",
+      "suggestedQuestion": "The golden wattle grows mainly in: 'south-eastern Australia.' (correct) / 'the Northern Territory desert.' / 'Western Australia's Kimberley region.'"
+    },
+    {
+      "fact": "National colours are used on national sports teams' uniforms.",
+      "booklet quote": "The uniforms of our national sports teams are usually green and gold.",
+      "suggestedQuestion": "Australia's national sports teams usually wear: 'green and gold.' (correct) / 'blue, white and red.' / 'black, red and yellow.' Keep it distinct from p1b-025's stem."
+    },
+    {
+      "fact": "The Aboriginal legend about the opal's colours.",
+      "booklet quote": "According to Aboriginal legend, a rainbow touched the earth and created the colours of the opal.",
+      "suggestedQuestion": "According to Aboriginal legend, the colours of the opal were created by: 'a rainbow touching the earth.' (correct) / 'the golden wattle in spring.' / 'the sun touching the sea.'"
+    }
+  ]
+}

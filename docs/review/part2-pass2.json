@@ -1,0 +1,160 @@
+{
+  "findings": [
+    {
+      "id": "p2a-021",
+      "severity": "blocker",
+      "issue": "Wrong options b ('trade union membership.') and c ('political party membership.') are defensible as correct. The booklet does not present 'gender, race, disability or age' as a complete list. Part 4 says 'There are a number of laws in Australia that protect a person from being treated differently from others.', and Part 2 says every individual 'has rights and equality under Australian law' and must be treated with dignity and respect regardless of their 'politics'. Joining a party or trade union is also a protected freedom of association. The wrong-option explanations can only say 'not listed', which is the problem the first pass raised. Its suggested distractors brought the problem back, so that suggestion is overruled here.",
+      "suggestedFix": "Stop asking which grounds the laws cover; any distractor ground is open to dispute. Replace with another fact on the same line of the section: 'Equal opportunity in Australian society is often called' -> 'a 'fair go'.' / 'mateship.' / 'the Rule of Law.' Quote: 'Australians value equal opportunity in our society; what is often called a 'fair go'.' (section Equality of opportunity and a 'fair go'). Wrong-option explanations: the glossary defines mateship as 'helping and receiving help from others, especially in difficult times'; the Rule of Law means 'no person, group or religious rule is above the law'. Alternatively, delete the question: p2-equality keeps 3."
+    },
+    {
+      "id": "p2a-031",
+      "severity": "blocker",
+      "issue": "Wrong option c, 'organisations that the government runs.', is literally true after the stem 'In Australia, people are free to join'. Government-run organisations are legal, and people are free to join them. The explanation argues against a limit ('It does not limit them to government organisations') that the option text never states, because it lacks 'only'.",
+      "suggestedFix": "Change c to 'only groups that support the government.' Explanation: 'The booklet says people are free to join any legal organisation, such as a political party, trade union, religious, cultural or social group, and people can criticise the government.'"
+    },
+    {
+      "id": "p2a-027",
+      "severity": "blocker",
+      "issue": "Two problems. (1) Wrong option c, 'Speak about topics that the government approves.', is literally true: freedom of speech does allow that, because the option lacks 'only'. (2) The question is a light rewording of official off-07 ('Australians believe in freedom of speech. This means' -> 'people can say what they think about politics.'), with the same fact and angle. That breaks \u00a77.2 rule 11.",
+      "suggestedFix": "Replace with a different fact from the same section: 'Under freedom of speech, people who disagree with a law can' -> 'campaign to change it.' / 'ignore it until it is changed.' / 'stop others from supporting it.' Quote: 'For example, people can criticise the government, protest peacefully against government decisions and campaign to change laws, so long as at all times they are still obeying Australian laws.' For b, explain that people must still obey Australian laws at all times. For c, quote 'We must also respect other people's freedom of speech and freedom of expression.'"
+    },
+    {
+      "id": "p2a-006",
+      "severity": "blocker",
+      "issue": "Wrong option c, 'obey the laws they personally agree with.', is literally true after the stem 'people in positions of power must'. They must obey those laws, as well as all others. The explanation adds 'not only the laws they agree with', but the option has no 'only'. This is the same dropped-'only' defect as p2a-031 and p2a-027.",
+      "suggestedFix": "Change c to 'obey only the laws they personally agree with.' Keep the explanation as it is."
+    },
+    {
+      "id": "p2a-002",
+      "severity": "fix",
+      "issue": "Both distractors end with ', not the people.', so they tell the learner that 'the people' is the answer being argued over. The key is also the longest option (51 characters against 36 and 35). The explanation for a ('not only to their party leaders') implies that representatives partly answer to party leaders, which the booklet never says.",
+      "suggestedFix": "Options: 'the people, through elections.' / 'the King, through the Governor-General.' / 'the High Court, through its rulings.' For b, quote 'The King does not have a day-to-day role in government.' For c, explain that the High Court applies and interprets the laws, while the booklet says representatives must answer to the people, through elections."
+    },
+    {
+      "id": "p2a-005",
+      "severity": "fix",
+      "issue": "Distractors a ('above Australian law when they conflict with it.') and b ('exempt from the Rule of Law.') make the same claim: religious rules beat the law. So the key is the only option left that differs. The tested idea, and the explanation for a, also duplicate p2a-018 ('If an Australian law conflicts with a religious practice, which prevails?').",
+      "suggestedFix": "Keep the stem and the key. Replace a with 'binding on people who do not follow that religion.', using the quote 'People in Australia are free to follow any religion they choose. They may also not choose to follow a religion.' Replace b with 'above the law for religious leaders.', using the quote 'This includes government, community and religious leaders, as well as business people and the police.' Do not cite the 'Australian law prevails' sentence, which p2a-018 already tests."
+    },
+    {
+      "id": "p2a-012",
+      "severity": "fix",
+      "issue": "The key is the longest option (56 characters against 40 and 35), and it repeats the stem's 'freedom of speech'. Neither distractor makes sense after the stem's 'must also', so both are absurd: 'silence people whose views they dislike.' and 'limit freedom of expression to art.'",
+      "suggestedFix": "Stem: 'While speaking their own minds, Australians must also'. Options: 'respect other people's freedom of speech.' / 'get approval before criticising the government.' / 'avoid political discussion in public places.' Explanations: for b, the booklet says people can criticise the government. For c, quote 'People are free to meet in public or private places for social or political discussion.'"
+    },
+    {
+      "id": "p2a-014",
+      "severity": "fix",
+      "issue": "Distractor b, 'be forced to join any organisation.', describes a 'right to be forced', which contradicts itself. Distractor c's 'government-run organisations' repeats p2a-031. The key's 'associations' echoes the stem's 'Freedom of association', so only the key matches the stem's wording.",
+      "suggestedFix": "Use other freedoms as booklet-confusable distractors: 'form and join groups to pursue common goals.' / 'vote in elections and referendums.' / 'express views through art and music.' For b: voting is a citizen's responsibility and privilege, not freedom of association. For c: that is freedom of expression, which 'means people can express their views, including through art, film, music and literature.'"
+    },
+    {
+      "id": "p2a-015",
+      "severity": "fix",
+      "issue": "Distractors b ('must join a political party.') and c ('can be forced to join a trade union.') make the same claim, that membership is compulsory, so there is in effect only one distractor. p2a-014 b also tests the same 'cannot be forced' fact.",
+      "suggestedFix": "Make it a scenario (difficulty 3): 'Tom's co-workers want him to join their trade union, but he does not want to. Under freedom of association, Tom' -> 'can decide not to join.' / 'must join, because the union is a legal organisation.' / 'can join only with his employer's approval.' Keep the quote 'People can also decide not to join, and cannot be forced into doing so.' For c, the booklet says people are free to join any legal organisation."
+    },
+    {
+      "id": "p2a-016",
+      "severity": "fix",
+      "issue": "The first-pass finding is only half resolved. Distractor c, 'violent or damaging to property.', is still absurd after the stem 'such gatherings must be', and it is the plain opposite of the key. The first pass suggested 'held only in private places.', but that was not applied.",
+      "suggestedFix": "Replace c with 'held only in private places.' Explanation: 'The booklet says people are free to meet in public or private places for social or political discussion, and Australians can gather with others to protest.'"
+    },
+    {
+      "id": "p2a-029",
+      "severity": "fix",
+      "issue": "Reverse-direction giveaway. The key, 'Judaeo-Christian.' (17 characters), is the only option that names a heritage. The distractors, 'based on one official religion.' and 'without any religious influence.', are vague descriptions that do not fit the stem as a heritage, so a test-wise learner picks the key.",
+      "suggestedFix": "Stem: 'Australia's religious heritage is'. Options: 'Judaeo-Christian.' / 'Buddhist.' / 'Hindu.' Explanations for b and c: 'The booklet says Australia has a Judaeo-Christian heritage, although there are people in Australia from all the large religions.'"
+    },
+    {
+      "id": "p2a-030",
+      "severity": "fix",
+      "issue": "It tests the same fact from the same angle as p2a-004. p2a-030 asks 'every individual' -> 'has rights and equality under Australian law.', and p2a-004 asks 'In Australia, all people are' -> 'equal under the law.' Distractors b and c ('has rights that depend on their wealth or family.' / '...on their culture.') also make the same claim.",
+      "suggestedFix": "Delete it (p2-living-peacefully keeps 4). Or test the line's other, untested sentence as a scenario, with the quote 'All Australians are expected to treat each other with dignity and respect, regardless of their race, country of origin, gender, sexual orientation, marital status, age, disability, heritage, culture, politics, wealth or religion.' Give it two distinct, booklet-contradicted distractors."
+    },
+    {
+      "id": "p2a-032",
+      "severity": "fix",
+      "issue": "It tests the same fact from the same angle as p2a-006: 'Under the Rule of Law, [a group] must' -> 'obey Australia's laws.' Both have the same key, and p4a-005 tests it again. Its sourceQuote, 'This includes government, community and religious leaders, as well as business people and the police.', does not prove the key on its own, because 'This' refers back to the previous sentence.",
+      "suggestedFix": "Delete it (p2-rule-of-law keeps 3). If it is kept, give it a clearly different angle and extend the quote within the same line to 'Everyone, including people who hold positions of power in the Australian community, must obey Australia's laws. This includes government, community and religious leaders, as well as business people and the police.'"
+    },
+    {
+      "id": "p2b-006",
+      "severity": "fix",
+      "issue": "Distractor c, 'compulsory only in local government elections.', does not make sense after the stem 'Voting in federal and state or territory elections is'. It is also a worse version of p2b-007, which tests the federal, state and local contrast properly. The first-pass nit for this question was replaced with a self-contradictory option.",
+      "suggestedFix": "Replace c with 'compulsory only for people born in Australia.' Explanation: 'The booklet says voting is a responsibility for Australian citizens aged 18 years or over, and is compulsory in federal and state or territory elections.' Alternatively, delete the question (p2-voting-duty keeps 4, and off-09 covers the same fact)."
+    },
+    {
+      "id": "p2b-011",
+      "severity": "fix",
+      "issue": "The first-pass finding is not resolved. The key was lengthened to 72 characters and is still the longest option (the others are 43 and 60). It is also the exact opposite of c ('listens to the evidence' against 'without listening to the evidence'). An opposite pair gives the answer away.",
+      "suggestedFix": "Apply the first-pass options: 'decides if a person is guilty or not guilty.' / 'makes the laws that the courts must follow.' / 'decides the case without hearing evidence.' Keep 'guilty or not guilty' in every explanation."
+    },
+    {
+      "id": "p2b-014",
+      "severity": "fix",
+      "issue": "Both distractors contain 'only', and the key is the only unqualified option. It is also the longest (41 characters against 26 and 32). The explanation for c says citizens cannot seek election 'at local council level'. The booklet says nothing about councils, and the first pass warned against council-level claims on p2b-015.",
+      "suggestedFix": "Options: 'at the federal, state or territory level.' / 'at the federal level, but not state level.' / 'at the state level, but not federal level.' All three are about 41 characters. Explain both wrong options with the full quote, and make no claim about local councils."
+    },
+    {
+      "id": "p2b-017",
+      "severity": "fix",
+      "issue": "The explanation for b says 'so a visa is not always needed'. That implies a visa is sometimes needed, which contradicts the key and the booklet.",
+      "suggestedFix": "Reword: 'The booklet says Australian citizens are free to return to Australia without the need for a visa, so no visa is needed.'"
+    },
+    {
+      "id": "p2b-025",
+      "severity": "fix",
+      "issue": "Distractor c, 'run by religious leaders.', is absurd. It is also one more use of the 'religious leader' crutch that recurs across Part 2 distractors (p2a-003, p2a-007, p2a-016, p2b-002). Its explanation can only argue indirectly.",
+      "suggestedFix": "Replace c with 'controlled by the government.' Explanation: 'Jury service helps to ensure that the court system is open and fair, and the booklet says courts and judges are independent of parliament and government.' Quote for the explanation: 'Courts and judges are independent of parliament and government.'"
+    },
+    {
+      "id": "p2b-026",
+      "severity": "fix",
+      "issue": "Both distractors carry padding: 'Australian Defence Force (the Army, Navy and Air Force).' at 56 characters and 'local council, which also collects taxes.' at 41. The key, 'Australian Public Service.' (26), is the only bare name. b's 'which also collects taxes' also gives away the answer to p2b-033.",
+      "suggestedFix": "Options: 'Australian Public Service.' / 'Australian Defence Force.' / 'local government.' Explanation for c: 'Services Australia and the ATO are Australian Government agencies, and the booklet names them as jobs in the Australian Public Service.'"
+    },
+    {
+      "id": "p2b-027",
+      "severity": "fix",
+      "issue": "The sourceQuote, 'Australian citizens who are aged 18 years or over', is a fragment that never mentions seeking election, so it does not prove the key.",
+      "suggestedFix": "Use the full sentence: 'Australian citizens who are aged 18 years or over, and who are not dual citizens, can seek election to parliament at the federal, state or territory level.'"
+    },
+    {
+      "id": "p2b-029",
+      "severity": "fix",
+      "issue": "Both distractors are absurd. b ('a dual citizen without applying.') contradicts the stem's 'can apply'. c ('a citizen by seeking election to parliament.') makes no sense. The key is the only coherent completion.",
+      "suggestedFix": "Stem: 'For their child born overseas, Australian citizens can' -> 'apply for citizenship by descent.' / 'enrol the child on the electoral roll.' / 'get the child a passport without citizenship.' For b: voting is a responsibility for Australian citizens aged 18 years or over. For c: the booklet presents applying for an Australian passport as a privilege of citizenship."
+    },
+    {
+      "id": "p2b-031",
+      "severity": "fix",
+      "issue": "The stem ends with 'an Australian', and options b and c begin with 'Australian', so they read 'an Australian Australian Electoral Commission office'. Only the key reads correctly. The stem's 'Consular' also points to the key's 'consulate'.",
+      "suggestedFix": "Stem: 'While overseas, Australian citizens can ask for help at an Australian' -> 'embassy, high commission or consulate.' / 'Electoral Commission office.' / 'Taxation Office branch.'"
+    },
+    {
+      "id": "p2b-032",
+      "severity": "fix",
+      "issue": "The key, 'Government-funded healthcare and education.', says it is government-funded, so it answers 'paid for by taxes?' by itself. Both distractors start with the opposite marker ('Private...', 'Membership fees...').",
+      "suggestedFix": "Drop the qualifier: 'Healthcare and education.' / 'Private religious ceremonies.' / 'Political party membership fees.' Or use the booklet's other listed items as the key ('Defence, roads and railways.')."
+    },
+    {
+      "id": "p2b-033",
+      "severity": "fix",
+      "issue": "The stem's plural 'which bodies' fits only the key, which names two kinds of body. Both distractors name a single organisation and are padded with a 'which...' clause (76 and 63 characters), so the key stands out.",
+      "suggestedFix": "Options: 'State and territory governments and local councils.' / 'Political parties and trade unions.' / 'Courts and the Australian Electoral Commission.' The explanations should quote 'State and territory governments and local councils also collect taxes to pay for services.'"
+    },
+    {
+      "id": "p2b-034",
+      "severity": "fix",
+      "issue": "It tests the same fact from the same angle as p2b-021: p2b-021 asks which agency collects tax (the ATO), and p2b-034 says the ATO manages the tax system. In both, the stem gives the answer away through the name 'Taxation Office'.",
+      "suggestedFix": "Re-angle to superannuation, which no other question tests and whose answer the name does not give away: 'Which Australian Government agency manages the superannuation system?' -> 'The Australian Taxation Office.' / 'Services Australia.' / 'The Australian Electoral Commission.' Keep the glossary quote. For b: Services Australia delivers health, social and welfare payments through Medicare, Centrelink, and Child Support."
+    },
+    {
+      "id": "p2b-036",
+      "severity": "fix",
+      "issue": "Both distractors, 'stay out of political life.' and 'avoid joining community organisations.', are plain opposites of the examples in the quoted paragraph. The question tests nothing.",
+      "suggestedFix": "Use plausible-sounding but booklet-contradicted options: 'actively participate in society.' / 'leave community work to the government.' / 'leave political life to politicians.' Explain each with the booklet's examples: volunteer to do social and community work, and actively participate in political life."
+    }
+  ]
+}

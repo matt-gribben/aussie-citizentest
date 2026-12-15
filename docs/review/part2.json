@@ -1,0 +1,370 @@
+{
+  "findings": [
+    {
+      "id": "p2a-004",
+      "severity": "blocker",
+      "issue": "Distractor c, 'exempt from laws based on religion.', can be read two ways. The intended reading is 'exempt from the law because of their religion', which is false. The other reading is 'exempt from religion-based laws'. Under the stem 'Under Australian law, all Australians are', that reading is defensible: Part 4 says 'Religious laws have no legal status in Australia', so no one is legally bound by religious laws. On that reading, c is a second defensible answer. The blocker rests on this ambiguous wording, not on a wrong key. Minor point: the stem's 'Under Australian law' echoes the correct option 'equal under the law'.",
+      "suggestedFix": "Make c unambiguous, e.g. 'excused from the law because of their religion.' with the explanation: 'The booklet says no person, group or religious rule is above the law, so religion does not excuse anyone from Australian law.' Consider rewording the stem to 'In Australia, all people are' so that it does not echo the answer."
+    },
+    {
+      "id": "p2b-015",
+      "severity": "fix",
+      "issue": "The explanation for c overreaches: it says 'dual citizens cannot seek election at all'. The booklet only says that citizens 'who are not dual citizens, can seek election to parliament at the federal, state or territory level'. It is silent on local council elections, so 'at all' goes beyond the text. The option itself is still wrong, because a council is not a parliament and the stem asks about parliament. But a council-level distractor invites a booklet-silent claim.",
+      "suggestedFix": "Replace c with 'Yes, but only at the state or territory level.' Explanation: 'The booklet says only citizens who are not dual citizens can seek election to parliament at the federal, state or territory level, so a dual citizen cannot seek election to a state or territory parliament either.' Never claim that dual citizens cannot seek election 'at all'."
+    },
+    {
+      "id": "p2a-001",
+      "severity": "fix",
+      "issue": "The distractors overlap: 'the Prime Minister alone.' is a subset of 'any one official alone.'. Both carry the qualifier 'alone', which marks them as wrong, so the question can be answered without reading the booklet.",
+      "suggestedFix": "Use parallel, booklet-confusable distractors, e.g. 'the High Court of Australia.' (explanation: the High Court has the power to apply and interpret the laws, but the booklet says the power of the government comes from the Australian people, who vote for representatives) and 'the Governor-General.' (explanation: the booklet says the power of the government comes from the Australian people, because citizens vote for people to represent them in parliament)."
+    },
+    {
+      "id": "p2a-003",
+      "severity": "fix",
+      "issue": "The correct option is the verbatim glossary definition and is 1.5 times as long as the longest distractor, which gives it away. The stem 'In the glossary, democracy means' is not how the real test asks.",
+      "suggestedFix": "Stem: 'Democracy means government by'. Options: 'the people through elected representatives.' / 'leaders chosen by religious groups.' / 'one leader who is never elected.' Keep explanations tied to the glossary definition."
+    },
+    {
+      "id": "p2a-007",
+      "severity": "fix",
+      "issue": "The correct option copies the booklet's three-part phrase and is 1.7 times as long as the longest distractor. Distractor c uses the qualifier 'alone' again. This is a length giveaway.",
+      "suggestedFix": "Shorten and balance the options, e.g. 'discussion and peaceful persuasion.' / 'force, when talking does not work.' / 'the rulings of religious leaders.' Give each wrong option its own explanation. For b: Australians reject violence as a way to change a person's mind or the law. For c: no religious rule is above the law, and change comes through the democratic process."
+    },
+    {
+      "id": "p2a-008",
+      "severity": "fix",
+      "issue": "The wrong-option explanations are generic restatements of the rule. They do not answer the specific idea in each option: b, accepting violence 'when the law is unfair', and c, accepting it 'when someone refuses to listen'.",
+      "suggestedFix": "b: 'Even when people think a law is unfair, the booklet says they can campaign to change laws, and that change should occur through discussion, peaceful persuasion and the democratic process, not violence.' c: 'Even if someone refuses to listen, the booklet says Australians reject violence as a way to change a person's mind.'"
+    },
+    {
+      "id": "p2a-011",
+      "severity": "fix",
+      "issue": "Giveaway: both distractors contain 'only' ('meet only in government buildings.' and 'meet only when the government approves.'), and the correct option is the only unqualified one. It is also 1.74 times as long as the longest distractor.",
+      "suggestedFix": "Make the distractors parallel and unqualified. Stem: 'Under freedom of expression, people are free to meet in public or private places for' with the options 'social or political discussion.' / 'planning to damage property.' / 'organising violent protests.' Or keep the stem and use 'meet in public or private places to discuss politics.' / 'meet in groups that plan to injure people.' / 'meet in places where they damage property.' (gatherings must not injure any person or damage property). Avoid 'only' in any option."
+    },
+    {
+      "id": "p2a-013",
+      "severity": "fix",
+      "issue": "Breaks \u00a77.2 rule 11. This is a light rewording of official question off-16 ('Freedom of speech' with the answer 'underpins Australia's democratic system.'), with the same answer and the same quote. Distractor b, 'replaces our entire democratic system.', is implausible.",
+      "suggestedFix": "Replace it with a different fact from the same section, which also fills a coverage gap: 'Freedom of expression means people can express their views through' with the options 'art, film, music and literature.' / 'violence against people they disagree with.' / 'breaking laws they think are unfair.' Quote: 'Freedom of expression means people can express their views, including through art, film, music and literature.'"
+    },
+    {
+      "id": "p2a-016",
+      "severity": "fix",
+      "issue": "The distractors 'violent.' and 'unlawful.' are implausible, because no reader would pick them (\u00a77.2 rule 10). The question tests almost nothing.",
+      "suggestedFix": "Use booklet-confusable distractors, e.g. 'peaceful.' / 'held only in private places.' (the booklet says people are free to meet in public or private places, and Australians can gather to protest) / 'approved by a religious leader.' (no religious rule is above the law, and the only requirement stated is to obey the laws: be peaceful and do not injure anyone or damage property)."
+    },
+    {
+      "id": "p2a-021",
+      "severity": "fix",
+      "issue": "The distractors 'height, hair colour or accent.' and 'favourite sport or weekend hobby.' are implausible (rule 10), and their explanations can only say 'not listed', not that the booklet contradicts them. 'Accent' also brushes against Part 4's 'national or ethnic origin' ('There are a number of laws in Australia that protect a person from being treated differently from others.').",
+      "suggestedFix": "Keep the stem and correct option, and replace the distractors with booklet-confusable lists that the booklet shows are not grounds the laws cover. For example: 'whether they have joined a trade union.' (people can decide not to join, and cannot be forced into doing so) and 'whether they vote in local council elections.' (voting may not be compulsory in local government elections in some states). Alternatively, switch to a gender question: 'It is against the law to discriminate against a person because of their' -> 'gender.' / 'choice not to join a political party.' / 'choice not to follow a religion.' with the quote 'Men and women have equal rights in Australia. It is against the law to discriminate against a person because of their gender.'"
+    },
+    {
+      "id": "p2a-022",
+      "severity": "fix",
+      "issue": "Distractors b ('formal class distinctions based on wealth.') and c ('formal class distinctions based on background.') are near-duplicates. The correct option is the only one that begins with 'no', so it stands out as the answer.",
+      "suggestedFix": "Ask: 'A 'fair go' aims to ensure Australian society has no' with the options 'formal class distinctions.' / 'compulsory voting.' / 'freedom of association.' Or: 'What does the 'fair go' aim to remove from Australian society?' with the options 'Formal class distinctions.' / 'Compulsory voting.' / 'Freedom of religion.' The booklet shows both distractors are valued or required."
+    },
+    {
+      "id": "p2b-002",
+      "severity": "fix",
+      "issue": "Distractor b, 'To decide which citizens are allowed to vote.', is not contradicted by the booklet. Laws do set who must enrol (Part 3: 'citizens aged 18 years or over must enrol to vote'), and the option's explanation even admits 'The booklet does not say...'. The explanation for c is a non-sequitur: the Constitution being changeable by referendum does not show that laws do not replace it. The correct option is 1.6 times as long as the longest distractor.",
+      "suggestedFix": "Options: 'To keep society orderly, free and safe.' / 'To stop people criticising the government.' (the booklet says people can criticise the government) / 'To give religious rules the force of law.' (no religious rule is above the law; Australian law prevails over religious practice)."
+    },
+    {
+      "id": "p2b-003",
+      "severity": "fix",
+      "issue": "Distractors b ('Ignore the law, because citizens may choose which laws to obey.') and c ('Obey the law only if Kiran agrees with it.') say the same thing, so there is effectively one distractor.",
+      "suggestedFix": "Keep the stem, the correct option, the quote and the topic. Replace c with something distinct, e.g. 'Break it as a protest, as long as no one is hurt.' Explanation: the booklet says all Australian citizens must obey the laws, and people may campaign to change laws only 'so long as at all times they are still obeying Australian laws'. Or use 'Ask a religious leader to excuse Kiran from it.' (no religious rule is above the law)."
+    },
+    {
+      "id": "p2b-007",
+      "severity": "fix",
+      "issue": "Distractors b ('is compulsory in every state.') and c ('is always compulsory, as in federal elections.') are the same claim. The correct option is the only hedged one ('may not be ... in some states'), so its qualification gives it away.",
+      "suggestedFix": "Reframe: 'In some states, voting may not be compulsory in' with the options 'local government elections.' / 'federal elections.' / 'state elections.' Both distractors are directly contradicted by 'Voting is compulsory in federal and state or territory elections.'"
+    },
+    {
+      "id": "p2b-008",
+      "severity": "fix",
+      "issue": "Distractors b ('It means citizens do not have to obey the laws of Australia.') and c ('It means citizens can skip jury service.') are implausible (rule 10).",
+      "suggestedFix": "Use plausible but wrong reasons, e.g. 'It replaces the need to pay tax.' (paying tax is required by law) and 'It decides who must serve in the Defence Force.' (service in the ADF is voluntary)."
+    },
+    {
+      "id": "p2b-011",
+      "severity": "fix",
+      "issue": "The explanation for b says the jury 'decides guilt or innocence'. The booklet says 'guilty or not guilty', and 'not guilty' is not the same as 'innocent'. The correct option is 1.67 times as long as the longest distractor. Distractor c ('decides how much tax each citizen must pay.') is implausible.",
+      "suggestedFix": "Options: 'decides if a person is guilty or not guilty.' / 'makes new laws for the court to follow.' / 'decides the case without hearing evidence.' (it listens to the evidence). Use 'guilty or not guilty' in every explanation."
+    },
+    {
+      "id": "p2b-013",
+      "severity": "fix",
+      "issue": "The sourceQuote ('Australian citizens also have the right to apply for a job in the Australian Defence Force...') says 'right', not 'privilege', so on its own it does not prove the stem's 'privilege of Australian citizenship'. The correct option's explanation repeats 'the right to apply'.",
+      "suggestedFix": "Quote the privileges list item 'apply for a job in the Australian Public Service or in the Australian Defence Force' with sourceContext 'As an Australian citizen you can:' and section 'Privileges-what Australia will give you'. Explanation: 'Correct. The booklet lists applying for a job in the Australian Defence Force as a privilege of Australian citizenship.'"
+    },
+    {
+      "id": "p2b-022",
+      "severity": "fix",
+      "issue": "The correct option is the verbatim glossary definition, 110 characters long against 50 for the longest distractor (2.2 times). That is the most conspicuous length giveaway in Part 2. The stem 'In the glossary, social security means' is not how the real test asks.",
+      "suggestedFix": "Stem: 'Social security means government'. Options: 'pensions or benefits for people in need.' / 'taxes on goods and services.' / 'payments to people who serve on a jury.' Keep the explanations tied to the glossary definition."
+    },
+    {
+      "id": "p2a-002",
+      "severity": "nit",
+      "issue": "The stem's 'Through elections' makes distractor b ('no one, once they are elected.') self-contradictory, so it is easy to eliminate.",
+      "suggestedFix": "Replace b with 'the Prime Minister only.' and keep c ('only their party leaders.'), or drop 'Through elections' from the stem: 'Representatives in parliament must answer to'."
+    },
+    {
+      "id": "p2a-006",
+      "severity": "nit",
+      "issue": "Labelled difficulty 3 ('applying a rule to a scenario') but it is plain recall. Distractor c ('make their own religious rules instead.') reads oddly.",
+      "suggestedFix": "Set difficulty 1 or 2. Replace c with something booklet-confusable, e.g. 'obey only the laws they helped to make.'"
+    },
+    {
+      "id": "p2a-009",
+      "severity": "nit",
+      "issue": "The stem 'In the glossary, civil unrest means' is not how the real test asks (the same applies to p2a-003, p2b-016 and p2b-022).",
+      "suggestedFix": "Use 'Civil unrest means' or 'What is civil unrest?'."
+    },
+    {
+      "id": "p2a-018",
+      "severity": "nit",
+      "issue": "Labelled difficulty 3, but it is direct recall of one sentence.",
+      "suggestedFix": "Set difficulty 1 or 2, or turn it into a real application question."
+    },
+    {
+      "id": "p2a-020",
+      "severity": "nit",
+      "issue": "Distractors b ('their wealth or family background.') and c ('their family's social class.') overlap heavily.",
+      "suggestedFix": "Replace c with something distinct, e.g. 'the religion they follow.' (the government and the law treat all citizens equally, whatever their religion or beliefs)."
+    },
+    {
+      "id": "p2b-006",
+      "severity": "nit",
+      "issue": "Distractor c ('compulsory only for public servants.') is weak. The fact is also tested by official off-09 (from a different angle, so this is allowed).",
+      "suggestedFix": "Replace c with 'compulsory only in referendums.' (the booklet says voting is compulsory in federal and state or territory elections)."
+    },
+    {
+      "id": "p2b-012",
+      "severity": "nit",
+      "issue": "Distractor c ('Only members of parliament.') is implausible, and its explanation just repeats the rule without saying why MPs are wrong.",
+      "suggestedFix": "Use 'Any Australian citizen, even if not enrolled to vote.' with the explanation that the booklet says citizens who are on the electoral roll can be called."
+    },
+    {
+      "id": "p2b-016",
+      "severity": "nit",
+      "issue": "The stem is 'In the glossary, ...'. Distractor c ('a national police force run by the states.') contradicts itself.",
+      "suggestedFix": "Stem: 'The Australian Public Service is made up of'. Replace c with 'the Army, Navy and Air Force.' (that is the Australian Defence Force, which the booklet lists separately from the Australian Public Service)."
+    },
+    {
+      "id": "p2b-018",
+      "severity": "nit",
+      "issue": "Distractor a ('only when there is no emergency.') reads awkwardly and is not plausible.",
+      "suggestedFix": "Use 'only if they hold a dual citizenship.' or 'only to report a crime.' Explain using 'in times of need ... emergencies such as civil unrest and natural disasters'."
+    },
+    {
+      "id": "p2b-019",
+      "severity": "nit",
+      "issue": "Distractors a ('Obey only the laws of Australia.') and c ('Ignore local laws, because she is an Australian citizen.') both mean 'do not obey local laws'.",
+      "suggestedFix": "Replace c with 'Ask the Australian embassy to excuse her from local laws.' (confusable with consular help, and clearly false given 'you must obey the laws of that country')."
+    },
+    {
+      "id": "p2b-020",
+      "severity": "nit",
+      "issue": "The stem 'Under the booklet, paying tax is' is unnatural and refers to the study material.",
+      "suggestedFix": "Use 'In Australia, paying tax is'."
+    },
+    {
+      "id": "p2b-001",
+      "severity": "nit",
+      "issue": "Package-wide (all of p2b, filed under p2b-001): wrong-option explanations from p2b-003 to p2b-022 start with 'Wrong.', but those in p2b-001, p2b-002 and all of p2a do not. This is inconsistent tone, not an error.",
+      "suggestedFix": "Drop the 'Wrong.' prefix, or apply it consistently across the bank."
+    },
+    {
+      "id": "p2a-017",
+      "severity": "nit",
+      "issue": "Rule 12 (same fact at most twice, from clearly different angles): p2a-017 ('Does Australia have an official national religion?' -> no) and p4a-018 ('Australia has' -> 'no official national religion.') test the same fact from the same angle, and off-08 c also draws on it.",
+      "suggestedFix": "Give one of them a different angle, e.g. turn p2a-017 into the secular-government glossary question ('Which word describes a government that operates separately from churches?' -> 'Secular.'), which also fills a coverage gap."
+    },
+    {
+      "id": "p2a-005",
+      "severity": "nit",
+      "issue": "Rule 12: p2a-005 ('What does the Rule of Law mean?' -> 'No person, group or religious rule is above the law.') and p4a-003 ('Under the Rule of Law, which is correct?' -> 'No person or group is above the law.') test the same fact from the same angle. p2a-004 b, p2a-006 and p4a-005 cover nearly the same ground as well.",
+      "suggestedFix": "Point p2a-005 at the Part 2-only detail instead: 'religious rule' ('Under the Rule of Law, religious rules are' -> 'not above the law.'), or at the police and business-people line (see coverage gaps)."
+    },
+    {
+      "id": "off-09",
+      "severity": "nit",
+      "issue": "The stem says 'By law ... must', but the correct option's explanation only cites the 'responsibility' sentence. It does not cite the booklet's statement that voting is compulsory.",
+      "suggestedFix": "Add: 'Voting is compulsory in federal and state or territory elections.'"
+    },
+    {
+      "id": "off-10",
+      "severity": "nit",
+      "issue": "The explanation for b ('so permanent residents are not included in that privilege') is an inference from the privileges list, not a booklet statement. This is acceptable as planned, but it could be tied to the text more closely.",
+      "suggestedFix": "Reword: 'The booklet says that when you become an Australian citizen, you have the privilege to apply for an Australian passport. It is a privilege of citizenship, not of permanent residence.'"
+    }
+  ],
+  "coverageGaps": [
+    {
+      "fact": "Gender equality itself: men and women have equal rights. Only official off-06 tests it, and p4a-023 tests 'equal rights regardless of gender' with a Part 4 quote, not this Part 2 sentence.",
+      "booklet quote": "Men and women have equal rights in Australia. It is against the law to discriminate against a person because of their gender.",
+      "suggestedQuestion": "Reverse angle, so as not to reword off-06: 'In Australia, the rights of men and women are' -> 'equal.' / 'decided by religious leaders.' / 'based on family background.' Or scenario: 'Ana and her brother Tom are both Australian citizens. Under Australian law' -> 'they have equal rights.' / 'Tom has more rights because he is a man.' / 'Ana has more rights because she is a woman.'"
+    },
+    {
+      "fact": "The secular government: it operates separately from churches or other religious entities. Only official off-08 tests it.",
+      "booklet quote": "The government in Australia is secular, which means it operates separately from churches or other religious entities.",
+      "suggestedQuestion": "Reverse angle: 'Which word describes Australia's government, which operates separately from churches?' -> 'Secular.' / 'Religious.' / 'Christian.'"
+    },
+    {
+      "fact": "Freedom of speech means people can say and write what they think, and discuss their ideas. Only official off-07 tests it directly; p2a-010 tests criticising the government.",
+      "booklet quote": "Freedom of speech means people can say and write what they think, and discuss their ideas with others.",
+      "suggestedQuestion": "'Freedom of speech means people can' -> 'say and write what they think.' / 'say anything, even if it breaks the law.' / 'speak only about approved topics.'"
+    },
+    {
+      "fact": "Applying for an Australian passport is a privilege of citizenship. Only official off-10 tests it; p2b-017 tests the no-visa return.",
+      "booklet quote": "When you become an Australian citizen, you have the right to live freely in Australia. You also have the privilege to apply for an Australian passport. If you travel overseas as an Australian citizen, you are free to return to Australia without the need for a visa.",
+      "suggestedQuestion": "'Applying for an Australian passport is' -> 'a privilege of Australian citizenship.' / 'a responsibility of Australian citizenship.' / 'required before voting.'"
+    },
+    {
+      "fact": "Gender discrimination is against the law (a second, distinct gender-equality fact).",
+      "booklet quote": "Men and women have equal rights in Australia. It is against the law to discriminate against a person because of their gender.",
+      "suggestedQuestion": "'In Australia, discriminating against a person because of their gender is' -> 'against the law.' / 'allowed in private businesses.' / 'allowed if a religion requires it.'"
+    },
+    {
+      "fact": "Meaning of the glossary term 'secular' (off-08 tests the secular government, not the glossary word).",
+      "booklet quote": "separate from religion",
+      "suggestedQuestion": "'What does 'secular' mean?' -> 'Separate from religion.' / 'Following one official religion.' / 'Run by religious leaders.' (sourceContext: 'secular')"
+    },
+    {
+      "fact": "Meaning of the glossary term 'liberties (liberty)'.",
+      "booklet quote": "personal freedom and independence",
+      "suggestedQuestion": "'The word 'liberty' means' -> 'personal freedom and independence.' / 'a duty owed to the government.' / 'a law made by parliament.'"
+    },
+    {
+      "fact": "The four liberties Australians value (glossary example for 'liberties').",
+      "booklet quote": "In our democratic society, people have freedom of speech, freedom of expression, freedom of religion and freedom of association. We value these liberties.",
+      "suggestedQuestion": "'Which of these is one of the liberties Australians value?' -> 'Freedom of association.' / 'Freedom to ignore unfair laws.' / 'Freedom from paying tax.'"
+    },
+    {
+      "fact": "The government and the law treat all citizens equally, whatever their religion or beliefs.",
+      "booklet quote": "The government and the law treat all citizens equally, whatever their religion or beliefs.",
+      "suggestedQuestion": "'In Australia, the government and the law treat people of different religions' -> 'equally.' / 'according to how long their religion has been in Australia.' / 'differently, with Christians first.'"
+    },
+    {
+      "fact": "Australia's Judaeo-Christian heritage, with people from all the large religions.",
+      "booklet quote": "Australia has a Judaeo-Christian heritage, and many Australians describe themselves as Christians, but there are people in Australia from all the large religions.",
+      "suggestedQuestion": "'Australia's heritage is described as' -> 'Judaeo-Christian.' / 'having no religious history.' / 'based on one official religion.'"
+    },
+    {
+      "fact": "Public holidays on Christian days (Good Friday, Easter Sunday, Christmas Day).",
+      "booklet quote": "Australia has public holidays on Christian days such as Good Friday, Easter Sunday and Christmas Day.",
+      "suggestedQuestion": "'Which of these is a public holiday on a Christian day?' -> 'Good Friday.' / 'Australia Day.' / 'Anzac Day.'"
+    },
+    {
+      "fact": "The 'Respect for all individuals regardless of background' democratic belief: every individual has rights and equality under Australian law.",
+      "booklet quote": "Australia's democratic system is based on the principle that every individual, regardless of their background, has rights and equality under Australian law.",
+      "suggestedQuestion": "'Australia's democratic system is based on the principle that every individual' -> 'has rights and equality under the law, whatever their background.' / 'has rights according to their wealth.' / 'has rights according to their religion.'"
+    },
+    {
+      "fact": "Australians are expected to treat each other with dignity and respect regardless of race, gender, age, religion, etc. (the Part 2 list).",
+      "booklet quote": "All Australians are expected to treat each other with dignity and respect, regardless of their race, country of origin, gender, sexual orientation, marital status, age, disability, heritage, culture, politics, wealth or religion.",
+      "suggestedQuestion": "'Australians are expected to treat each other with' -> 'dignity and respect, whatever their background.' / 'respect only if they share the same culture.' / 'respect based on their wealth.'"
+    },
+    {
+      "fact": "Freedom of expression includes art, film, music and literature (it appears only as a distractor explanation in p2a-012).",
+      "booklet quote": "Freedom of expression means people can express their views, including through art, film, music and literature.",
+      "suggestedQuestion": "'Freedom of expression means people can express their views through' -> 'art, film, music and literature.' / 'violence against those who disagree.' / 'breaking laws they think are unfair.' (could replace p2a-013)"
+    },
+    {
+      "fact": "People are free to join any legal organisation (political party, trade union, religious, cultural or social group); 'legal' is the key qualifier.",
+      "booklet quote": "For example, in Australia people are free to join any legal organisation, such as a political party, trade union, religious, cultural or social group.",
+      "suggestedQuestion": "'In Australia, people are free to join' -> 'any legal organisation, such as a trade union.' / 'any organisation, even an illegal one.' / 'only organisations the government runs.'"
+    },
+    {
+      "fact": "The Rule of Law covers the police and business people, as well as government, community and religious leaders.",
+      "booklet quote": "This includes government, community and religious leaders, as well as business people and the police.",
+      "suggestedQuestion": "'Under the Rule of Law, the police' -> 'must obey Australia's laws.' / 'may break laws to catch criminals.' / 'follow only their own rules.'"
+    },
+    {
+      "fact": "Australia is a peaceful country with a stable system of government.",
+      "booklet quote": "Australians are proud to live in a peaceful country with a stable system of government.",
+      "suggestedQuestion": "'Australians are proud to live in a country that is peaceful and has' -> 'a stable system of government.' / 'one official religion.' / 'formal class distinctions.'"
+    },
+    {
+      "fact": "At the citizenship ceremony you pledge to share Australia's democratic beliefs and respect its rights and liberties.",
+      "booklet quote": "At the citizenship ceremony, you pledge that you will share Australia's democratic beliefs and respect its rights and liberties.",
+      "suggestedQuestion": "'At the citizenship ceremony, new citizens pledge to share Australia's democratic beliefs and' -> 'respect its rights and liberties.' / 'give up all other citizenships.' / 'join a political party.' (dual citizenship is allowed per Part 4)"
+    },
+    {
+      "fact": "Voting is a responsibility, a right and a privilege (voting is in both lists; a \u00a77.5 pitfall that has no question).",
+      "booklet quote": "Voting is an important responsibility, right and privilege for all Australian citizens aged 18 years or over.",
+      "suggestedQuestion": "'For Australian citizens aged 18 or over, voting is' -> 'a responsibility, a right and a privilege.' / 'a privilege, but not a responsibility.' / 'a choice, like service in the Defence Force.'"
+    },
+    {
+      "fact": "Privilege: applying for children born overseas to become citizens by descent (the topic p2-privileges-travel-descent has no descent question).",
+      "booklet quote": "Australian citizens can apply for their child born overseas to become an Australian citizen by descent.",
+      "suggestedQuestion": "'Applying for a child born overseas to become an Australian citizen by descent is' -> 'a privilege of Australian citizenship.' / 'a responsibility, like jury service.' / 'available only to dual citizens.'"
+    },
+    {
+      "fact": "Privilege: Australian Public Service jobs, e.g. Services Australia or the ATO (APS is tested only via its glossary definition).",
+      "booklet quote": "A privilege of Australian citizenship is to apply for a job in the Australian Public Service and work for the Australian Government, for example, in Services Australia or the Australian Taxation Office (ATO).",
+      "suggestedQuestion": "'A job with Services Australia or the ATO is a job in the' -> 'Australian Public Service.' / 'Australian Defence Force.' / 'local council.'"
+    },
+    {
+      "fact": "Seeking election to parliament requires being aged 18 or over (only the dual-citizen limb is tested).",
+      "booklet quote": "Australian citizens who are aged 18 years or over, and who are not dual citizens, can seek election to parliament at the federal, state or territory level.",
+      "suggestedQuestion": "'To seek election to parliament, an Australian citizen must be aged' -> '18 years or over.' / '21 years or over.' / '25 years or over.'"
+    },
+    {
+      "fact": "Citizens have the right to live freely in Australia.",
+      "booklet quote": "When you become an Australian citizen, you have the right to live freely in Australia.",
+      "suggestedQuestion": "'When you become an Australian citizen, you have the right to' -> 'live freely in Australia.' / 'ignore the laws of other countries.' / 'skip jury service.'"
+    },
+    {
+      "fact": "Consular help: emergency passport, and advice and support after an accident, serious illness or death.",
+      "booklet quote": "Australian officials can also help Australian citizens overseas with the issue of an emergency passport, and advice and support in the case of an accident, serious illness or death.",
+      "suggestedQuestion": "'Overseas, Australian officials can help an Australian citizen by' -> 'issuing an emergency passport.' / 'excusing them from local laws.' / 'paying their fines.'"
+    },
+    {
+      "fact": "Australia has an embassy, high commission or consulate in many countries.",
+      "booklet quote": "In many countries, Australia has an embassy, high commission or consulate.",
+      "suggestedQuestion": "'Overseas, an Australian citizen in need can ask for help at' -> 'an Australian embassy, high commission or consulate.' / 'the Australian Electoral Commission.' / 'the Australian Taxation Office.'"
+    },
+    {
+      "fact": "Jury service helps keep the court system open and fair.",
+      "booklet quote": "Jury service helps to ensure that the court system is open and fair.",
+      "suggestedQuestion": "'Jury service helps to ensure that the court system is' -> 'open and fair.' / 'controlled by parliament.' / 'run by religious leaders.'"
+    },
+    {
+      "fact": "What taxes pay for: healthcare and education, defence, roads and railways, social security.",
+      "booklet quote": "Taxes are spent on services including government-funded healthcare and education, defence, roads and railways, and social security.",
+      "suggestedQuestion": "'Which of these is paid for by taxes?' -> 'Government-funded healthcare and education.' / 'Membership of political parties.' / 'Private religious ceremonies.'"
+    },
+    {
+      "fact": "State and territory governments and local councils also collect taxes.",
+      "booklet quote": "State and territory governments and local councils also collect taxes to pay for services.",
+      "suggestedQuestion": "'Besides the ATO, who collects taxes to pay for services?' -> 'State and territory governments and local councils.' / 'Juries.' / 'Australian embassies overseas.'"
+    },
+    {
+      "fact": "Tax is paid on money earned from a job, a business or investments, and there are taxes on many goods and services.",
+      "booklet quote": "Tax is paid out of the money you earn, whether it is from a job, a business or investments, and is collected by the ATO.",
+      "suggestedQuestion": "'Tax is paid out of money you earn from' -> 'a job, a business or investments.' / 'a job only, not investments.' / 'a business only, not a job.'"
+    },
+    {
+      "fact": "Glossary 'The Australian Taxation Office (ATO)': it manages the tax and superannuation systems.",
+      "booklet quote": "an Australian Government agency that manages the tax and superannuation systems that support and fund services for Australians",
+      "suggestedQuestion": "'The ATO manages Australia's' -> 'tax and superannuation systems.' / 'Medicare and Centrelink.' / 'elections and referendums.'"
+    },
+    {
+      "fact": "Glossary 'Services Australia': it delivers payments and services through Medicare, Centrelink and Child Support.",
+      "booklet quote": "an Australian Government agency that delivers a range of health, social and welfare payments and services through Medicare, Centrelink, and Child Support",
+      "suggestedQuestion": "'Medicare and Centrelink services are delivered by' -> 'Services Australia.' / 'the Australian Taxation Office.' / 'the Australian Defence Force.'"
+    },
+    {
+      "fact": "Active citizenship: ways to participate (community organisations, volunteering, arts or cultural groups, political life).",
+      "booklet quote": "For example, you can join neighbourhood and local community organisations, volunteer to do social and community work, join an arts or cultural organisation, and actively participate in political life.",
+      "suggestedQuestion": "'Which is a way to actively participate in Australian society?' -> 'Joining a local community organisation.' / 'Refusing to serve on a jury.' / 'Avoiding all political discussion.'"
+    }
+  ]
+}

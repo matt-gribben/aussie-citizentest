@@ -1,0 +1,510 @@
+{
+  "findings": [
+    {
+      "id": "p3a-004",
+      "severity": "fix",
+      "issue": "The same fact (voting is compulsory) is tested from the same angle in p3a-004, p2b-006 (\"Voting in federal and state or territory elections is\" -> \"compulsory for citizens.\"), p4a-009 and official Q9. The correct option text is identical to p2b-006's. That breaks section 7.2 rule 12 (at most twice, from clearly different angles). Also, a learner who has studied p2b-007 knows voting \"may not be compulsory\" in some local government elections, so the bare stem \"voting in elections\" is looser than the booklet's Part 2 wording. The explanation for c (\"with no requirement to own property\") is an inference the booklet does not state.",
+      "suggestedFix": "Re-angle p3a-004 to the referendum half of the sourceQuote, e.g. \"If there is a referendum on constitutional change, voting is\" -> \"compulsory for enrolled citizens.\" / \"optional for all citizens.\" / \"only for members of political parties.\" Alternatively, replace it with the not-voting fine, which no question covers."
+    },
+    {
+      "id": "p3a-005",
+      "severity": "nit",
+      "issue": "The keyFact leads with a different fact (\"If you are not correctly enrolled you cannot vote\") rather than the fact tested, which is the definition of the electoral roll. It is accurate (Part 3 line 15) but dilutes the point.",
+      "suggestedFix": "keyFact: \"The electoral roll is the list of people registered to vote in an election or referendum; you must be correctly enrolled to vote.\""
+    },
+    {
+      "id": "p3a-006",
+      "severity": "fix",
+      "issue": "Giveaway. The correct option (\"raise their concerns about government policy.\", 45 chars) is 1.4 times the length of the longest distractor. The distractor \"avoid paying taxes.\" is absurd rather than plausible (rule 10).",
+      "suggestedFix": "Use parallel, plausible distractors of similar length, e.g. \"order the police to arrest someone.\" and \"overturn a decision of the High Court.\""
+    },
+    {
+      "id": "p3a-009",
+      "severity": "fix",
+      "issue": "Inaccurate explanations. The explanations for options a and c both say the Constitution came into effect on 1 January 1901 \"after the colonies were united\". The booklet puts both events on the same day: \"On 1 January 1901, the Australian Constitution came into effect and the Australian colonies became one independent nation\" (line 43; see also line 39).",
+      "suggestedFix": "Replace \"after the colonies were united\" with \"when the colonies were united\" in both explanations. For example, option a: \"The Parliament of the Commonwealth was established by the Australian Constitution, which came into effect on 1 January 1901, when the colonies were united.\""
+    },
+    {
+      "id": "p3a-013",
+      "severity": "nit",
+      "issue": "The explanation for option a says the Constitution \"was passed by a British Act of Parliament in 1900\". The booklet says \"passed as part of a British Act of Parliament in 1900\".",
+      "suggestedFix": "Use \"passed as part of a British Act of Parliament in 1900\"."
+    },
+    {
+      "id": "p3a-014",
+      "severity": "nit",
+      "issue": "The keyFact leaves out the fact being tested (what the 1967 referendum was for).",
+      "suggestedFix": "keyFact: \"In the 1967 referendum, more than 90 per cent of Australians voted 'Yes' to allow Aboriginal peoples to be counted in the Census.\""
+    },
+    {
+      "id": "p3a-018",
+      "severity": "fix",
+      "issue": "Misleading distractors and giveaway clauses.\n(1) Option c, \"Members of the Senate\", is not cleanly false: the booklet says \"The Prime Minister recommends members of the House of Representatives or Senators to become ministers\" (line 251), and ministers are part of the Executive. A learner who knows that line could hesitate.\n(2) Both distractors carry self-refuting clauses (\"which are independent of government\", \"who make and change the laws\"). These tell the learner the answer instead of testing recall.",
+      "suggestedFix": "Use distractors that are wholly outside the Executive and carry no tell-tale clause, e.g. \"Judges of the High Court of Australia.\" and \"Members of a jury in a criminal trial.\" (judges have judicial power, and a jury is part of the court system, not the Executive) Keep b as \"The Prime Minister, government ministers and the Governor-General.\""
+    },
+    {
+      "id": "p3a-019",
+      "severity": "nit",
+      "issue": "The correct option is the longest (ratio 1.31) and the only one that sounds principled.",
+      "suggestedFix": "Lengthen a distractor, e.g. \"To let the Governor-General make laws without Parliament.\""
+    },
+    {
+      "id": "p3a-023",
+      "severity": "nit",
+      "issue": "The correct option is the longest (ratio 1.31).",
+      "suggestedFix": "Lengthen a distractor, e.g. \"given in full to the Prime Minister of Australia.\""
+    },
+    {
+      "id": "p3a-024",
+      "severity": "nit",
+      "issue": "Royal Assent is tested by both p3a-024 and p3b-021 (p3b-022 tests the separate \"goes to the Governor-General\" step). This is within the two-test limit, but it uses one of the Governor-General's four slots for a fact p3b already covers. Meanwhile the Governor-General's roles of approving the appointment of the government, ministers and federal judges, and of performing ceremonial duties, are untested.",
+      "suggestedFix": "Consider re-pointing p3a-024 to \"approving the appointment of the Australian Government and its ministers, federal judges and other officials\" (see coverageGaps)."
+    },
+    {
+      "id": "p3a-030",
+      "severity": "fix",
+      "issue": "Misleading distractor. Option c, \"A person appointed by the King to rule a state.\", sits close to something the booklet says is true: a state Governor \"represents the King\" (line 77), so a Governor is literally a representative. The option's explanation even concedes that \"each state has a governor who represents the King\", which invites the learner to wonder why c is wrong.",
+      "suggestedFix": "Replace c with something clearly unrelated to representation, e.g. \"A person who decides court cases alone.\" Rewrite its explanation as \"Judges and magistrates decide court cases. A representative is a person who acts or speaks for others.\""
+    },
+    {
+      "id": "p3a-031",
+      "severity": "nit",
+      "issue": "The correct option, \"Mayor or Shire President.\" (25 chars), is about three times the length of the distractors \"Premier.\" and \"Governor.\". The title itself is fixed, so the length gap is unavoidable, but it stands out because it is the only two-part title.",
+      "suggestedFix": "Use two-part distractor titles, e.g. \"Governor or Administrator.\" and \"Premier or Chief Minister.\" Both are clearly state or territory titles in the booklet."
+    },
+    {
+      "id": "p3b-004",
+      "severity": "fix",
+      "issue": "Giveaway. The correct option is the longest (75 vs 59 chars, ratio 1.27) and is the glossary text nearly verbatim. Also, distractor c (\"a group of people who share similar ideas about government\") is the political-party definition that p3b-019 tests, so two questions double as answer keys for each other.",
+      "suggestedFix": "Shorten the correct option to \"a voting district for the House of Representatives.\" Replace c with \"a district that elects senators for a state.\""
+    },
+    {
+      "id": "p3b-005",
+      "severity": "fix",
+      "issue": "Giveaway. The correct option (78 chars) is 1.6 times the length of the longest distractor and is the only one that mentions \"laws\" and \"debate\".",
+      "suggestedFix": "Make the options parallel and similar in length, e.g. correct: \"To debate and vote on proposals for new laws.\"; distractors: \"To sign Bills passed by Parliament into law.\" and \"To decide if a person has broken the law.\""
+    },
+    {
+      "id": "p3b-006",
+      "severity": "fix",
+      "issue": "Giveaway in the stem. \"regardless of their size or population\" is copied from the sourceQuote into the stem. That directly rules out \"represented according to their population.\" and all but states the answer.",
+      "suggestedFix": "Stem: \"In the Senate, how are the states represented?\" Options: \"Equally, whatever their size or population.\" / \"According to the number of people in each state.\" / \"By the Premier of each state.\""
+    },
+    {
+      "id": "p3b-007",
+      "severity": "fix",
+      "issue": "Duplicate. It is near-identical to p3a-028 (\"The leader of a state government is called the\" -> Premier), with the same Chief Minister distractor. This breaks section 7.2 rule 12 (same fact, same angle).",
+      "suggestedFix": "Re-point p3b-007 to an untested state-government fact, e.g. \"States have rights recognised by the Constitution while territories do not.\" -> \"Which have rights recognised by the Constitution?\" -> \"The states.\" / \"The territories.\" / \"Local councils.\""
+    },
+    {
+      "id": "p3b-008",
+      "severity": "nit",
+      "issue": "Distractor c, \"The King of Australia\", is clearly false per the booklet's explicit line 180. But the King's powers \"are delegated to the Governor-General\" (line 81), so a learner may feel the Governor-General acts for the King here. Acceptable, but borderline.",
+      "suggestedFix": "Optionally replace c with \"The Chief Minister of the Northern Territory.\""
+    },
+    {
+      "id": "p3b-010",
+      "severity": "nit",
+      "issue": "The explanation for option b says a state government is \"a level of government above local areas\". The booklet does not use that framing.",
+      "suggestedFix": "\"A state government has its own parliament and constitution. The glossary defines a shire as a local government area.\""
+    },
+    {
+      "id": "p3b-015",
+      "severity": "fix",
+      "issue": "Giveaway. The correct option is the longest (88 chars) and the only hedged one (\"Some... may overlap... generally\"), against two absolute distractors (\"exactly the same\", \"all services\"). Test-wise learners pick the qualified option.",
+      "suggestedFix": "Make the distractors equally qualified, e.g. \"Each level generally provides the same services, with no overlap.\" and \"Local governments generally provide all services for their state.\" Or shorten the correct option to \"Each level generally provides different services.\""
+    },
+    {
+      "id": "p3b-016",
+      "severity": "fix",
+      "issue": "Writer-flagged, and needs work.\n(1) Giveaway: the correct option is 1.6 times the length of either distractor.\n(2) Distractor c, \"the Governor-General, who must remain neutral\", leans on the section 7.5 Governor-General tension: the booklet lists \"approving the appointment of the Australian Government and its ministers\" among the Governor-General's roles (line 95), so a learner could argue the Governor-General forms the government. Its self-refuting clause also gives it away.\n(3) The keyFact drops \"generally\", which the booklet includes.\nThe correct answer itself is right.",
+      "suggestedFix": "Replace c with the booklet-confusable \"the party or coalition with the second largest number of members.\" (that is the Opposition). Make b \"the party or coalition with the most members in the Senate.\", which brings the options to a similar length. keyFact: \"After a federal election, the government is generally formed by the party or coalition with the majority in the House of Representatives.\""
+    },
+    {
+      "id": "p3b-019",
+      "severity": "fix",
+      "issue": "Giveaway and weak distractors.\n(1) The correct option is the longest (112 chars) and is the glossary text verbatim.\n(2) Distractor c, \"a group of voters who elect senators in one federal electorate, not in their state.\", is convoluted, trick-like wording (rule 9).\n(3) The explanation for b says judges \"do not form political parties\", which the booklet does not state.",
+      "suggestedFix": "Correct: \"a group of people with similar ideas about how a country should be governed.\" Distractors: \"a group of people who check that elections are run fairly.\" and \"a group of ordinary citizens chosen to decide court cases.\" Explanations: the AEC conducts elections, and a jury decides guilt (booklet facts)."
+    },
+    {
+      "id": "p3b-022",
+      "severity": "nit",
+      "issue": "The question is marked difficulty 3 (applying a rule to a scenario), but it is plain recall of step 3 of law-making. (The writer-flagged explanation text here, on Royal Assent and the High Court, is accurate: Part 3 lines 263 and 45.)",
+      "suggestedFix": "Set difficulty to 1."
+    },
+    {
+      "id": "p3b-023",
+      "severity": "nit",
+      "issue": "Distractor c, \"elected by the public.\", does not read sensibly with \"the courts are\" (courts are not elected). It is meant to target judges.",
+      "suggestedFix": "\"run by the police.\" with the explanation \"The police may give evidence in court, but the courts are independent and decide if a person is guilty.\""
+    },
+    {
+      "id": "p3b-026",
+      "severity": "nit",
+      "issue": "The correct option is the longest (ratio 1.21) and is the glossary definition verbatim.",
+      "suggestedFix": "Shorten the correct option to \"a court hearing to decide if a person is guilty of a crime.\""
+    },
+    {
+      "id": "p3b-029",
+      "severity": "fix",
+      "issue": "Weak distractors. Options b (\"It is legal if the officer refuses the bribe.\") and c (\"It is only a crime if the officer accepts it.\") say the same thing. Because both cannot be correct, a learner can eliminate both without knowing the booklet fact.",
+      "suggestedFix": "Replace one, e.g. c: \"It is a minor matter that the police can ignore.\" (contrary to \"it is a serious crime to bribe the police\"). Or: \"It is a crime only if money is offered.\""
+    },
+    {
+      "id": "p3b-030",
+      "severity": "fix",
+      "issue": "A light reword of official Q18 (\"In Australia, the use of violence against a person is\" -> \"never acceptable and it is against the law.\"). This breaks section 7.2 rule 11. The stem and the answer are near paraphrases, and the distractor pattern (\"acceptable if...\") is the same.",
+      "suggestedFix": "Re-angle to the Part 3-only domestic violence facts, e.g. \"Who can go to jail for domestic and family violence?\" -> \"A man or a woman who commits it.\" / \"Only a man who commits it.\" / \"No one, if it happens at home.\" (quote: \"A person who commits these crimes can go to jail, whether they are a man or a woman.\")"
+    },
+    {
+      "id": "p3b-032",
+      "severity": "nit",
+      "issue": "The stem is a direct question ending in \"?\", but all three options start in lowercase. \"Which best describes\" also implies more than one option is partly right.",
+      "suggestedFix": "\"What is drug trafficking?\" with options capitalised: \"Carrying or buying drugs to sell illegally.\" etc."
+    },
+    {
+      "id": "off-14",
+      "severity": "fix",
+      "issue": "The explanation for option b (\"is chosen by the Prime Minister\") does not refute the option. It talks about how the government is formed, which blurs Parliament and government. The refuting booklet sentence is \"Parliament is made up of representatives who are elected by the people of Australia.\" (line 59).",
+      "suggestedFix": "\"The booklet says Parliament is made up of representatives who are elected by the people of Australia, not chosen by the Prime Minister.\""
+    },
+    {
+      "id": "off-15",
+      "severity": "nit",
+      "issue": "The explanation for option c ends \"The Governor-General is the King's representative, not the Prime Minister.\" That can be misread as \"the Governor-General is not the Prime Minister\".",
+      "suggestedFix": "\"...is the King's representative, not the Prime Minister's.\""
+    }
+  ],
+  "coverageGaps": [
+    {
+      "fact": "A fine for not voting without a good reason (the official practice questions do not test it).",
+      "booklet quote": "If you do not vote in an election and do not have a good reason for not voting, you may have to pay a fine.",
+      "suggestedQuestion": "Scenario (d3): \"Raj is enrolled but does not vote in a federal election, and has no good reason. What may happen?\" -> \"He may have to pay a fine.\" / \"He will lose his Australian citizenship.\" / \"Nothing, because voting is optional.\""
+    },
+    {
+      "fact": "The AEC conducts federal elections and referendums and maintains the Commonwealth electoral roll.",
+      "booklet quote": "The Australian Electoral Commission (AEC) is a Commonwealth agency responsible for conducting federal elections and referendums, and maintaining the Commonwealth electoral roll.",
+      "suggestedQuestion": "\"Which body maintains the Commonwealth electoral roll?\" -> \"The Australian Electoral Commission.\" / \"The Governor-General.\" / \"The High Court of Australia.\""
+    },
+    {
+      "fact": "Political parties and people in government cannot influence the AEC (only the bare \"independent\" is tested).",
+      "booklet quote": "Political parties or people in government cannot influence the decisions of the AEC.",
+      "suggestedQuestion": "Scenario: \"A minister wants the AEC to change an election decision. Can the minister influence it?\" -> \"No, people in government cannot influence the AEC.\" / \"Yes, if the Prime Minister agrees.\" / \"Yes, during a federal election.\""
+    },
+    {
+      "fact": "You cannot vote unless you are correctly enrolled.",
+      "booklet quote": "If you are not correctly enrolled, you are not able to vote in an election.",
+      "suggestedQuestion": "\"Tom is 20 but has never enrolled. On election day, Tom\" -> \"is not able to vote.\" / \"can vote by showing a passport.\" / \"can vote if he pays a fee.\""
+    },
+    {
+      "fact": "Practical reasons for federation: trade, transport and law enforcement between the colonies, and weak defence.",
+      "booklet quote": "For example, trade and transport between the colonies was expensive and slow, and enforcing the law across borders was difficult.",
+      "suggestedQuestion": "\"Why did people want to unite the colonies?\" -> \"Trade and transport between colonies was slow and expensive.\" / \"Each colony had too few laws of its own.\" / \"The colonies had very strong systems of defence.\""
+    },
+    {
+      "fact": "A growing national identity before federation (sport, songs, poems, stories, art).",
+      "booklet quote": "Sporting teams were representing Australia internationally and an Australian culture was developing in popular songs, poems, stories and art.",
+      "suggestedQuestion": "\"Before 1901, a sign of a growing Australian identity was\" -> \"sporting teams representing Australia internationally.\" / \"a single Australian police force.\" / \"one constitution shared by all colonies.\""
+    },
+    {
+      "fact": "The referendum definition (glossary): a vote by ALL voters on a proposed change to the Constitution. It needs a question different from official Q13.",
+      "booklet quote": "a vote by all voters on a proposed change to the Australian Constitution",
+      "suggestedQuestion": "\"Who votes in a referendum?\" -> \"All voters.\" / \"Only members of Parliament.\" / \"Only the judges of the High Court.\" (glossary, section \"referendum\")"
+    },
+    {
+      "fact": "Legislative power: Parliament holds it (official Q14 tests only \"makes and changes the laws\").",
+      "booklet quote": "Under the Constitution, Parliament has legislative power.",
+      "suggestedQuestion": "\"Which power does Parliament hold?\" -> \"Legislative power.\" / \"Judicial power.\" / \"Executive power.\" (glossary, section \"legislative power\")"
+    },
+    {
+      "fact": "Parliament is made up of representatives elected by the people.",
+      "booklet quote": "Parliament is made up of representatives who are elected by the people of Australia.",
+      "suggestedQuestion": "\"Members of the Australian Parliament are\" -> \"elected by the people of Australia.\" / \"appointed by the Governor-General.\" / \"chosen by the Prime Minister.\""
+    },
+    {
+      "fact": "The Constitution established a Parliament of two Houses.",
+      "booklet quote": "The Australian Constitution established the Parliament of the Commonwealth of Australia, consisting of a House of Representatives and a Senate.",
+      "suggestedQuestion": "\"What are the two Houses of the Australian Parliament?\" -> \"The House of Representatives and the Senate.\" / \"The Senate and the Cabinet.\" / \"The House of Representatives and the High Court.\""
+    },
+    {
+      "fact": "The King appoints the Governor-General on advice from the Prime Minister (official Q15 tests only \"represents\").",
+      "booklet quote": "The King of Australia appoints the Governor-General as his representative in Australia, on advice from the Australian Prime Minister.",
+      "suggestedQuestion": "\"The King appoints the Governor-General on the advice of\" -> \"the Australian Prime Minister.\" / \"the Chief Justice of the High Court.\" / \"the Australian Electoral Commission.\""
+    },
+    {
+      "fact": "The Governor-General is neutral and acts independently of all political parties.",
+      "booklet quote": "The Governor-General acts independently of all political parties.",
+      "suggestedQuestion": "\"The Governor-General acts\" -> \"independently of all political parties.\" / \"on behalf of the party in government.\" / \"as leader of the Opposition.\" (Avoid any option that hinges on the \"part of the Executive\" tension.)"
+    },
+    {
+      "fact": "The King has no day-to-day role in government (it appears only in an explanation).",
+      "booklet quote": "The King does not have a day-to-day role in government.",
+      "suggestedQuestion": "\"In Australian government, the King\" -> \"does not have a day-to-day role.\" / \"chairs every Cabinet meeting.\" / \"signs every Bill in person.\""
+    },
+    {
+      "fact": "A Governor represents the King in each state (tested only as a distractor).",
+      "booklet quote": "In each of the states there is a governor who represents the King in a role that is similar to the Governor-General.",
+      "suggestedQuestion": "\"Who represents the King in each Australian state?\" -> \"A Governor.\" / \"The Premier.\" / \"The Chief Minister.\""
+    },
+    {
+      "fact": "The Governor-General approves the appointment of the government, ministers and federal judges, and performs ceremonial duties.",
+      "booklet quote": "approving the appointment of the Australian Government and its ministers, federal judges and other officials",
+      "suggestedQuestion": "\"Who approves the appointment of federal judges?\" -> \"The Governor-General.\" / \"The Leader of the Opposition.\" / \"The Australian Electoral Commission.\" (sourceContext: \"The Governor-General's role includes:\")"
+    },
+    {
+      "fact": "Australia's system reflects British and North American traditions, combined in a uniquely Australian way.",
+      "booklet quote": "The Australian system of parliamentary democracy reflects British and North American traditions combined in a way that is uniquely Australian.",
+      "suggestedQuestion": "\"Australia's parliamentary democracy reflects traditions from\" -> \"Britain and North America.\" / \"France and Germany.\" / \"Ancient Greece and Rome.\""
+    },
+    {
+      "fact": "The Prime Minister is the leader of the Australian Government (tested only as a distractor).",
+      "booklet quote": "In the Australian system, the leader of the Australian Government is the Prime Minister.",
+      "suggestedQuestion": "\"Who is the leader of the Australian Government?\" -> \"The Prime Minister.\" / \"The Governor-General.\" / \"The King of Australia.\""
+    },
+    {
+      "fact": "A senator is an elected representative of a state or territory (from the leaders list).",
+      "booklet quote": "An elected representative of a state or territory in the Australian Parliament",
+      "suggestedQuestion": "\"A senator is an elected representative of\" -> \"a state or territory.\" / \"a local council.\" / \"a political party only.\" (section \"Senator\")"
+    },
+    {
+      "fact": "A councillor is an elected member of a local council (from the leaders list).",
+      "booklet quote": "An elected member of a local council",
+      "suggestedQuestion": "\"An elected member of a local council is called a\" -> \"Councillor.\" / \"Senator.\" / \"Governor.\" (section \"Councillor\")"
+    },
+    {
+      "fact": "A government minister is an MP chosen by a government leader to be responsible for an area of government.",
+      "booklet quote": "A Member of Parliament chosen by a government leader to be responsible for an area of government",
+      "suggestedQuestion": "\"A government minister is\" -> \"an MP responsible for an area of government.\" / \"a judge who leads a federal court.\" / \"a senator who leads a state government.\" (section \"Government minister\")"
+    },
+    {
+      "fact": "The Australian Government is also called the Federal or Commonwealth Government.",
+      "booklet quote": "The Australian Government is also called the Federal Government or the Commonwealth Government.",
+      "suggestedQuestion": "\"The Australian Government is also called the\" -> \"Commonwealth Government.\" / \"Crown Government.\" / \"Central Council.\""
+    },
+    {
+      "fact": "In a federal election, citizens elect representatives to both Houses.",
+      "booklet quote": "In a federal election, Australian citizens vote to elect representatives to each House of Parliament.",
+      "suggestedQuestion": "\"In a federal election, citizens elect representatives to\" -> \"each House of Parliament.\" / \"the House of Representatives only.\" / \"the Senate only.\""
+    },
+    {
+      "fact": "The House of Representatives is also called the Lower House or the People's House (tested only as a distractor).",
+      "booklet quote": "Other names for the House of Representatives are the Lower House or the People's House.",
+      "suggestedQuestion": "\"The House of Representatives is also called the\" -> \"People's House.\" / \"States' House.\" / \"House of Review.\""
+    },
+    {
+      "fact": "The number of MPs per state or territory is based on population.",
+      "booklet quote": "The number of MPs for each state and territory is based on the number of people in that state or territory.",
+      "suggestedQuestion": "\"The number of MPs for each state is based on\" -> \"the number of people in that state.\" / \"the size of that state's land area.\" / \"the number of senators it elects.\""
+    },
+    {
+      "fact": "There are 76 senators in total (tested only as a distractor).",
+      "booklet quote": "There is a total of 76 senators.",
+      "suggestedQuestion": "\"How many senators are there in total?\" -> \"76.\" / \"12.\" / \"Over 150.\""
+    },
+    {
+      "fact": "States have rights recognised by the Constitution; territories do not (it appears only in an explanation).",
+      "booklet quote": "States have rights recognised by the Constitution while territories do not.",
+      "suggestedQuestion": "\"Which have rights recognised by the Constitution?\" -> \"The states.\" / \"The territories.\" / \"Local councils.\""
+    },
+    {
+      "fact": "Each state has its own parliament and constitution.",
+      "booklet quote": "Each state government has its own parliament and constitution.",
+      "suggestedQuestion": "\"Each state government has its own\" -> \"parliament and constitution.\" / \"national defence force.\" / \"High Court and currency.\""
+    },
+    {
+      "fact": "What local councils do, and how councillors are elected.",
+      "booklet quote": "Councils are responsible for planning and delivering services to their local community. Citizens in each local government area vote to elect their local councillors.",
+      "suggestedQuestion": "\"Local councillors are\" -> \"elected by citizens in their local area.\" / \"appointed by the Premier.\" / \"chosen by the Governor.\""
+    },
+    {
+      "fact": "Federal responsibility: immigration and citizenship.",
+      "booklet quote": "immigration and citizenship",
+      "suggestedQuestion": "\"Which level of government is responsible for immigration and citizenship?\" -> \"The Australian Government.\" / \"State and territory governments.\" / \"Local governments.\" (sourceContext: \"The Australian Government is responsible for:\")"
+    },
+    {
+      "fact": "Federal responsibilities: postal services and foreign affairs.",
+      "booklet quote": "foreign affairs (relations with other countries).",
+      "suggestedQuestion": "\"Relations with other countries are managed by\" -> \"the Australian Government.\" / \"state and territory governments.\" / \"local governments.\" (sourceContext: \"The Australian Government is responsible for:\")"
+    },
+    {
+      "fact": "State and territory responsibilities: schools, police and ambulance, public transport.",
+      "booklet quote": "schools",
+      "suggestedQuestion": "\"Which level of government is primarily responsible for schools?\" -> \"State and territory governments.\" / \"The Australian Government.\" / \"Local governments.\" (sourceContext: \"State and territory governments are primarily responsible for:\")"
+    },
+    {
+      "fact": "Local responsibilities: rubbish collection, parks, libraries, and food inspection.",
+      "booklet quote": "rubbish collection",
+      "suggestedQuestion": "Scenario: \"Ali's rubbish bins were not collected this week. Which level of government should he contact?\" -> \"His local council.\" / \"His state government.\" / \"The Australian Government.\" (sourceContext: \"Local governments (and the Australian Capital Territory Government) are responsible for:\")"
+    },
+    {
+      "fact": "Independents: parliamentarians who do not belong to any party.",
+      "booklet quote": "Some do not belong to any political party, and they are called 'independents'.",
+      "suggestedQuestion": "\"A member of parliament who does not belong to any political party is called\" -> \"an independent.\" / \"a councillor.\" / \"a senator.\""
+    },
+    {
+      "fact": "The main political parties named in the booklet.",
+      "booklet quote": "The main political parties in Australia are the Liberal Party of Australia, the Australian Labor Party, the Nationals and the Australian Greens.",
+      "suggestedQuestion": "\"Which is one of the main political parties named in the booklet?\" -> \"The Australian Greens.\" / \"The Federation Party.\" / \"The Commonwealth Party.\""
+    },
+    {
+      "fact": "People are free to join a political party if they choose.",
+      "booklet quote": "In Australia, people are free to join a political party if they choose.",
+      "suggestedQuestion": "\"In Australia, joining a political party is\" -> \"a free choice.\" / \"compulsory for voters.\" / \"allowed only for MPs.\""
+    },
+    {
+      "fact": "Coalition (glossary): two or more parties joining, usually to form a government or opposition.",
+      "booklet quote": "the joining of two or more political parties, usually to form a government or opposition",
+      "suggestedQuestion": "\"In Australian politics, a coalition is\" -> \"two or more parties joining together.\" / \"a vote to change the Constitution.\" / \"a meeting of all state Premiers.\" (glossary, section \"coalition\")"
+    },
+    {
+      "fact": "The leader of the majority party becomes Prime Minister.",
+      "booklet quote": "The leader of this party becomes the leader of the Australian Government: the Prime Minister.",
+      "suggestedQuestion": "\"After a federal election, the Prime Minister is\" -> \"the leader of the party that forms government.\" / \"chosen by voters in a referendum.\" / \"the leader of the largest Senate party.\""
+    },
+    {
+      "fact": "The Leader of the Opposition.",
+      "booklet quote": "Its leader is called the Leader of the Opposition.",
+      "suggestedQuestion": "\"The leader of the second largest party in the House of Representatives is\" -> \"the Leader of the Opposition.\" / \"the Prime Minister.\" / \"the Governor-General.\""
+    },
+    {
+      "fact": "The Prime Minister recommends ministers from either House.",
+      "booklet quote": "The Prime Minister recommends members of the House of Representatives or Senators to become ministers in the Australian Government.",
+      "suggestedQuestion": "\"Who recommends people to become government ministers?\" -> \"The Prime Minister.\" / \"The High Court.\" / \"The Australian Electoral Commission.\""
+    },
+    {
+      "fact": "A portfolio is a minister's area of government.",
+      "booklet quote": "Government ministers are responsible for an area of government (called a portfolio), such as employment, Indigenous Affairs or the Treasury.",
+      "suggestedQuestion": "\"A minister's area of government, such as the Treasury, is called a\" -> \"portfolio.\" / \"electorate.\" / \"Bill.\""
+    },
+    {
+      "fact": "Courts can only decide on the evidence before them.",
+      "booklet quote": "Courts can only base their decision on the evidence before them.",
+      "suggestedQuestion": "\"A court can only base its decision on\" -> \"the evidence before it.\" / \"what the government wants.\" / \"what the police officer believes.\""
+    },
+    {
+      "fact": "Judges are appointed by the government, but the government cannot remove them for their decisions.",
+      "booklet quote": "Judges and magistrates are appointed by the government, but the government cannot take their jobs away if it disagrees with their decisions.",
+      "suggestedQuestion": "Scenario: \"The government disagrees with a judge's decision. Can it take the judge's job away?\" -> \"No, not for disagreeing with the decision.\" / \"Yes, the Prime Minister can remove the judge.\" / \"Yes, if Parliament votes on it that day.\""
+    },
+    {
+      "fact": "Every person has the right to a lawyer in court.",
+      "booklet quote": "Every person has the right to be represented by a lawyer in court.",
+      "suggestedQuestion": "\"In court, every person has the right to\" -> \"be represented by a lawyer.\" / \"choose their own judge.\" / \"choose the members of the jury.\""
+    },
+    {
+      "fact": "The jury decides guilt, and the judge decides the penalty in a criminal trial.",
+      "booklet quote": "In a criminal trial, if the jury finds a person guilty, the judge decides the penalty.",
+      "suggestedQuestion": "\"In a criminal trial, who decides the penalty if the jury finds a person guilty?\" -> \"The judge.\" / \"The jury.\" / \"The police.\""
+    },
+    {
+      "fact": "A jury is ordinary citizens chosen at random.",
+      "booklet quote": "A jury is a group of ordinary Australian citizens randomly chosen from the general population.",
+      "suggestedQuestion": "\"A jury is a group of\" -> \"ordinary citizens chosen at random.\" / \"lawyers chosen by the judge.\" / \"police officers chosen by the court.\""
+    },
+    {
+      "fact": "The judge or magistrate is the highest authority in a court.",
+      "booklet quote": "The judge or magistrate is the highest authority in a court.",
+      "suggestedQuestion": "\"Who is the highest authority in a court?\" -> \"The judge or magistrate.\" / \"The police officer.\" / \"The jury.\""
+    },
+    {
+      "fact": "Police protect life and property and are independent of the government.",
+      "booklet quote": "It is their job to protect life and property. They are independent of the government.",
+      "suggestedQuestion": "\"In Australia, the police are\" -> \"independent of the government.\" / \"controlled by the Prime Minister.\" / \"members of a political party.\""
+    },
+    {
+      "fact": "The police can arrest and give evidence, but the court decides guilt.",
+      "booklet quote": "The police may give evidence in court, but the court decides if a person is guilty or not.",
+      "suggestedQuestion": "\"After the police arrest someone, who decides if that person is guilty?\" -> \"The court.\" / \"The police.\" / \"The Premier.\""
+    },
+    {
+      "fact": "The AFP investigates crimes against federal laws (drug trafficking, national security, environment).",
+      "booklet quote": "The AFP investigates crimes against federal laws, for example, drug trafficking, crimes against national security and crimes against the environment.",
+      "suggestedQuestion": "\"Which police force investigates crimes against federal laws?\" -> \"The Australian Federal Police.\" / \"Each local council.\" / \"The state police only.\""
+    },
+    {
+      "fact": "Not knowing the law is no excuse (a key fact with no question).",
+      "booklet quote": "If you break an Australian law that you did not know about, you could be charged, as not knowing the law is no excuse.",
+      "suggestedQuestion": "Scenario: \"Mina breaks a law she did not know about. What is correct?\" -> \"She could still be charged.\" / \"She cannot be charged for it.\" / \"She only gets a warning letter.\""
+    },
+    {
+      "fact": "Anyone who commits domestic or family violence can go to jail, whether a man or a woman.",
+      "booklet quote": "A person who commits these crimes can go to jail, whether they are a man or a woman.",
+      "suggestedQuestion": "\"Who can go to jail for domestic and family violence?\" -> \"A man or a woman who commits it.\" / \"Only a man who commits it.\" / \"No one, if it happens at home.\" (This also fixes p3b-030.)"
+    },
+    {
+      "fact": "If someone is in danger, contact the police.",
+      "booklet quote": "If you or someone you know is in danger you should contact the police.",
+      "suggestedQuestion": "\"If a friend is in danger from family violence, you should\" -> \"contact the police.\" / \"wait for it to stop.\" / \"ask a religious leader to decide.\""
+    },
+    {
+      "fact": "To drive, you need a local driver's licence and a registered car.",
+      "booklet quote": "To drive a car in Australia, you must have a local driver's licence and the car must be registered.",
+      "suggestedQuestion": "\"To drive a car in Australia, you must have\" -> \"a local licence and a registered car.\" / \"a licence from any country, for any time.\" / \"a passport and a car permit.\""
+    },
+    {
+      "fact": "Everybody in a car must wear a seatbelt (it appears only in a keyFact).",
+      "booklet quote": "Everybody travelling in a car must wear a seatbelt.",
+      "suggestedQuestion": "\"Who must wear a seatbelt in a car?\" -> \"Everybody travelling in the car.\" / \"Only the driver.\" / \"Only passengers in the front.\""
+    },
+    {
+      "fact": "Using a hand-held mobile while driving, drug-driving and driving over the alcohol limit are all illegal.",
+      "booklet quote": "It is also against the law to use a hand-held mobile device while driving.",
+      "suggestedQuestion": "Scenario: \"Sara wants to text a friend while driving. What does the law say?\" -> \"Using a hand-held mobile while driving is illegal.\" / \"It is legal at low speeds.\" / \"It is legal if she stops at traffic lights.\""
+    },
+    {
+      "fact": "Breaking traffic laws can mean a fine or prison.",
+      "booklet quote": "People can be fined or sent to prison for breaking traffic laws.",
+      "suggestedQuestion": "\"Breaking traffic laws can lead to\" -> \"a fine or prison.\" / \"a warning only.\" / \"loss of citizenship.\""
+    },
+    {
+      "fact": "State and territory parliaments make laws in a similar way.",
+      "booklet quote": "State and territory parliaments make their own laws in a similar way.",
+      "suggestedQuestion": "\"How do state parliaments make their own laws?\" -> \"In a similar way to the Australian Parliament.\" / \"Only by referendum.\" / \"Through the local council.\""
+    },
+    {
+      "fact": "The ACT and NT elect two senators each (tested only as a distractor in p3b-001; listed in section 7.5).",
+      "booklet quote": "Each state elects 12 senators, and the Australian Capital Territory and Northern Territory elect two senators each.",
+      "suggestedQuestion": "\"How many senators does the Northern Territory elect?\" -> \"2.\" / \"12.\" / \"76.\" (a different angle from p3b-001)"
+    },
+    {
+      "fact": "Member of Parliament: an elected representative of the people in the Australian Parliament or a state parliament (leaders list).",
+      "booklet quote": "An elected representative of the people in the Australian Parliament or a state parliament",
+      "suggestedQuestion": "\"A Member of Parliament (MP) is\" -> \"an elected representative of the people.\" / \"a judge appointed by the government.\" / \"an official of the electoral commission.\" (section \"Member of Parliament (MP)\")"
+    },
+    {
+      "fact": "The states and the NT have their own police forces for crimes under state and territory laws.",
+      "booklet quote": "The states and the Northern Territory have their own police forces. They deal with crimes under state and territory laws.",
+      "suggestedQuestion": "\"Crimes under a state's laws are dealt with by\" -> \"that state's own police force.\" / \"the Australian Electoral Commission.\" / \"the local council.\""
+    },
+    {
+      "fact": "The Cabinet is the key decision making body of government (p3b-018 tests only who sits in it).",
+      "booklet quote": "Ministers with the most important portfolios make up the Cabinet, which is the key decision making body of government.",
+      "suggestedQuestion": "\"The key decision making body of the Australian Government is\" -> \"the Cabinet.\" / \"the Senate.\" / \"the High Court.\""
+    },
+    {
+      "fact": "Court (glossary): a place where legal cases are heard by a judge or magistrate.",
+      "booklet quote": "a place where legal cases are heard by a judge or magistrate",
+      "suggestedQuestion": "\"In the glossary, a court is a place where legal cases are heard by\" -> \"a judge or magistrate.\" / \"a Member of Parliament.\" / \"a police officer.\" (glossary, section \"court\")"
+    },
+    {
+      "fact": "Election (glossary): how citizens choose people to represent them in Parliament.",
+      "booklet quote": "a process through which citizens choose people to represent them in Parliament",
+      "suggestedQuestion": "\"An election is a process through which citizens\" -> \"choose people to represent them in Parliament.\" / \"change the Australian Constitution.\" / \"choose the judges of the High Court.\" (glossary, section \"election\"; make sure the referendum option stays clearly distinct)"
+    },
+    {
+      "fact": "Executive power (glossary): the power to administer the laws made by Parliament, held by ministers and the Governor-General.",
+      "booklet quote": "Australian Government ministers and the Governor-General have executive power to administer the laws made by the Australian Parliament.",
+      "suggestedQuestion": "\"Government ministers have executive power to\" -> \"administer the laws made by Parliament.\" / \"decide if a person is guilty.\" / \"change the Constitution.\" (glossary, section \"executive power\")"
+    },
+    {
+      "fact": "Commission (glossary): a group of people with an official responsibility.",
+      "booklet quote": "a group of people with an official responsibility",
+      "suggestedQuestion": "\"In the glossary, a commission is\" -> \"a group with an official responsibility.\" / \"a payment for selling goods.\" / \"a type of court for criminal trials.\" (glossary, section \"commission\")"
+    },
+    {
+      "fact": "At the ceremony you pledge to uphold and obey the laws (Part 3 opening; testable).",
+      "booklet quote": "At the citizenship ceremony, you pledge to uphold and obey the laws of Australia.",
+      "suggestedQuestion": "\"At the citizenship ceremony, you pledge to\" -> \"uphold and obey the laws of Australia.\" / \"join an Australian political party.\" / \"serve in the Australian Defence Force.\""
+    }
+  ]
+}

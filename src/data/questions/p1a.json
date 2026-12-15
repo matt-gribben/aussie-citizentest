@@ -1,0 +1,1463 @@
+{
+  "schemaVersion": 1,
+  "packageId": "p1a",
+  "questions": [
+    {
+      "id": "p1a-001",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-first-peoples",
+      "section": "Aboriginal and Torres Strait Islander peoples",
+      "prompt": "What share of the Australian population is Aboriginal and Torres Strait Islander?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Approximately thirty per cent.",
+          "explanation": "The glossary says Aboriginal and Torres Strait Islander peoples make up approximately three per cent of the Australian population, not thirty per cent."
+        },
+        {
+          "id": "b",
+          "text": "Approximately three per cent.",
+          "explanation": "Correct. The glossary says Aboriginal and Torres Strait Islander peoples make up approximately three per cent of the Australian population."
+        },
+        {
+          "id": "c",
+          "text": "Approximately fifty per cent.",
+          "explanation": "The glossary gives approximately three per cent for Aboriginal and Torres Strait Islander peoples, not fifty per cent."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "The Aboriginal and Torres Strait Islander peoples of Australia make up approximately three per cent of the Australian population.",
+      "keyFact": "Aboriginal and Torres Strait Islander peoples make up approximately three per cent of the Australian population.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-002",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-first-peoples",
+      "section": "Indigenous",
+      "prompt": "In Australia, the term 'Indigenous' refers to",
+      "options": [
+        {
+          "id": "a",
+          "text": "the British and Irish free settlers who came to the early colonies.",
+          "explanation": "Early free settlers from Great Britain and Ireland are not Indigenous; the glossary defines Indigenous as the Aboriginal and/or Torres Strait Islander peoples of Australia."
+        },
+        {
+          "id": "b",
+          "text": "the migrants who arrived in Australia after World War II.",
+          "explanation": "Post-war migrants are not Indigenous; the glossary defines Indigenous as the Aboriginal and/or Torres Strait Islander peoples of Australia."
+        },
+        {
+          "id": "c",
+          "text": "the Aboriginal and/or Torres Strait Islander peoples of Australia.",
+          "explanation": "Correct. The glossary defines Indigenous as the Aboriginal and/or Torres Strait Islander peoples of Australia."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "The Aboriginal and/or Torres Strait Islander peoples of Australia",
+      "keyFact": "Indigenous is the glossary term for the Aboriginal and/or Torres Strait Islander peoples of Australia.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-003",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-first-peoples",
+      "section": "Aboriginal and Torres Strait Islander peoples",
+      "prompt": "Historically, Aboriginal people are from",
+      "options": [
+        {
+          "id": "a",
+          "text": "mainland Australia and Tasmania.",
+          "explanation": "Correct. The booklet says that historically Aboriginal people are from mainland Australia and Tasmania."
+        },
+        {
+          "id": "b",
+          "text": "the islands between northern Queensland and Papua New Guinea.",
+          "explanation": "The booklet places those islands as the home of Torres Strait Islander people, not Aboriginal people."
+        },
+        {
+          "id": "c",
+          "text": "the islands of Great Britain and Ireland.",
+          "explanation": "The booklet says Aboriginal people are from mainland Australia and Tasmania; Great Britain and Ireland are where early free settlers came from."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Historically, Aboriginal people are from mainland Australia and Tasmania.",
+      "keyFact": "Historically, Aboriginal people are from mainland Australia and Tasmania; Torres Strait Islander people are from islands between the northern tip of Queensland and Papua New Guinea.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-004",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-first-peoples",
+      "section": "Aboriginal and Torres Strait Islander peoples",
+      "prompt": "According to the archaeological record, when did Aboriginal peoples arrive in Australia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Between 6,500 and 4,000 years ago.",
+          "explanation": "The booklet gives the archaeological record as between 65,000 and 40,000 years ago, not 6,500 to 4,000 years ago."
+        },
+        {
+          "id": "b",
+          "text": "Between 65,000 and 40,000 years ago.",
+          "explanation": "Correct. The booklet says the archaeological record indicates that Aboriginal peoples arrived in Australia between 65,000 and 40,000 years ago."
+        },
+        {
+          "id": "c",
+          "text": "Between 650 and 400 years ago.",
+          "explanation": "The booklet dates the arrival of Aboriginal peoples to between 65,000 and 40,000 years ago, not a few hundred years ago."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "The archaeological record indicates that Aboriginal peoples arrived in Australia between 65,000 and 40,000 years ago",
+      "keyFact": "Archaeological evidence puts the arrival of Aboriginal peoples in Australia at between 65,000 and 40,000 years ago.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-005",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "Early days of European settlement",
+      "prompt": "European settlement in Australia started on",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 January 1901.",
+          "explanation": "The booklet dates the start of European settlement to 26 January 1788; 1901 is when the colonies were united into a federation."
+        },
+        {
+          "id": "b",
+          "text": "25 April 1915.",
+          "explanation": "25 April 1915 is the date of the Gallipoli landing, long after European settlement began."
+        },
+        {
+          "id": "c",
+          "text": "26 January 1788.",
+          "explanation": "Correct. The booklet says European settlement started when the first 11 convict ships arrived from Great Britain on 26 January 1788."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "European settlement started when the first 11 convict ships, which became known as the 'First Fleet', arrived from Great Britain on 26 January 1788.",
+      "keyFact": "European settlement started on 26 January 1788, when the First Fleet arrived from Great Britain.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-006",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "First Fleet",
+      "prompt": "The First Fleet sailed from Britain to",
+      "options": [
+        {
+          "id": "a",
+          "text": "establish a convict settlement in New South Wales.",
+          "explanation": "Correct. The glossary says the First Fleet set out from Britain under Captain Arthur Phillip to establish a convict settlement in New South Wales."
+        },
+        {
+          "id": "b",
+          "text": "bring migrants from Europe after World War II.",
+          "explanation": "The booklet describes the wave of migration from Europe as coming after World War II, not with the First Fleet in 1788."
+        },
+        {
+          "id": "c",
+          "text": "bring convicts back to Great Britain.",
+          "explanation": "The booklet says convicts were transported from Great Britain to the new colony of New South Wales, not the other way round."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "the group of 11 ships that set out from Britain under Captain Arthur Phillip to establish a convict settlement in New South Wales",
+      "keyFact": "The First Fleet of 11 ships set out from Britain to establish a convict settlement in New South Wales.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-007",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "Early days of European settlement",
+      "prompt": "Captain Arthur Phillip was",
+      "options": [
+        {
+          "id": "a",
+          "text": "a convict transported on the First Fleet.",
+          "explanation": "The booklet says the convicts were transported to the new colony; Captain Arthur Phillip was the first Governor of the colony of New South Wales."
+        },
+        {
+          "id": "b",
+          "text": "the first Governor of the colony of New South Wales.",
+          "explanation": "Correct. The booklet says the first Governor of the colony of New South Wales was Captain Arthur Phillip."
+        },
+        {
+          "id": "c",
+          "text": "the leader of the first gold rush in New South Wales and Victoria.",
+          "explanation": "The gold rush began in 1851 in New South Wales and Victoria, long after Captain Arthur Phillip arrived with the First Fleet in 1788."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "The first Governor of the colony of New South Wales was Captain Arthur Phillip.",
+      "keyFact": "Captain Arthur Phillip was the first Governor of the colony of New South Wales.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-008",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "Early days of European settlement",
+      "prompt": "In which year did the gold rush begin in New South Wales and Victoria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1851.",
+          "explanation": "Correct. The booklet says a gold rush began in 1851 when gold was discovered in the colonies of New South Wales and Victoria."
+        },
+        {
+          "id": "b",
+          "text": "1788.",
+          "explanation": "1788 is the year the First Fleet arrived, well before the gold rush."
+        },
+        {
+          "id": "c",
+          "text": "1901.",
+          "explanation": "1901 is the year the colonies were united into the Commonwealth of Australia, not the year the gold rush began."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "In 1851, a 'gold rush' began when gold was discovered in the colonies of New South Wales and Victoria.",
+      "keyFact": "A gold rush began in 1851 when gold was discovered in New South Wales and Victoria.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-009",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "Early days of European settlement",
+      "prompt": "Chinese people who arrived during the gold rush were",
+      "options": [
+        {
+          "id": "a",
+          "text": "the first large group of convicts sent to New South Wales.",
+          "explanation": "The convicts came with the First Fleet in 1788. The booklet says Chinese people arriving during the gold rush were the first large group of migrants not from Europe."
+        },
+        {
+          "id": "b",
+          "text": "the people who arrived after World War II.",
+          "explanation": "The booklet describes post-war migrants as a wave of non-British migration from Europe, not the first large group of migrants not from Europe."
+        },
+        {
+          "id": "c",
+          "text": "the first large group of migrants not from Europe.",
+          "explanation": "Correct. The booklet says Chinese people arriving during the gold rush were the first large group of migrants not from Europe."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Chinese people arriving at this time were the first large group of migrants not from Europe.",
+      "keyFact": "Chinese people arriving during the gold rush were the first large group of migrants not from Europe.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-010",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "In 1901, the separate colonies became a federation called",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Colony of Australia.",
+          "explanation": "The booklet says the federation of states was called the Commonwealth of Australia, not the Colony of Australia."
+        },
+        {
+          "id": "b",
+          "text": "the Commonwealth of Australia.",
+          "explanation": "Correct. The booklet says in 1901 the separate colonies were united into a federation of states called the Commonwealth of Australia."
+        },
+        {
+          "id": "c",
+          "text": "the United States of Australia.",
+          "explanation": "The booklet says the federation was called the Commonwealth of Australia, not the United States of Australia."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "In 1901, the separate colonies were united into a federation of states called the Commonwealth of Australia.",
+      "keyFact": "In 1901 the separate colonies were united into a federation of states called the Commonwealth of Australia.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-011",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "In which year were Aboriginal and Torres Strait Islander peoples first included in official population estimates?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1901.",
+          "explanation": "The population of about four million in 1901 did not include Aboriginal and Torres Strait Islander peoples; they were included only after the 1967 Referendum."
+        },
+        {
+          "id": "b",
+          "text": "1967.",
+          "explanation": "Correct. The booklet says it was not until after a Referendum in 1967 that Aboriginal and Torres Strait Islander peoples were included in official estimates of the Australian population."
+        },
+        {
+          "id": "c",
+          "text": "1851.",
+          "explanation": "1851 is the year the gold rush began in New South Wales and Victoria, not the year Aboriginal and Torres Strait Islander peoples were included in population estimates."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "This number did not include Aboriginal and Torres Strait Islander peoples, as it was not until after a Referendum in 1967 that they were included in official estimates of the Australian population.",
+      "keyFact": "Aboriginal and Torres Strait Islander peoples were not included in official population estimates until after the 1967 Referendum.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-012",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "Which migrants came to Australia in a wave after World War II?",
+      "options": [
+        {
+          "id": "a",
+          "text": "British migrants, encouraged by government programs.",
+          "explanation": "The booklet says there were programs to encourage British migrants in the first half of the 20th century; the post-war wave was non-British migration."
+        },
+        {
+          "id": "b",
+          "text": "Non-British migrants.",
+          "explanation": "Correct. The booklet says a wave of non-British migration came after World War II, when millions of people in Europe had to leave their homelands."
+        },
+        {
+          "id": "c",
+          "text": "Chinese gold seekers.",
+          "explanation": "The booklet describes Chinese people as the first large group of migrants not from Europe during the 1851 gold rush, not in the post-war wave."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "A wave of non-British migration came after World War II, when millions of people in Europe had to leave their homelands.",
+      "keyFact": "A wave of non-British migration came to Australia after World War II, when millions of people in Europe had to leave their homelands.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-013",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "Recent migration and refugee programs have brought people to Australia",
+      "options": [
+        {
+          "id": "a",
+          "text": "from all over the world.",
+          "explanation": "Correct. The booklet says that in recent years, migration and refugee programs have brought people to Australia from all over the world."
+        },
+        {
+          "id": "b",
+          "text": "mainly from Great Britain and Ireland.",
+          "explanation": "The booklet says recent programs brought people from all over the world; Great Britain and Ireland are where early free settlers came from."
+        },
+        {
+          "id": "c",
+          "text": "only from Europe.",
+          "explanation": "The booklet says recent programs have brought people from all over the world, not only from Europe."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "In recent years, our migration and refugee programs have brought people to Australia from all over the world.",
+      "keyFact": "Recent migration and refugee programs have brought people to Australia from all over the world.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-014",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-languages",
+      "section": "The nation of Australia",
+      "prompt": "What is Australia's national language?",
+      "options": [
+        {
+          "id": "a",
+          "text": "English and French.",
+          "explanation": "The booklet says Australia's national language is English; French is not named as a national language."
+        },
+        {
+          "id": "b",
+          "text": "Aboriginal languages.",
+          "explanation": "The booklet says more than 100 Aboriginal and Torres Strait Islander languages are valued, but the national language is English."
+        },
+        {
+          "id": "c",
+          "text": "English.",
+          "explanation": "Correct. The booklet says Australia's national language is English and that it is part of our national identity."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Australia's national language is English.",
+      "keyFact": "English is Australia's national language and part of our national identity.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-015",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-languages",
+      "section": "The nation of Australia",
+      "prompt": "How many distinct Aboriginal and Torres Strait Islander languages are valued in Australia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fewer than ten distinct languages.",
+          "explanation": "The booklet says more than 100 distinct Aboriginal and Torres Strait Islander languages are valued, not fewer than ten."
+        },
+        {
+          "id": "b",
+          "text": "More than 100.",
+          "explanation": "Correct. The booklet says other languages are also valued, including more than 100 distinct Aboriginal and Torres Strait Islander languages."
+        },
+        {
+          "id": "c",
+          "text": "About fifty distinct languages.",
+          "explanation": "The booklet says more than 100 distinct Aboriginal and Torres Strait Islander languages are valued, not about fifty."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Other languages are also valued, including more than 100 distinct Aboriginal and Torres Strait Islander languages.",
+      "keyFact": "More than 100 distinct Aboriginal and Torres Strait Islander languages are valued in Australia.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-016",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-languages",
+      "section": "The nation of Australia",
+      "prompt": "Migrants should learn and use English to help them",
+      "options": [
+        {
+          "id": "a",
+          "text": "participate in Australian society.",
+          "explanation": "Correct. The booklet says migrants should learn and use English to help them participate in Australian society."
+        },
+        {
+          "id": "b",
+          "text": "replace the other languages spoken in Australia.",
+          "explanation": "The booklet says other languages are also valued, including more than 100 distinct Aboriginal and Torres Strait Islander languages; they are not replaced."
+        },
+        {
+          "id": "c",
+          "text": "keep their own language and not learn English.",
+          "explanation": "The booklet says other languages are valued, but migrants should learn and use English to help them participate in Australian society."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "In keeping with Australian values, migrants should learn and use English to help them participate in Australian society.",
+      "keyFact": "Australian values encourage migrants to learn and use English so they can take part in Australian society.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-017",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "Sam, a visitor from interstate, is chairing a meeting. What can Sam deliver?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An Acknowledgement of Country.",
+          "explanation": "Correct. The booklet says anyone can deliver an Acknowledgement of Country, so a visitor from interstate can deliver one."
+        },
+        {
+          "id": "b",
+          "text": "A Welcome to Country.",
+          "explanation": "A Welcome to Country is performed by an Aboriginal or Torres Strait Islander custodian of the local region, not by a visitor."
+        },
+        {
+          "id": "c",
+          "text": "A Welcome to Country in English.",
+          "explanation": "A Welcome to Country, even in English, is performed by an Aboriginal or Torres Strait Islander custodian of the local region."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Anyone can deliver an Acknowledgement of Country.",
+      "keyFact": "Anyone can deliver an Acknowledgement of Country, but only an Aboriginal or Torres Strait Islander custodian gives a Welcome to Country.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p1a-018",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "A Welcome to Country is usually",
+      "options": [
+        {
+          "id": "a",
+          "text": "the last item of proceedings at an event.",
+          "explanation": "The booklet says a Welcome to Country is usually the first item of proceedings to open an event, not the last."
+        },
+        {
+          "id": "b",
+          "text": "part of the Welcome and Housekeeping at meetings.",
+          "explanation": "The Welcome and Housekeeping is where an Acknowledgement of Country is usually delivered; a Welcome to Country is usually the first item of proceedings."
+        },
+        {
+          "id": "c",
+          "text": "the first item of proceedings to open an event.",
+          "explanation": "Correct. The booklet says a Welcome to Country is usually the first item of proceedings to open an event."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "A Welcome to Country is usually the first item of proceedings to open an event.",
+      "keyFact": "A Welcome to Country usually opens an event as its first item.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-019",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "At a meeting, the Chair pays respect to Traditional Custodians. What is this called?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An Acknowledgement of Country.",
+          "explanation": "Correct. The booklet says an Acknowledgement of Country recognises that the gathering is on Aboriginal or Torres Strait Islander land and pays respect to Traditional Custodians."
+        },
+        {
+          "id": "b",
+          "text": "A Welcome to Country.",
+          "explanation": "A Welcome to Country is performed by an Aboriginal or Torres Strait Islander custodian of the local region, welcoming visitors to their traditional land; paying respect to Traditional Custodians is an Acknowledgement of Country."
+        },
+        {
+          "id": "c",
+          "text": "A smoking ceremony performed by the Chair.",
+          "explanation": "A smoking ceremony is one form a Welcome to Country can take, performed by a custodian; the Chair does not perform it."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "An Acknowledgement of Country is an opportunity to recognise that the gathering is on Aboriginal or Torres Strait Islander land; pay respect to Traditional Custodians, particularly Elders past and present; and pay respect to Aboriginal and Torres Strait Islander peoples in attendance.",
+      "keyFact": "An Acknowledgement of Country recognises that the gathering is on Aboriginal or Torres Strait Islander land and pays respect to Traditional Custodians.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p1a-020",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "Welcome to Country and Acknowledgement of Country are performed to",
+      "options": [
+        {
+          "id": "a",
+          "text": "show respect for Aboriginal and Torres Strait Islander peoples.",
+          "explanation": "Correct. The booklet says these practices are performed to show respect for Aboriginal and Torres Strait Islander peoples."
+        },
+        {
+          "id": "b",
+          "text": "remember Australians who served and died in wars.",
+          "explanation": "The booklet says Anzac Day remembers Australians who served and died in wars; these practices show respect for Aboriginal and Torres Strait Islander peoples."
+        },
+        {
+          "id": "c",
+          "text": "mark the anniversary of the arrival of the First Fleet from Great Britain.",
+          "explanation": "The booklet says Australia Day marks the anniversary of the First Fleet's arrival; these practices show respect for Aboriginal and Torres Strait Islander peoples."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "These practices are performed to show respect for Aboriginal and Torres Strait Islander peoples.",
+      "keyFact": "Welcome to Country and Acknowledgement of Country are performed to show respect for Aboriginal and Torres Strait Islander peoples.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-021",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-australia-day",
+      "section": "Australia Day",
+      "prompt": "On what date each year do we celebrate Australia Day?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 April, the date of Anzac Day.",
+          "explanation": "25 April is the date of Anzac Day, which commemorates the Gallipoli landing in 1915, not Australia Day."
+        },
+        {
+          "id": "b",
+          "text": "26 January.",
+          "explanation": "Correct. The booklet says on 26 January each year, we celebrate Australia Day."
+        },
+        {
+          "id": "c",
+          "text": "1 January, New Year's Day.",
+          "explanation": "The booklet says Australia Day is celebrated on 26 January each year, the anniversary of the First Fleet's arrival in 1788, not 1 January."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "On 26 January each year, we celebrate Australia Day.",
+      "keyFact": "Australia Day is celebrated each year on 26 January.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-022",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-australia-day",
+      "section": "Australia Day",
+      "prompt": "Australia Day is the anniversary of",
+      "options": [
+        {
+          "id": "a",
+          "text": "the arrival of the First Fleet from Great Britain in 1788.",
+          "explanation": "Correct. The booklet says Australia Day is the anniversary of the arrival of the First Fleet from Great Britain in 1788."
+        },
+        {
+          "id": "b",
+          "text": "the federation of the colonies into the Commonwealth of Australia in 1901.",
+          "explanation": "The booklet says Australia Day is the anniversary of the First Fleet's arrival in 1788; federation in 1901 is a different event."
+        },
+        {
+          "id": "c",
+          "text": "the landing at Gallipoli in 1915.",
+          "explanation": "The Gallipoli landing on 25 April 1915 is the event Anzac Day is named after, not the event Australia Day marks."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Australia Day is a public holiday in every state and territory in Australia. It is the anniversary of the arrival of the First Fleet from Great Britain in 1788.",
+      "keyFact": "Australia Day is the anniversary of the arrival of the First Fleet from Great Britain in 1788.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-023",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-australia-day",
+      "section": "Australia Day",
+      "prompt": "Australia Day is a public holiday in",
+      "options": [
+        {
+          "id": "a",
+          "text": "only in the Australian Capital Territory.",
+          "explanation": "The booklet says Australia Day is a public holiday in every state and territory in Australia, not only in the Australian Capital Territory."
+        },
+        {
+          "id": "b",
+          "text": "the six states, but not the territories.",
+          "explanation": "The booklet says Australia Day is a public holiday in every state and territory, including the two mainland territories."
+        },
+        {
+          "id": "c",
+          "text": "every state and territory in Australia.",
+          "explanation": "Correct. The booklet says Australia Day is a public holiday in every state and territory in Australia."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Australia Day is a public holiday in every state and territory in Australia.",
+      "keyFact": "Australia Day is a public holiday in every state and territory in Australia.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-024",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-anzac-day",
+      "section": "Anzac Day",
+      "prompt": "Anzac Day is commemorated on",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 April each year.",
+          "explanation": "Correct. The booklet says Anzac Day is commemorated on 25 April each year."
+        },
+        {
+          "id": "b",
+          "text": "26 January each year.",
+          "explanation": "26 January is the date of Australia Day, not Anzac Day."
+        },
+        {
+          "id": "c",
+          "text": "25 December each year.",
+          "explanation": "The booklet says Anzac Day is commemorated on 25 April each year, not 25 December."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Anzac Day is commemorated on 25 April each year.",
+      "keyFact": "Anzac Day is commemorated each year on 25 April, the date of the 1915 landing at Gallipoli.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-025",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-anzac-day",
+      "section": "Anzac Day",
+      "prompt": "Anzac Day is named after the",
+      "options": [
+        {
+          "id": "a",
+          "text": "Australian and British Army Corps, which landed at Gallipoli.",
+          "explanation": "Anzac Day is named after the Australian and New Zealand Army Corps; the booklet does not name a British corps."
+        },
+        {
+          "id": "b",
+          "text": "Australian and New Zealand Army Corps.",
+          "explanation": "Correct. The booklet says Anzac Day is named after the Australian and New Zealand Army Corps, which landed at Gallipoli in 1915."
+        },
+        {
+          "id": "c",
+          "text": "Australian and Canadian Army Corps, which landed at Gallipoli.",
+          "explanation": "Anzac Day is named after the Australian and New Zealand Army Corps, not a corps from Canada."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Anzac Day is named after the Australian and New Zealand Army Corps",
+      "keyFact": "Anzac Day is named after the Australian and New Zealand Army Corps, which landed at Gallipoli on 25 April 1915.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-026",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-anzac-day",
+      "section": "Anzac Day",
+      "prompt": "Anzac Day is a day to honour",
+      "options": [
+        {
+          "id": "a",
+          "text": "the courage and commitment of all servicemen and women.",
+          "explanation": "Correct. The booklet says Anzac Day also honours the courage and commitment of all servicemen and women."
+        },
+        {
+          "id": "b",
+          "text": "the contribution that every Australian makes to our nation.",
+          "explanation": "The booklet says Australia Day celebrates the contribution that every Australian makes; Anzac Day honours the courage and commitment of servicemen and women."
+        },
+        {
+          "id": "c",
+          "text": "the arrival of the First Fleet from Great Britain.",
+          "explanation": "The First Fleet arrived in 1788, and the booklet says its arrival is marked on Australia Day, not Anzac Day."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "We also honour the courage and commitment of all servicemen and women and reflect on the many different meanings of war.",
+      "keyFact": "Anzac Day honours the courage and commitment of all servicemen and women.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-027",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-first-peoples",
+      "section": "Aboriginal and Torres Strait Islander peoples",
+      "prompt": "Aboriginal and Torres Strait Islander peoples have",
+      "options": [
+        {
+          "id": "a",
+          "text": "cultures that began when European settlement started in 1788.",
+          "explanation": "The booklet says Aboriginal and Torres Strait Islander peoples have the oldest continuous cultures and traditions in the world, long before European settlement began in 1788."
+        },
+        {
+          "id": "b",
+          "text": "the oldest continuous cultures and traditions in the world.",
+          "explanation": "Correct. The booklet says Australia's first inhabitants, the Aboriginal and Torres Strait Islander peoples, have the oldest continuous cultures and traditions in the world."
+        },
+        {
+          "id": "c",
+          "text": "a single language shared across all of Australia.",
+          "explanation": "The booklet says more than 100 distinct Aboriginal and Torres Strait Islander languages are valued, so there is not one shared language."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Australia's first inhabitants are the Aboriginal and Torres Strait Islander peoples, who have the oldest continuous cultures and traditions in the world.",
+      "keyFact": "Aboriginal and Torres Strait Islander peoples have the oldest continuous cultures and traditions in the world.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-028",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-first-peoples",
+      "section": "Aboriginal and Torres Strait Islander peoples",
+      "prompt": "Who are the original inhabitants of the land in Australia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convicts who were sent on the First Fleet in 1788.",
+          "explanation": "The First Fleet arrived in 1788, long after Aboriginal and Torres Strait Islander peoples had been living on the land."
+        },
+        {
+          "id": "b",
+          "text": "Free settlers who came from Great Britain and Ireland.",
+          "explanation": "Early free settlers came from Great Britain and Ireland after European settlement began in 1788; they were not the original inhabitants."
+        },
+        {
+          "id": "c",
+          "text": "The Aboriginal and Torres Strait Islander peoples.",
+          "explanation": "Correct. The glossary says the Aboriginal and Torres Strait Islander peoples are the original inhabitants of the land in Australia."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "the Aboriginal and Torres Strait Islander peoples are the original inhabitants of the land in Australia",
+      "keyFact": "The Aboriginal and Torres Strait Islander peoples are the original inhabitants of the land in Australia.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-029",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-first-peoples",
+      "section": "Aboriginal and Torres Strait Islander peoples",
+      "prompt": "Torres Strait Islander people are from",
+      "options": [
+        {
+          "id": "a",
+          "text": "the mainland of Australia and the island of Tasmania.",
+          "explanation": "The booklet says Aboriginal people are from mainland Australia and Tasmania; Torres Strait Islander people are from islands further north."
+        },
+        {
+          "id": "b",
+          "text": "islands between northern Queensland and Papua New Guinea.",
+          "explanation": "Correct. The booklet says Torres Strait Islander people are from islands between the northern tip of Queensland and Papua New Guinea."
+        },
+        {
+          "id": "c",
+          "text": "the islands of Bass Strait, south of Victoria and Tasmania.",
+          "explanation": "The booklet places Torres Strait Islander people on islands between the northern tip of Queensland and Papua New Guinea, not in Bass Strait."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Torres Strait Islander people are from islands between the northern tip of Queensland and Papua New Guinea.",
+      "keyFact": "Torres Strait Islander people are from islands between the northern tip of Queensland and Papua New Guinea.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-030",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-first-peoples",
+      "section": "Aboriginal and Torres Strait Islander peoples",
+      "prompt": "Aboriginal and Torres Strait Islander peoples' connection to the land is shown in",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Constitution established in 1901.",
+          "explanation": "The booklet says the deep connection with the land is expressed in stories, art and dance, not in the Constitution."
+        },
+        {
+          "id": "b",
+          "text": "the Commonwealth Coat of Arms.",
+          "explanation": "The booklet says the connection with the land is expressed in stories, art and dance; the Commonwealth Coat of Arms is the official symbol of the Commonwealth."
+        },
+        {
+          "id": "c",
+          "text": "their stories, art and dance.",
+          "explanation": "Correct. The booklet says Aboriginal and Torres Strait Islander peoples have a deep connection with the land, which is expressed in their stories, art and dance."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Aboriginal and Torres Strait Islander peoples have age-old beliefs and traditions that still guide them today. They have a deep connection with the land, which is expressed in their stories, art and dance.",
+      "keyFact": "Aboriginal and Torres Strait Islander peoples' deep connection with the land is expressed in their stories, art and dance.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-031",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "Early days of European settlement",
+      "prompt": "How many convict ships were in the First Fleet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "six.",
+          "explanation": "The booklet says the first 11 convict ships became known as the First Fleet, not six."
+        },
+        {
+          "id": "b",
+          "text": "11.",
+          "explanation": "Correct. The booklet says the first 11 convict ships, which became known as the 'First Fleet', arrived from Great Britain on 26 January 1788."
+        },
+        {
+          "id": "c",
+          "text": "twenty-one.",
+          "explanation": "The booklet says the First Fleet was 11 convict ships, not twenty-one."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "the first 11 convict ships, which became known as the 'First Fleet'",
+      "keyFact": "The First Fleet was 11 convict ships, arriving from Great Britain on 26 January 1788.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-032",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "First Fleet",
+      "prompt": "Where did the First Fleet land on 26 January 1788?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Port Arthur.",
+          "explanation": "The booklet says the First Fleet landed at Sydney Cove; Port Arthur is a Tasmanian icon named in the booklet."
+        },
+        {
+          "id": "b",
+          "text": "Sydney Cove.",
+          "explanation": "Correct. The booklet says the First Fleet landed at Sydney Cove on 26 January 1788."
+        },
+        {
+          "id": "c",
+          "text": "Gallipoli.",
+          "explanation": "Gallipoli is where the Australian and New Zealand Army Corps landed in 1915, not where the First Fleet landed in 1788."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "The First Fleet landed at Sydney Cove on 26 January 1788.",
+      "keyFact": "The First Fleet landed at Sydney Cove on 26 January 1788.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-033",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "Early days of European settlement",
+      "prompt": "The British Government transported convicts to New South Wales because",
+      "options": [
+        {
+          "id": "a",
+          "text": "gold had been discovered in New South Wales and Victoria.",
+          "explanation": "Gold was discovered in New South Wales and Victoria in 1851, long after convicts were first sent in 1788."
+        },
+        {
+          "id": "b",
+          "text": "British jails could not hold the large number imprisoned.",
+          "explanation": "Correct. The booklet says British laws were harsh and the jails could not hold the large number of people imprisoned for their crimes."
+        },
+        {
+          "id": "c",
+          "text": "free settlers in the new colony had asked for convict workers.",
+          "explanation": "The booklet gives the reason as British jails being unable to hold the large number of people imprisoned, not a request from free settlers."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "At this time British laws were harsh and the jails could not hold the large number of people imprisoned for their crimes.",
+      "keyFact": "British jails could not hold the large number of people imprisoned, so convicts were transported to New South Wales.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-034",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "Early days of European settlement",
+      "prompt": "Early free settlers in Australia came from",
+      "options": [
+        {
+          "id": "a",
+          "text": "China and the Pacific islands.",
+          "explanation": "The booklet says Chinese people were the first large group of migrants not from Europe during the gold rush; early free settlers came from Great Britain and Ireland."
+        },
+        {
+          "id": "b",
+          "text": "Great Britain and Ireland.",
+          "explanation": "Correct. The booklet says early free settlers came from Great Britain and Ireland, and this British and Irish heritage has had a major influence on Australia."
+        },
+        {
+          "id": "c",
+          "text": "Europe, but not Great Britain or Ireland.",
+          "explanation": "The booklet names Great Britain and Ireland as the origin of the early free settlers."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Early free settlers came from Great Britain and Ireland.",
+      "keyFact": "Early free settlers came from Great Britain and Ireland, and their British and Irish heritage has had a major influence on Australia.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-035",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-european-settlement",
+      "section": "Early days of European settlement",
+      "prompt": "After the gold rush began in 1851, Australia's population",
+      "options": [
+        {
+          "id": "a",
+          "text": "more than doubled in 10 years.",
+          "explanation": "Correct. The booklet says that in 10 years, Australia's population more than doubled after the gold rush began."
+        },
+        {
+          "id": "b",
+          "text": "fell by half in 10 years.",
+          "explanation": "The booklet says the population more than doubled in 10 years, so it did not fall by half."
+        },
+        {
+          "id": "c",
+          "text": "stayed about the same for decades.",
+          "explanation": "The booklet says Australia's population more than doubled in 10 years after the gold rush began."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "In 10 years, Australia's population more than doubled.",
+      "keyFact": "Australia's population more than doubled in the 10 years after the gold rush began in 1851.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-036",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "In 1901, Australia's population was about",
+      "options": [
+        {
+          "id": "a",
+          "text": "forty million.",
+          "explanation": "The booklet says Australia's population was about four million in 1901, not forty million."
+        },
+        {
+          "id": "b",
+          "text": "four hundred thousand.",
+          "explanation": "The booklet says Australia's population was about four million in 1901, not four hundred thousand."
+        },
+        {
+          "id": "c",
+          "text": "four million.",
+          "explanation": "Correct. The booklet says Australia's population was about four million in 1901, and this number did not include Aboriginal and Torres Strait Islander peoples."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "In 1901, Australia's population was about four million.",
+      "keyFact": "In 1901, Australia's population was about four million, not including Aboriginal and Torres Strait Islander peoples.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-037",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "When were Australia's national parliament, government and High Court established?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In 1788, when the First Fleet arrived from Great Britain.",
+          "explanation": "The First Fleet arrived in 1788; the booklet says the national institutions were established in 1901, under the new Australian Constitution."
+        },
+        {
+          "id": "b",
+          "text": "In 1901, under the new Australian Constitution.",
+          "explanation": "Correct. The booklet says it was at federation that our national democratic institutions, including our national parliament, government and the High Court, were established."
+        },
+        {
+          "id": "c",
+          "text": "In 1967, after a Referendum.",
+          "explanation": "The booklet links the 1967 Referendum to including Aboriginal and Torres Strait Islander peoples in official population estimates; the institutions were established in 1901."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "our national democratic institutions, including our national parliament, government and the High Court were established under the new Australian Constitution.",
+      "keyFact": "Australia's national parliament, government and High Court were established at federation in 1901 under the new Constitution.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-038",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "Which event happened in 1901?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The First Fleet arrived from Great Britain.",
+          "explanation": "The First Fleet arrived from Great Britain on 26 January 1788, not in 1901."
+        },
+        {
+          "id": "b",
+          "text": "The separate colonies were united into a federation.",
+          "explanation": "Correct. The booklet says in 1901 the separate colonies were united into a federation of states called the Commonwealth of Australia."
+        },
+        {
+          "id": "c",
+          "text": "A gold rush began in the colonies of New South Wales and Victoria.",
+          "explanation": "The gold rush began in 1851 when gold was discovered in New South Wales and Victoria, not in 1901."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "In 1901, the separate colonies were united into a federation of states called the Commonwealth of Australia.",
+      "keyFact": "In 1901 the separate colonies were united into a federation, while the First Fleet arrived in 1788.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-039",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "In the first half of the 20th century, there were programs to encourage",
+      "options": [
+        {
+          "id": "a",
+          "text": "British migrants to settle in Australia.",
+          "explanation": "Correct. The booklet says there were programs to actively encourage British migrants to settle here, and many did."
+        },
+        {
+          "id": "b",
+          "text": "Chinese migrants to join the gold rush.",
+          "explanation": "The booklet says the programs encouraged British migrants; Chinese people arrived during the 1851 gold rush, not through these programs."
+        },
+        {
+          "id": "c",
+          "text": "migrants from Europe after World War II.",
+          "explanation": "The booklet describes the wave from Europe after World War II as non-British migration, not as the programs for British migrants in the first half of the 20th century."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "There were programs to actively encourage British migrants to settle here, and many did.",
+      "keyFact": "In the first half of the 20th century, programs actively encouraged British migrants to settle in Australia.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-040",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "A local custodian welcomes visitors to their traditional land. This practice is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "an Acknowledgement of Country.",
+          "explanation": "An Acknowledgement of Country recognises that the gathering is on Aboriginal or Torres Strait Islander land and pays respect; it is not the welcoming of visitors to the land."
+        },
+        {
+          "id": "b",
+          "text": "a Welcome to Country.",
+          "explanation": "Correct. The booklet says a Welcome to Country is performed by an Aboriginal or Torres Strait Islander custodian of the local region, welcoming visitors to their traditional land."
+        },
+        {
+          "id": "c",
+          "text": "a citizenship ceremony.",
+          "explanation": "A citizenship ceremony is a different event; a Welcome to Country is a cultural practice performed by a custodian of the local region."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "A Welcome to Country is a cultural practice performed by an Aboriginal or Torres Strait Islander custodian of the local region, welcoming visitors to their traditional land.",
+      "keyFact": "A Welcome to Country is performed by an Aboriginal or Torres Strait Islander custodian of the local region.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p1a-041",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "A Welcome to Country can take the form of",
+      "options": [
+        {
+          "id": "a",
+          "text": "a national anthem performance at the start of the event.",
+          "explanation": "The booklet lists songs, dances, smoking ceremonies and speeches in traditional language or English as forms of a Welcome to Country, not an anthem performance."
+        },
+        {
+          "id": "b",
+          "text": "songs, dances or smoking ceremonies.",
+          "explanation": "Correct. The booklet says a Welcome to Country can take place through many forms, including songs, dances, smoking ceremonies or speeches."
+        },
+        {
+          "id": "c",
+          "text": "raising the National Flag.",
+          "explanation": "Raising the National Flag is not listed as a form of a Welcome to Country; the booklet lists songs, dances, smoking ceremonies and speeches."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "A Welcome to Country can take place through many forms, including songs, dances, smoking ceremonies or speeches in traditional language or English.",
+      "keyFact": "A Welcome to Country can take many forms, including songs, dances, smoking ceremonies or speeches.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-042",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "Traditionally, a Welcome to Country was performed to",
+      "options": [
+        {
+          "id": "a",
+          "text": "ensure visitors had a safe and protected journey.",
+          "explanation": "Correct. The booklet says a Welcome to Country was traditionally performed to ensure visitors had a safe and protected journey during their time on that land."
+        },
+        {
+          "id": "b",
+          "text": "mark the start of a new year.",
+          "explanation": "The booklet says a Welcome to Country was traditionally performed to ensure visitors had a safe and protected journey, not to mark a new year."
+        },
+        {
+          "id": "c",
+          "text": "remember the Australians who served and died in wars.",
+          "explanation": "Remembering Australians who served and died in wars is the purpose of Anzac Day, not of a Welcome to Country."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "A Welcome to Country is a cultural practice performed by an Aboriginal or Torres Strait Islander custodian of the local region, welcoming visitors to their traditional land. This was traditionally performed to ensure visitors had a safe and protected journey during their time on that land.",
+      "keyFact": "A Welcome to Country was traditionally performed to ensure visitors had a safe and protected journey on that land.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p1a-043",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "At meetings and events, an Acknowledgement of Country is generally done by",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Chair or Master of Ceremonies.",
+          "explanation": "Correct. The booklet says anyone can deliver an Acknowledgement of Country, and at meetings and events the Chair or Master of Ceremonies generally does."
+        },
+        {
+          "id": "b",
+          "text": "only an Aboriginal or Torres Strait Islander custodian of the region.",
+          "explanation": "Anyone can deliver an Acknowledgement of Country; only a custodian of the local region performs a Welcome to Country."
+        },
+        {
+          "id": "c",
+          "text": "only the Chair, never a visitor.",
+          "explanation": "The booklet says anyone can deliver an Acknowledgement of Country, so a visitor may deliver one too."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Anyone can deliver an Acknowledgement of Country. At meetings/events, this would generally be done by the Chair or Master of Ceremonies.",
+      "keyFact": "Anyone can deliver an Acknowledgement of Country, and at meetings the Chair or Master of Ceremonies usually does.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p1a-044",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-australia-day",
+      "section": "Australia Day",
+      "prompt": "During Australia Day celebrations, who announces the Australian of the Year Awards?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Prime Minister.",
+          "explanation": "Correct. The booklet says the Prime Minister announces the Australian of the Year Awards in Canberra during Australia Day celebrations."
+        },
+        {
+          "id": "b",
+          "text": "The Governor-General.",
+          "explanation": "The booklet says the Prime Minister announces the Australian of the Year Awards in Canberra during Australia Day celebrations."
+        },
+        {
+          "id": "c",
+          "text": "The Chair of the local council.",
+          "explanation": "The booklet says the Prime Minister announces the Australian of the Year Awards in Canberra; a local council chair is not named."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "During Australia Day celebrations, the Prime Minister announces the Australian of the Year Awards in Canberra.",
+      "keyFact": "The Prime Minister announces the Australian of the Year Awards in Canberra during Australia Day celebrations.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-045",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-australia-day",
+      "section": "Australia Day",
+      "prompt": "Australia Day is marked by events across Australia, including",
+      "options": [
+        {
+          "id": "a",
+          "text": "special citizenship ceremonies.",
+          "explanation": "Correct. The booklet says Australia Day is marked by events across Australia, including special citizenship ceremonies."
+        },
+        {
+          "id": "b",
+          "text": "federal elections.",
+          "explanation": "The booklet says the events marking Australia Day include special citizenship ceremonies; federal elections are not listed."
+        },
+        {
+          "id": "c",
+          "text": "the anniversary of the Gallipoli landing.",
+          "explanation": "The booklet says the Gallipoli landing is commemorated on Anzac Day, 25 April, not at Australia Day events."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Australia Day is marked by events across Australia, including special citizenship ceremonies.",
+      "keyFact": "Australia Day is marked by events across Australia, including special citizenship ceremonies.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-046",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-anzac-day",
+      "section": "Anzac Day",
+      "prompt": "The Australian and New Zealand Army Corps landed at Gallipoli on",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 April 1915.",
+          "explanation": "Correct. The booklet says the Australian and New Zealand Army Corps landed at Gallipoli on 25 April 1915, during World War I."
+        },
+        {
+          "id": "b",
+          "text": "26 January 1788.",
+          "explanation": "26 January 1788 is the date the First Fleet arrived; the Gallipoli landing was on 25 April 1915."
+        },
+        {
+          "id": "c",
+          "text": "25 December 1915.",
+          "explanation": "The booklet gives 25 April 1915 as the date of the Gallipoli landing, not 25 December."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Anzac Day is named after the Australian and New Zealand Army Corps, which landed at Gallipoli in Türkiye during World War I on 25 April 1915.",
+      "keyFact": "The Australian and New Zealand Army Corps landed at Gallipoli on 25 April 1915.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p1a-047",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-anzac-day",
+      "section": "Anzac Day",
+      "prompt": "Which solemn day remembers Australians who served and died in wars?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Australia Day.",
+          "explanation": "Australia Day, on 26 January, celebrates the contribution that every Australian makes; Anzac Day is the solemn day of remembrance."
+        },
+        {
+          "id": "b",
+          "text": "Anzac Day.",
+          "explanation": "Correct. The booklet says Anzac Day is a solemn day when we remember the sacrifice of all Australians who served and died in wars, conflicts and peacekeeping operations."
+        },
+        {
+          "id": "c",
+          "text": "The day of the First Fleet.",
+          "explanation": "The First Fleet's arrival is marked on Australia Day, 26 January; Anzac Day is the day to remember Australians who served and died in wars."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Anzac Day is a solemn day when we remember the sacrifice of all Australians who served and died in wars, conflicts and peacekeeping operations.",
+      "keyFact": "Anzac Day is a solemn day when we remember Australians who served and died in wars, conflicts and peacekeeping operations.",
+      "origin": "generated",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "findings": [
+    {
+      "id": "p3a-006",
+      "severity": "blocker",
+      "issue": "No option is correct. The first-pass fix overwrote the keyed option's text. correctOptionId is \"b\", but b now reads \"overturn a decision of the High Court.\" (one of the distractors the first pass suggested), while b's explanation still says \"Correct. The booklet says citizens can contact their elected representative to raise their concerns about government policy.\" The true answer (\"raise their concerns about government policy\") does not appear in any option, so a learner who picks the booklet answer cannot find it, and choosing b is marked correct for a false statement.",
+      "suggestedFix": "Set b.text to \"raise concerns about government policy.\" (39 chars, so it is no longer the longest). Replace c (\"change a law without Parliament.\") with \"overturn a decision of the High Court.\", explanation: \"The High Court has the ultimate power to apply and interpret the laws of Australia. Citizens contact their representative to raise concerns about government policy.\" Keep a as it is. sourceQuote stays \"Australian citizens can contact their elected representative to raise their concerns about government policy.\""
+    },
+    {
+      "id": "p3b-007",
+      "severity": "fix",
+      "issue": "The re-pointed question was not synced. The question now tests \"rights recognised by the Constitution\", but the sourceQuote is still the old Premier line (\"The leader of a state government is the Premier and the leader of a territory government is the Chief Minister.\"). That line does not prove the answer, and it is the passage highlighted for the learner. Also, distractors b \"The territories.\" and c \"The Northern Territory.\" stand or fall together (the NT is a territory), so a learner can eliminate both without knowing the fact.",
+      "suggestedFix": "sourceQuote: \"States have rights recognised by the Constitution while territories do not.\" (section \"State and territory government\" is unchanged). Replace c with \"Local councils.\", explanation: \"The booklet says it is the states that have rights recognised by the Constitution. Local councils plan and deliver services to their local community.\""
+    },
+    {
+      "id": "p3a-004",
+      "severity": "fix",
+      "issue": "The re-angled question was not synced. It now tests the fine for not voting, but the sourceQuote is still \"Voting is compulsory in Australian elections, or if there are referenda on constitutional change.\", which does not mention a fine. Over-correction giveaway: the correct option \"He may have to pay a fine.\" (26 chars) is about half the length of both distractors (49 and 51), and it is the only plain, unhedged one.",
+      "suggestedFix": "sourceQuote: \"If you do not vote in an election and do not have a good reason for not voting, you may have to pay a fine.\" (section \"Voting\" is unchanged). Even out the lengths, e.g. a \"He may have to pay a fine for not voting.\", b \"Nothing, because voting is optional.\", c \"He will lose his right to vote.\""
+    },
+    {
+      "id": "p3a-018",
+      "severity": "fix",
+      "issue": "The first-pass finding was only partly resolved.\n(1) The correct option (66 chars) is still conspicuously the longest (1.4x the 48-char distractor), and it is the only option that lists several office-holders.\n(2) Distractor a has a self-refuting clause again: \"Federal judges, who interpret and apply the law.\" The clause tells the learner it is judicial power, and the first pass asked for no tell-tale clause.\n(3) The explanation for c says the Executive \"includes only the Prime Minister, ministers and the Governor-General\". The booklet says \"includes\" (not exhaustive), and line 55 also gives \"the Cabinet\" as an example of the executive.",
+      "suggestedFix": "Correct: \"The Prime Minister and government ministers.\" Distractors: \"The judges of the High Court of Australia.\" and \"The members of a jury in a criminal trial.\" Keep the Prime Minister in the keyed option so the answer does not hinge on the Governor-General tension in section 7.5. Explanation for c: \"A jury is a group of ordinary Australian citizens randomly chosen from the general population. The Executive includes the Prime Minister, Australian government ministers and the Governor-General.\""
+    },
+    {
+      "id": "p3a-024",
+      "severity": "fix",
+      "issue": "Giveaway. The re-pointed correct option is the list item copied verbatim (80 chars). That is 1.4x the longest distractor (56) and 1.7x the other (47), and it is the only option that reads like booklet text.",
+      "suggestedFix": "Correct: \"the Australian Government, its ministers and federal judges.\" Distractors: \"the Premiers and ministers of each state government.\" and \"the mayors and councillors of each local council.\" Keep the sourceQuote and sourceContext as they are."
+    },
+    {
+      "id": "p3a-033",
+      "severity": "fix",
+      "issue": "Over-correction giveaway. The correct option \"all voters.\" (11 chars) is about a third the length of the distractors (27 and 34). It is the only unqualified option against two \"only ...\" options, so a test-wise learner picks it without knowing the fact. The stem is a direct question ending in \"?\", but all the options start in lowercase (rule 7).",
+      "suggestedFix": "Options: \"All enrolled voters across Australia.\" / \"Members of the Australian Parliament.\" / \"The judges of the High Court of Australia.\" Update the explanations: the glossary says a referendum is \"a vote by all voters on a proposed change to the Australian Constitution\"."
+    },
+    {
+      "id": "p3b-038",
+      "severity": "fix",
+      "issue": "Absurd distractors. \"The Australian Federal Police.\" and \"The Australian Electoral Commission.\" are obviously not political parties, even to someone who has not read the booklet, so the question tests nothing (rule 10).",
+      "suggestedFix": "Use a list format so every option must be checked. Prompt: \"Which list names the main political parties in Australia?\" Options: \"Liberal, Labor, the Nationals and the Australian Greens.\" / \"Liberal, Labor, the Nationals and the Cabinet.\" / \"Liberal, Labor, the Australian Greens and the Senate.\" Do not use \"independents\" or \"coalition\" as the odd item, because they are the answers to p3b-037 and p3b-050. Keep the sourceQuote \"The main political parties in Australia are the Liberal Party of Australia, the Australian Labor Party, the Nationals and the Australian Greens.\""
+    },
+    {
+      "id": "p3b-037",
+      "severity": "fix",
+      "issue": "Cross-question answer key. The distractors \"members of the Nationals.\" and \"members of the Australian Greens.\", and their explanations (\"one of the main political parties in Australia\"), give away p3b-038, whose answer is \"The Australian Greens.\" The first pass flagged the same kind of cross-leak in p3b-004 and p3b-019.",
+      "suggestedFix": "Distractors that name no party: \"the Opposition.\" (explanation: \"The Opposition is formed by the party or coalition of parties with the second largest number of members in the House of Representatives. Independents belong to no party.\") and \"the Cabinet.\" (explanation: \"Ministers with the most important portfolios make up the Cabinet. Parliamentarians who belong to no party are called independents.\")."
+    },
+    {
+      "id": "p3b-050",
+      "severity": "fix",
+      "issue": "Giveaway. The correct option is the glossary definition almost verbatim, and the longest at 82 chars, against 69 and 41. Distractor c, \"a group of judges who decide court cases.\", is absurd for a question about coalitions, so it is really a two-option question.",
+      "suggestedFix": "Correct: \"two or more political parties joining together.\" Distractors: \"a single party with the most members in the House.\" and \"a group of ministers who make key decisions.\" (explanation: \"Ministers with the most important portfolios make up the Cabinet. A coalition is the joining of two or more political parties.\"). Do not use a referendum distractor such as \"a vote by all voters\", because it would give away p3a-033. Keep the sourceQuote."
+    },
+    {
+      "id": "p3b-047",
+      "severity": "fix",
+      "issue": "Absurd distractor. \"To drive a car in Australia, you must have a car that is not registered.\" is incoherent, as no rule requires an unregistered car. A learner can rule it out on grammar alone, so only one distractor is left.",
+      "suggestedFix": "c: \"a licence from any country, and a registered car.\", explanation: \"The booklet says you must have a local driver's licence, and the car must be registered.\" Optionally make b \"a local driver's licence; registration is optional.\" so the two halves of the rule are each tested."
+    }
+  ]
+}

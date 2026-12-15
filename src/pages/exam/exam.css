@@ -1,0 +1,236 @@
+/* Exam start and exam screens (U1). Tokens come from src/styles/base.css. */
+
+/* ---- Start screen --------------------------------------------------------- */
+
+.exam-start {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.exam-start__instructions {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+.exam-start__instructions li + li {
+  margin-top: var(--space-2);
+}
+
+.exam-start__fieldset {
+  border: var(--border-w) solid var(--c-border);
+  border-radius: var(--radius);
+  padding: var(--space-4) var(--space-5);
+  margin: 0;
+  min-width: 0;
+}
+
+.exam-start__fieldset legend {
+  font-weight: 700;
+  padding: 0 var(--space-2);
+}
+
+.exam-start__choice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-2) 0;
+  cursor: pointer;
+}
+
+.exam-start__choice input[type='radio'] {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.2rem;
+  accent-color: var(--c-primary);
+}
+
+.exam-start__hint {
+  flex-basis: 100%;
+  margin: 0 0 0 2rem;
+  color: var(--c-muted);
+  font-size: 0.9em;
+}
+
+.exam-start__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.exam-start__resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+/* ---- Status bar ----------------------------------------------------------- */
+
+.exam-status {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--c-surface);
+  border: var(--border-w) solid var(--c-border);
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+
+.exam-status__time {
+  font-variant-numeric: tabular-nums;
+}
+
+.exam-status--low {
+  border-color: var(--c-error);
+  color: var(--c-error);
+  font-weight: 700;
+}
+
+.exam-status__low-text {
+  margin-left: var(--space-2);
+}
+
+/* ---- Layout --------------------------------------------------------------- */
+
+.exam-layout {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: var(--space-5);
+}
+
+.exam-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .exam-layout {
+    grid-template-columns: 16rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .exam-main {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .exam-sidebar {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+/* ---- Sidebar -------------------------------------------------------------- */
+
+.exam-sidebar__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.exam-sidebar__item button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  background: var(--c-bg);
+  color: var(--c-text);
+  border: var(--border-w) solid var(--c-border);
+  border-radius: var(--radius);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.exam-sidebar__item button[aria-current='step'] {
+  border-color: var(--c-primary);
+  box-shadow: inset 0 0 0 1px var(--c-primary);
+  font-weight: 700;
+}
+
+.exam-sidebar__icon {
+  flex: none;
+  width: 1.25rem;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .exam-sidebar__list {
+    grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr));
+  }
+
+  .exam-sidebar__item button {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* ---- Question pane -------------------------------------------------------- */
+
+.exam-question__heading {
+  margin: 0;
+}
+
+.exam-question__heading:focus {
+  outline: none;
+}
+
+.exam-question__heading:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.exam-question__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.exam-question__flag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.exam-question__flag input[type='checkbox'] {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--c-primary);
+}
+
+/* ---- Footer row ----------------------------------------------------------- */
+
+.exam-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  justify-content: space-between;
+}
+
+.exam-footer__group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.exam-footer__hint {
+  margin: 0;
+  color: var(--c-muted);
+}

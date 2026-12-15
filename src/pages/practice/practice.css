@@ -1,0 +1,41 @@
+.practice-session {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 70ch;
+}
+
+.practice-session__progress {
+  margin: 0;
+  color: var(--c-muted);
+  font-weight: 600;
+}
+
+.practice-session__heading {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.practice-session__heading:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.practice-session__verdict {
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.practice-session__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.practice-session__missed-prompt {
+  font-weight: 600;
+}
+
+.practice-session__missed p {
+  margin: var(--space-2) 0 0;
+}

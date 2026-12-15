@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "packageId": "off",
+  "questions": [
+    {
+      "id": "off-01",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-anzac-day",
+      "section": "Anzac Day",
+      "prompt": "On Anzac Day, we remember",
+      "options": [
+        { "id": "a", "text": "all Australians who have fought and died in wars.", "explanation": "Correct. The booklet says Anzac Day remembers the sacrifice of all Australians who served and died in wars, conflicts and peacekeeping operations." },
+        { "id": "b", "text": "the creation of an independent Australian nation.", "explanation": "Anzac Day is about remembering Australians who served and died in wars, conflicts and peacekeeping operations. The booklet dates the federation of the nation to 1901, not to Anzac Day." },
+        { "id": "c", "text": "the arrival of the First Fleet from Great Britain.", "explanation": "The First Fleet arrived on 26 January 1788. Anzac Day is held on 25 April each year, and the booklet links it to the Gallipoli landing in 1915." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Anzac Day is a solemn day when we remember the sacrifice of all Australians who served and died in wars, conflicts and peacekeeping operations.",
+      "keyFact": "Anzac Day, held on 25 April each year, remembers all Australians who served and died in wars, conflicts and peacekeeping operations.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-02",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-aboriginal-flag",
+      "section": "The Australian Aboriginal Flag",
+      "prompt": "What are the colours of the Australian Aboriginal Flag?",
+      "options": [
+        { "id": "a", "text": "Black, red and yellow.", "explanation": "Correct. The booklet says the Australian Aboriginal Flag is black, red and yellow." },
+        { "id": "b", "text": "Green, white and black.", "explanation": "The Aboriginal Flag is black, red and yellow. Green, blue, black and white are the colours of the Torres Strait Islander Flag." },
+        { "id": "c", "text": "Blue, white and green.", "explanation": "The booklet says the Australian National Flag is blue, white and red. The Aboriginal Flag is black, red and yellow." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "The Australian Aboriginal Flag is black, red and yellow.",
+      "keyFact": "The Australian Aboriginal Flag is black, red and yellow: black for the Aboriginal peoples, red for the earth and yellow for the sun.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-03",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-states-capitals",
+      "section": "Australia's states and territories",
+      "prompt": "What is Australia's capital city?",
+      "options": [
+        { "id": "a", "text": "Canberra.", "explanation": "Correct. The booklet says Canberra is Australia's capital city, and each state and mainland territory has its own capital." },
+        { "id": "b", "text": "Brisbane.", "explanation": "Brisbane is the capital city of Queensland, a state. The booklet says Canberra is Australia's capital city." },
+        { "id": "c", "text": "Perth.", "explanation": "Perth is the capital city of Western Australia, a state. It is not the capital city of Australia, which the booklet says is Canberra." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "Canberra is Australia's capital city, and each state and mainland territory has its own capital.",
+      "keyFact": "Canberra is Australia's capital city; each state and mainland territory has its own capital.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-04",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-nation-and-migration",
+      "section": "The nation of Australia",
+      "prompt": "When did the separate colonies join together to become the Australian nation?",
+      "options": [
+        { "id": "a", "text": "1601.", "explanation": "The booklet does not date the federation to 1601. It says the separate colonies were united into a federation in 1901." },
+        { "id": "b", "text": "1901.", "explanation": "Correct. The booklet says that in 1901 the separate colonies were united into a federation of states called the Commonwealth of Australia." },
+        { "id": "c", "text": "2001.", "explanation": "The booklet does not date the federation to 2001. It says the separate colonies were united into a federation in 1901." }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "In 1901, the separate colonies were united into a federation of states called the Commonwealth of Australia.",
+      "keyFact": "The separate colonies were united into the Commonwealth of Australia, a federation of states, in 1901.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-05",
+      "part": 1,
+      "isValues": false,
+      "topic": "p1-welcome-acknowledgement",
+      "section": "Welcome to Country and Acknowledgement of Country protocols",
+      "prompt": "Who can deliver a Welcome to Country?",
+      "options": [
+        { "id": "a", "text": "Anyone that lives on the land.", "explanation": "Anyone can deliver an Acknowledgement of Country, but only an Aboriginal or Torres Strait Islander custodian of the local region gives a Welcome to Country." },
+        { "id": "b", "text": "An Aboriginal or Torres Strait Islander custodian of the land.", "explanation": "Correct. The booklet says a Welcome to Country is performed by an Aboriginal or Torres Strait Islander custodian of the local region." },
+        { "id": "c", "text": "A Master of Ceremonies at an event on the land.", "explanation": "The booklet says a Master of Ceremonies may deliver an Acknowledgement of Country at an event. A Welcome to Country must be given by an Aboriginal or Torres Strait Islander custodian." }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part1-australia-and-its-people.md",
+      "sourceQuote": "A Welcome to Country is a cultural practice performed by an Aboriginal or Torres Strait Islander custodian of the local region, welcoming visitors to their traditional land.",
+      "keyFact": "Only an Aboriginal or Torres Strait Islander custodian of the local region gives a Welcome to Country; anyone can give an Acknowledgement of Country.",
+      "origin": "official-practice",
+      "difficulty": 2
+    },
+    {
+      "id": "off-06",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-equality",
+      "section": "Gender equality",
+      "prompt": "Which is correct in Australian law?",
+      "options": [
+        { "id": "a", "text": "Men and women have equal rights.", "explanation": "Correct. The booklet says men and women have equal rights in Australia." },
+        { "id": "b", "text": "Men have more rights than women.", "explanation": "The booklet says men and women have equal rights in Australia, so men do not have more rights than women." },
+        { "id": "c", "text": "Women have more rights than men.", "explanation": "The booklet says men and women have equal rights in Australia, so women do not have more rights than men." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Men and women have equal rights in Australia.",
+      "keyFact": "In Australia, men and women have equal rights.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-07",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-speech",
+      "section": "Freedom of speech and freedom of expression",
+      "prompt": "Australians believe in freedom of speech. This means",
+      "options": [
+        { "id": "a", "text": "people can say what they think about politics.", "explanation": "Correct. The booklet says freedom of speech means people can say and write what they think, and discuss their ideas with others." },
+        { "id": "b", "text": "men have more legal rights than women.", "explanation": "The booklet says men and women have equal rights in Australia. Freedom of speech means people can say and write what they think." },
+        { "id": "c", "text": "everyone must follow a religion.", "explanation": "The booklet says Australia has no official national religion, and freedom of speech is about saying and writing what you think." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Freedom of speech means people can say and write what they think, and discuss their ideas with others.",
+      "keyFact": "Freedom of speech means people can say and write what they think, and discuss their ideas with others.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-08",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "In Australia, the government",
+      "options": [
+        { "id": "a", "text": "tells people which religion to follow.", "explanation": "The booklet says the government in Australia is secular and operates separately from churches or other religious entities. It does not tell people which religion to follow." },
+        { "id": "b", "text": "is separate from any religion.", "explanation": "Correct. The booklet says the government in Australia is secular, which means it operates separately from churches or other religious entities." },
+        { "id": "c", "text": "makes laws based on the official religion.", "explanation": "The booklet says Australia has no official national religion, and that religious laws have no legal status in Australia." }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "The government in Australia is secular, which means it operates separately from churches or other religious entities.",
+      "keyFact": "Australia's government is secular, and Australia has no official national religion.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-09",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-voting-duty",
+      "section": "Voting in federal and state or territory elections, and in a referendum",
+      "prompt": "By law, Australian citizens aged 18 or over must",
+      "options": [
+        { "id": "a", "text": "attend local council meetings.", "explanation": "The booklet lists voting in federal and state or territory elections, and in a referendum, as a responsibility. It does not list attending council meetings." },
+        { "id": "b", "text": "vote in Australian elections.", "explanation": "Correct. The booklet says it is a responsibility for Australian citizens aged 18 years or over to vote in federal and state or territory elections. It also says voting is compulsory in federal and state or territory elections." },
+        { "id": "c", "text": "join the Australian Defence Force.", "explanation": "The booklet says service in the Australian Defence Force is voluntary. The responsibility is to defend Australia should the need arise." }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "It is a responsibility for Australian citizens aged 18 years or over to vote in federal and state or territory elections, and in a referendum, which is a vote to change the Australian Constitution.",
+      "keyFact": "Voting in federal and state or territory elections is a responsibility for Australian citizens aged 18 or over.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-10",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-travel-descent",
+      "section": "Apply for an Australian passport and re-enter Australia freely",
+      "prompt": "Which of the following is true?",
+      "options": [
+        { "id": "a", "text": "Australian citizens can get an Australian passport.", "explanation": "Correct. The booklet lists applying for an Australian passport as a privilege of Australian citizenship." },
+        { "id": "b", "text": "Permanent residents can get an Australian passport.", "explanation": "The booklet says that when you become an Australian citizen, you have the privilege to apply for an Australian passport. It is a privilege of citizenship, not of permanent residence." },
+        { "id": "c", "text": "Australian citizens need a visa to enter Australia.", "explanation": "The booklet says that if Australian citizens travel overseas, they are free to return to Australia without the need for a visa." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "You also have the privilege to apply for an Australian passport. If you travel overseas as an Australian citizen, you are free to return to Australia without the need for a visa.",
+      "keyFact": "Applying for an Australian passport is one of the six privileges of Australian citizenship.",
+      "origin": "official-practice",
+      "difficulty": 2
+    },
+    {
+      "id": "off-11",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-voting-and-elections",
+      "section": "Voting",
+      "prompt": "In Australian elections,",
+      "options": [
+        { "id": "a", "text": "you are free and safe to vote for any candidate.", "explanation": "Correct. The booklet says voting in an election is by secret ballot, so you are free and safe to vote for any candidate." },
+        { "id": "b", "text": "you must tell the police who you voted for.", "explanation": "The booklet says voting in an election is by secret ballot, so you are free and safe to vote for any candidate. You do not have to tell the police how you voted." },
+        { "id": "c", "text": "you must write your name on your vote.", "explanation": "The booklet says voting in an election is by secret ballot, so a voter does not have to write their name on their vote." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "In Australia, voting in an election is by secret ballot, so you are free and safe to vote for any candidate.",
+      "keyFact": "Voting in Australian elections is by secret ballot.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-12",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "The Australian Constitution",
+      "prompt": "The Australian Constitution is a legal document that",
+      "options": [
+        { "id": "a", "text": "contains religious rules.", "explanation": "The booklet says the Constitution sets out the basic rules for the government of Australia. Australia's government is secular, with no official national religion." },
+        { "id": "b", "text": "contains rules of government.", "explanation": "Correct. The booklet says the Constitution is the legal document that sets out the basic rules for the government of Australia." },
+        { "id": "c", "text": "can never be changed.", "explanation": "The booklet says the Australian people can change the Australian Constitution by voting in a referendum, so it can be changed." }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Commonwealth of Australia Constitution Act 1900 (Australian Constitution) is the legal document that sets out the basic rules for the government of Australia.",
+      "keyFact": "The Australian Constitution sets out the basic rules for government and can be changed by referendum.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-13",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "The Australian Constitution",
+      "prompt": "In Australia, a referendum is a vote to change",
+      "options": [
+        { "id": "a", "text": "the Australian Government.", "explanation": "A referendum is a vote to change the Australian Constitution. The booklet does not describe a referendum as a vote to change the Government." },
+        { "id": "b", "text": "the Australian Constitution.", "explanation": "Correct. The booklet says the Australian people can change the Australian Constitution by voting in a referendum." },
+        { "id": "c", "text": "the Prime Minister.", "explanation": "The booklet describes a referendum as a vote to change the Australian Constitution. It does not describe a referendum as a vote to change the Prime Minister." }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Australian people can change the Australian Constitution by voting in a referendum",
+      "keyFact": "A referendum is a vote to change the Australian Constitution, and changing it needs a 'double majority'.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-14",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-separation-of-powers",
+      "section": "Legislative power",
+      "prompt": "In Australia, the parliament",
+      "options": [
+        { "id": "a", "text": "makes and changes the laws.", "explanation": "Correct. The booklet says Parliament has the power to make and change the laws in Australia." },
+        { "id": "b", "text": "is chosen by the Prime Minister.", "explanation": "The booklet says Parliament is made up of representatives who are elected by the people of Australia, not chosen by the Prime Minister." },
+        { "id": "c", "text": "is controlled by judges.", "explanation": "The booklet says judges interpret and apply the law, and that courts and judges are independent of parliament and government. Judges do not control parliament." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Parliament has the power to make and change the laws in Australia.",
+      "keyFact": "Parliament has the power to make and change laws, while judges interpret and apply them independently.",
+      "origin": "official-practice",
+      "difficulty": 2
+    },
+    {
+      "id": "off-15",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-head-of-state",
+      "section": "Who is Australia's Head of State?",
+      "prompt": "The Governor-General represents",
+      "options": [
+        { "id": "a", "text": "our head of state, the King of Australia.", "explanation": "Correct. The booklet says the King of Australia appoints the Governor-General as his representative in Australia." },
+        { "id": "b", "text": "a political party.", "explanation": "The booklet says the Governor-General is not part of the government and must remain neutral. The Governor-General does not represent a political party." },
+        { "id": "c", "text": "the current Prime Minister.", "explanation": "The booklet says the King appoints the Governor-General on advice from the Prime Minister. The Governor-General is the King's representative, not the Prime Minister's." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The King of Australia appoints the Governor-General as his representative in Australia, on advice from the Australian Prime Minister.",
+      "keyFact": "The King of Australia, His Majesty King Charles III, is Australia's Head of State; the Governor-General is his representative.",
+      "origin": "official-practice",
+      "difficulty": 1
+    },
+    {
+      "id": "off-16",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-speech",
+      "section": "Freedom of speech and freedom of expression",
+      "prompt": "Freedom of speech",
+      "options": [
+        { "id": "a", "text": "underpins Australia's democratic system.", "explanation": "Correct. The booklet says freedom of speech is a core Australian value and underpins our democratic system." },
+        { "id": "b", "text": "is not an Australian value.", "explanation": "The booklet says freedom of speech is a core Australian value, so this is not true." },
+        { "id": "c", "text": "means people do not need to obey the law.", "explanation": "The booklet says all Australian citizens and other people in Australia must obey the laws of Australia. Freedom of speech does not remove that duty." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Freedom of speech is a core Australian value and underpins our democratic system.",
+      "keyFact": "Freedom of speech is a core Australian value and underpins Australia's democratic system.",
+      "origin": "official-practice",
+      "difficulty": 2
+    },
+    {
+      "id": "off-17",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-english",
+      "section": "English as the national language",
+      "prompt": "Why is it important for people living in Australia to learn English?",
+      "options": [
+        { "id": "a", "text": "Only native English speakers can become Australian citizens.", "explanation": "The booklet says applicants for citizenship must make reasonable efforts to learn English if it is not their native language. Native speakers are not the only people who can become citizens." },
+        { "id": "b", "text": "English is the only language spoken in Australian communities.", "explanation": "The booklet says other languages are also valued, including more than 100 distinct Aboriginal and Torres Strait Islander languages." },
+        { "id": "c", "text": "Speaking English helps people get an education and a job.", "explanation": "Correct. The booklet says it is important to learn to speak English because it helps to get an education, a job, and better integrate into the community." }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "It is important to learn to speak English because it helps to get an education, a job, and better integrate into the community.",
+      "keyFact": "Learning English helps people get an education and a job, and integrate better into the community.",
+      "origin": "official-practice",
+      "difficulty": 2
+    },
+    {
+      "id": "off-18",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-mutual-respect",
+      "section": "Mutual respect and tolerance for others",
+      "prompt": "In Australia, the use of violence against a person is",
+      "options": [
+        { "id": "a", "text": "acceptable if they are a different religion.", "explanation": "The booklet says it is against the law to be violent towards another person. Violence is not acceptable because of someone's religion." },
+        { "id": "b", "text": "acceptable if they have a different opinion.", "explanation": "The booklet says Australians believe in peaceful disagreement and the right to be safe and free from violence and intimidation." },
+        { "id": "c", "text": "never acceptable and it is against the law.", "explanation": "Correct. The booklet says it is against the law to be violent towards another person." }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "It is against the law to be violent towards another person.",
+      "keyFact": "Violence towards another person is against the law in Australia.",
+      "origin": "official-practice",
+      "difficulty": 3
+    },
+    {
+      "id": "off-19",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-mutual-respect",
+      "section": "Mutual respect and tolerance for others",
+      "prompt": "In Australia, we believe in mutual respect and tolerance. This means you can",
+      "options": [
+        { "id": "a", "text": "physically fight someone when you disagree with them.", "explanation": "The booklet says Australians believe in peaceful disagreement and the right to be safe and free from violence and intimidation. Physical fights are not allowed." },
+        { "id": "b", "text": "peacefully disagree with someone.", "explanation": "Correct. The booklet says Australians believe in peaceful disagreement and above all the right to be safe and free from violence and intimidation." },
+        { "id": "c", "text": "only agree with people from the same religion.", "explanation": "The booklet says mutual respect means listening to others and respecting their views, even when they are different from your own. It does not say to agree only with people of the same religion." }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Australians believe in peaceful disagreement and above all the right to be safe and free from violence and intimidation.",
+      "keyFact": "Mutual respect and tolerance mean people can peacefully disagree, without violence or intimidation.",
+      "origin": "official-practice",
+      "difficulty": 3
+    },
+    {
+      "id": "off-20",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-mateship-volunteering",
+      "section": "Compassion for those in need",
+      "prompt": "In Australia, volunteering is important because",
+      "options": [
+        { "id": "a", "text": "it strengthens our community.", "explanation": "Correct. The booklet says Australia has a strong tradition of community service and volunteering, to look out for each other and strengthen the community." },
+        { "id": "b", "text": "it earns people lots of money.", "explanation": "The booklet describes volunteering as community service to look out for each other and strengthen the community. It does not describe volunteering as a way to earn money." },
+        { "id": "c", "text": "we have to do it by law.", "explanation": "The booklet presents volunteering as part of the spirit of mateship and a tradition of community service. It does not describe volunteering as a legal requirement." }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "In this spirit of mateship, Australia has a strong tradition of community service and volunteering - to look out for each other and strengthen the community.",
+      "keyFact": "Volunteering is a strong Australian tradition of community service that helps look out for each other and strengthen the community.",
+      "origin": "official-practice",
+      "difficulty": 2
+    }
+  ]
+}

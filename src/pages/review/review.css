@@ -1,0 +1,67 @@
+/* Review & learn tutor flow (U3). Tokens come from src/styles/base.css. */
+
+.review-page > * + * {
+  margin-top: var(--space-4);
+}
+
+.review-page > p {
+  max-width: 70ch;
+}
+
+.review-meta {
+  color: var(--c-muted);
+  font-size: 0.9em;
+  margin: 0;
+}
+
+.review-step__intro,
+.review-check__intro {
+  max-width: 70ch;
+  margin: 0;
+}
+
+.review-step__prompt,
+.review-check__prompt {
+  font-size: 1.25rem;
+  margin: var(--space-5) 0 0;
+}
+
+/* The prompt is shown as the heading above, so the fieldset legend is kept for
+   assistive technology only, to avoid repeating the question on screen. */
+.review-step .option-list__legend,
+.review-check .option-list__legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.review-step__actions,
+.review-check__actions,
+.review-summary__actions {
+  margin-top: var(--space-5);
+}
+
+.review-summary__score {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.review-summary__group > * + * {
+  margin-top: var(--space-2);
+}
+
+.review-summary__list {
+  padding-left: 1.25rem;
+  margin: 0;
+  max-width: 70ch;
+}
+
+.review-summary__list li + li {
+  margin-top: var(--space-2);
+}

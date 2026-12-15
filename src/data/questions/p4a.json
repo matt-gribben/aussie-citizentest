@@ -1,0 +1,1370 @@
+{
+  "schemaVersion": 1,
+  "packageId": "p4a",
+  "questions": [
+    {
+      "id": "p4a-001",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-values-overview",
+      "section": "Part 4: Australian values",
+      "prompt": "Australian values are based on",
+      "options": [
+        {
+          "id": "a",
+          "text": "tradition, obedience, rank, secrecy and inherited privilege.",
+          "explanation": "The booklet does not give tradition, obedience, rank, secrecy or inherited privilege as the basis of Australian values. It names freedom, respect, fairness and equality of opportunity."
+        },
+        {
+          "id": "b",
+          "text": "freedom, respect, fairness and equality of opportunity.",
+          "explanation": "Correct. The booklet says Australian values are based on freedom, respect, fairness and equality of opportunity."
+        },
+        {
+          "id": "c",
+          "text": "wealth, power, status, fame and personal connections.",
+          "explanation": "Wealth, power, status, fame and personal connections are not the basis of Australian values. The booklet names freedom, respect, fairness and equality of opportunity."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Australian values based on freedom, respect, fairness and equality of opportunity are central to our community remaining a secure, prosperous and peaceful place to live.",
+      "keyFact": "Australian values are based on freedom, respect, fairness and equality of opportunity.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p4a-002",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-values-overview",
+      "section": "Part 4: Australian values",
+      "prompt": "Australian citizenship is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "following only the values of the country where you were born.",
+          "explanation": "The booklet says citizenship is about living out Australian values, not only the values of your country of birth."
+        },
+        {
+          "id": "b",
+          "text": "keeping to yourself and not joining the local community.",
+          "explanation": "The booklet says citizenship is about living out these values in your local community, so keeping apart from it is not the aim."
+        },
+        {
+          "id": "c",
+          "text": "living out Australian values in daily life and the community.",
+          "explanation": "Correct. The booklet says citizenship is about living out these values in your everyday life and in your local community."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Australian citizenship is about living out these values in your everyday life and in your local community.",
+      "keyFact": "Australian citizenship means living out Australian values in your everyday life and in your local community.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-031",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-values-overview",
+      "section": "Part 4: Australian values",
+      "prompt": "Australian values are expected to be respected, shared and upheld by",
+      "options": [
+        {
+          "id": "a",
+          "text": "all Australian people.",
+          "explanation": "Correct. The booklet says all Australian people are expected to respect, share and uphold Australian values."
+        },
+        {
+          "id": "b",
+          "text": "new citizens only.",
+          "explanation": "The booklet says all Australian people are expected to respect, share and uphold these values, not only new citizens."
+        },
+        {
+          "id": "c",
+          "text": "people born in Australia only.",
+          "explanation": "The booklet says all Australian people are expected to uphold these values, not only those born in Australia."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "It is therefore very important that you understand the values that all Australian people are expected to respect, share and uphold.",
+      "keyFact": "All Australian people are expected to respect, share and uphold Australian values.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-039",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-values-overview",
+      "section": "values",
+      "prompt": "Values are",
+      "options": [
+        {
+          "id": "a",
+          "text": "the principles that help a person decide what is right and wrong.",
+          "explanation": "Correct. The glossary defines values as the principles that help a person decide what is right and wrong, and how to act."
+        },
+        {
+          "id": "b",
+          "text": "the laws passed by the parliament each year.",
+          "explanation": "The glossary defines values as principles that help a person decide what is right and wrong, not as laws passed by parliament."
+        },
+        {
+          "id": "c",
+          "text": "the customs a person brings from their country of birth.",
+          "explanation": "The glossary defines values as principles for deciding what is right and wrong, not as customs from a country of birth."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "the principles that help a person decide what is right and wrong, and how to act in various situations",
+      "keyFact": "Values are the principles that help a person decide what is right and wrong, and how to act.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p4a-003",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-rule-of-law",
+      "section": "Commitment to the Rule of Law",
+      "prompt": "A wealthy business owner claims he is exempt from the law. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The law applies to him, because no person or group is above the law.",
+          "explanation": "Correct. The booklet says under the Rule of Law no person or group is above the law, including people who hold positions of power."
+        },
+        {
+          "id": "b",
+          "text": "The law does not apply to people who have a great deal of money and influence.",
+          "explanation": "The booklet says all Australians are equal in relation to the law. Money and influence do not put anyone above it."
+        },
+        {
+          "id": "c",
+          "text": "Only government ministers and their staff must obey Australia's laws, not business people.",
+          "explanation": "The booklet says everyone, including business people and the police, must obey Australia's laws, so this is wrong."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Under the Rule of Law, all Australians are equal in relation to the law and no person or group is above the law.",
+      "keyFact": "Under the Rule of Law, no person or group is above the law, including business owners and people in power.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-004",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-rule-of-law",
+      "section": "Commitment to the Rule of Law",
+      "prompt": "Liam thinks no one will ever find out if he breaks a law today. What should he do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Break the law, provided he keeps it private.",
+          "explanation": "The booklet says everyone should obey the law and not break it at any time, so keeping a breach private does not make it acceptable."
+        },
+        {
+          "id": "b",
+          "text": "Obey the law, even if no one is watching.",
+          "explanation": "Correct. The booklet says you should follow the law even if no one is watching, and should not break it at any time."
+        },
+        {
+          "id": "c",
+          "text": "Break the law only if he thinks the penalty is small.",
+          "explanation": "The booklet says people should not break the law at any time, and that breaking it brings penalties. A small penalty does not make it acceptable."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "You should follow the law even if no one is watching.",
+      "keyFact": "Australians should obey the law at all times, even if no one is watching.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-005",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-rule-of-law",
+      "section": "The Rule of Law",
+      "prompt": "Priya's manager says he is too important to follow a law. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Managers may ignore a law if they hold a senior position.",
+          "explanation": "The booklet says everyone, including people who hold positions of power, must obey Australia's laws, so seniority does not allow ignoring a law."
+        },
+        {
+          "id": "b",
+          "text": "Only the police must obey Australia's laws, not managers.",
+          "explanation": "The booklet says everyone must obey Australia's laws, including business people, so managers must obey them too."
+        },
+        {
+          "id": "c",
+          "text": "Everyone, including those in power, must obey Australia's laws.",
+          "explanation": "Correct. The booklet says everyone, including people who hold positions of power in the Australian community, must obey Australia's laws."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Everyone, including people who hold positions of power in the Australian community, must obey Australia's laws.",
+      "keyFact": "Everyone, including people who hold positions of power, must obey Australia's laws.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-006",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-rule-of-law",
+      "section": "Commitment to the Rule of Law",
+      "prompt": "In Australia, if someone breaks the law, they",
+      "options": [
+        {
+          "id": "a",
+          "text": "are excused if the act is part of their culture.",
+          "explanation": "Culture is not an excuse. The booklet says Australian laws apply regardless of your background or culture."
+        },
+        {
+          "id": "b",
+          "text": "will face penalties.",
+          "explanation": "Correct. The booklet says everybody should obey the law and not break it at any time, otherwise they will face penalties."
+        },
+        {
+          "id": "c",
+          "text": "are exempt if their religion allows the act.",
+          "explanation": "Religion does not exempt anyone. The booklet says Australian law must be followed by everyone, including where it differs from religious laws."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "In Australia, everybody should obey the law and not break it at any time, otherwise you will face penalties.",
+      "keyFact": "Anyone who breaks Australian law will face penalties; culture and religion do not exempt them.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p4a-040",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-rule-of-law",
+      "section": "Commitment to the Rule of Law",
+      "prompt": "Australians recognise that laws are important for",
+      "options": [
+        {
+          "id": "a",
+          "text": "maintaining a peaceful and orderly society.",
+          "explanation": "Correct. The booklet says Australians recognise the importance of laws in maintaining a peaceful and orderly society."
+        },
+        {
+          "id": "b",
+          "text": "protecting only people in power.",
+          "explanation": "The booklet says all Australians are protected by our laws, not only people in power."
+        },
+        {
+          "id": "c",
+          "text": "deciding which religion people follow.",
+          "explanation": "The booklet says there is no official national religion and that the government treats all citizens equally, whatever their religion."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Australians recognise the importance of laws in maintaining a peaceful and orderly society.",
+      "keyFact": "All Australians are protected by our laws, which help maintain a peaceful and orderly society.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p4a-007",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-parliamentary-democracy",
+      "section": "Parliamentary democracy",
+      "prompt": "In Australia, laws are determined by",
+      "options": [
+        {
+          "id": "a",
+          "text": "judges appointed by the government.",
+          "explanation": "The booklet says Australian laws are determined by parliaments elected by the people, not by judges appointed by the government."
+        },
+        {
+          "id": "b",
+          "text": "parliaments elected by the people.",
+          "explanation": "Correct. The booklet says Australia's laws are determined by parliaments elected by the people."
+        },
+        {
+          "id": "c",
+          "text": "the Prime Minister alone.",
+          "explanation": "The booklet says laws are determined by parliaments elected by the people, so no single leader decides them alone."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Our laws are determined by parliaments elected by the people.",
+      "keyFact": "Australian laws are determined by parliaments elected by the people.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-008",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-parliamentary-democracy",
+      "section": "Parliamentary democracy",
+      "prompt": "Tanvi, an Australian citizen, wants a say in government. What should she do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threaten her local politicians until they change their minds.",
+          "explanation": "Intimidation is not accepted. The booklet says change should occur through discussion, peaceful persuasion and the democratic process."
+        },
+        {
+          "id": "b",
+          "text": "Accept that the government decides everything without elections.",
+          "explanation": "The booklet says the power of the government comes from the Australian people, who vote for representatives in parliament."
+        },
+        {
+          "id": "c",
+          "text": "Vote for people to represent her in parliament.",
+          "explanation": "Correct. The booklet says the power of the government comes from the Australian people because they vote for people to represent them in parliament."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "The power of the government comes from the Australian people because Australian citizens vote for people to represent them in parliament.",
+      "keyFact": "Government power comes from the Australian people, who vote for representatives to parliament.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-009",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-parliamentary-democracy",
+      "section": "Parliamentary democracy",
+      "prompt": "Sam plans to skip voting because he thinks elections are pointless. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voting is optional, because elections make no real difference to anyone.",
+          "explanation": "The booklet says voting is compulsory in Australia, so voting is not optional."
+        },
+        {
+          "id": "b",
+          "text": "Voting is only for people who support the government of the day.",
+          "explanation": "The booklet says voting is compulsory in Australia, so it is not limited to people who support the government."
+        },
+        {
+          "id": "c",
+          "text": "Voting is compulsory, which shows the importance of taking part in elections.",
+          "explanation": "Correct. The booklet says voting is compulsory in Australia, which shows the importance of participating in elections."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Voting is compulsory in Australia. This shows the importance of participating in elections.",
+      "keyFact": "Voting is compulsory in Australia, which shows the importance of participating in elections.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-041",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-parliamentary-democracy",
+      "section": "parliamentary democracy",
+      "prompt": "A parliamentary democracy is a system of government based on",
+      "options": [
+        {
+          "id": "a",
+          "text": "the regular election of representatives to parliament by the citizens.",
+          "explanation": "Correct. The glossary defines parliamentary democracy as government based on the regular election of representatives to parliament by the citizens."
+        },
+        {
+          "id": "b",
+          "text": "the appointment of representatives to parliament by the government.",
+          "explanation": "The glossary says representatives are elected by the citizens, not appointed by the government."
+        },
+        {
+          "id": "c",
+          "text": "the long-term rule of a single political party.",
+          "explanation": "The glossary describes government based on regular elections by the citizens, not the rule of one political party."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "a system of government based on the regular election of representatives to parliament by the citizens",
+      "keyFact": "Parliamentary democracy is government based on the regular election of representatives to parliament by citizens.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p4a-010",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-speech",
+      "section": "Freedom of speech",
+      "prompt": "Tomas and friends want to meet in a park to discuss politics. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are free to meet in public to discuss politics.",
+          "explanation": "Correct. The booklet says people are free to meet in public or private places for social or political discussion."
+        },
+        {
+          "id": "b",
+          "text": "They may meet only in private homes, with written government approval.",
+          "explanation": "The booklet says people are free to meet in public or private places, so meetings are not limited to private homes."
+        },
+        {
+          "id": "c",
+          "text": "They may meet in a park only if the local council approves it first.",
+          "explanation": "The booklet says people are free to meet in public places for social or political discussion. It does not require council approval first."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "In Australia, people are free to meet in public or private places for social or political discussion.",
+      "keyFact": "People in Australia are free to meet in public or private places for social or political discussion.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-011",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-speech",
+      "section": "Freedom of speech",
+      "prompt": "Why are Australians allowed to protest peacefully against the government?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because the government must approve each protest first.",
+          "explanation": "The booklet gives the reason as tolerance of peaceful public protest, which is part of democracy, not government approval."
+        },
+        {
+          "id": "b",
+          "text": "Tolerance of peaceful public protest is an essential part of democracy.",
+          "explanation": "Correct. The booklet says Australians may protest peacefully because tolerance of peaceful public protest is an essential part of democracy."
+        },
+        {
+          "id": "c",
+          "text": "Because protest is a way to avoid obeying the law.",
+          "explanation": "The booklet says all protests must be within the law, so protest is not a way to avoid obeying it."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Australians are allowed to peacefully protest against the actions of the government, because tolerance of peaceful public protest is an essential part of democracy.",
+      "keyFact": "Tolerance of peaceful public protest is an essential part of democracy.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-012",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-speech",
+      "section": "Freedom of speech",
+      "prompt": "Lena wants to publish a newspaper column criticising a government policy. What may she do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Express her view freely, as long as she stays within the law.",
+          "explanation": "Correct. The booklet says people should be able to express their ideas freely, so long as it is within the law."
+        },
+        {
+          "id": "b",
+          "text": "Publish only views the government approves of, if the policy is controversial.",
+          "explanation": "The booklet says people can criticise the government, so government approval is not required before publishing criticism."
+        },
+        {
+          "id": "c",
+          "text": "Stay silent, because criticising the government is never allowed, even within the law.",
+          "explanation": "The booklet says people can criticise the government, so long as they are obeying Australian laws. Criticism is not banned."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "People in Australia should be able to express their ideas freely, so long as it is within the law.",
+      "keyFact": "People in Australia may express their ideas freely, so long as it is within the law.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-013",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-speech",
+      "section": "Freedom of speech",
+      "prompt": "A man repeats claims about a neighbour that he knows are false. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is illegal to make false allegations.",
+          "explanation": "Correct. The booklet says it is illegal to make false allegations or encourage others to break the law."
+        },
+        {
+          "id": "b",
+          "text": "It is legal if it is said in public.",
+          "explanation": "The booklet says it is illegal to make false allegations. Saying them in public does not change that."
+        },
+        {
+          "id": "c",
+          "text": "It is legal, because freedom of speech covers any claim.",
+          "explanation": "The booklet says freedom of speech must be exercised within the law, and that false allegations are illegal."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "It is also illegal to make false allegations or encourage others to break the law.",
+      "keyFact": "It is illegal to make false allegations, and freedom of speech operates within the law.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-014",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-speech",
+      "section": "Freedom of speech",
+      "prompt": "Chloe sees an online post urging violence against a religious group. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Promoting violence is acceptable if people feel strongly about it.",
+          "explanation": "The booklet says it is never acceptable to promote violence against a group, whatever people feel."
+        },
+        {
+          "id": "b",
+          "text": "Promoting violence against any group is never acceptable.",
+          "explanation": "Correct. The booklet says it is never acceptable to promote violence against another person or group of people."
+        },
+        {
+          "id": "c",
+          "text": "Promoting violence is a matter of personal opinion.",
+          "explanation": "The booklet says promoting violence is against Australian values and law, so it is not a matter of opinion."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "It is never acceptable to promote violence against another person or group of people (such as because of their culture, ethnicity, religion or background) because it is against Australian values and law.",
+      "keyFact": "It is never acceptable to promote violence against any person or group, because it is against Australian values and law.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-037",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-speech",
+      "section": "Freedom of speech",
+      "prompt": "In Australia, newspapers, television and radio outlets",
+      "options": [
+        {
+          "id": "a",
+          "text": "may publish only what the government approves.",
+          "explanation": "The booklet says newspapers, television and radio outlets have the same freedom, not a freedom limited to what the government approves."
+        },
+        {
+          "id": "b",
+          "text": "have the same freedom as other people.",
+          "explanation": "Correct. The booklet says newspapers, television and radio outlets have the same freedom."
+        },
+        {
+          "id": "c",
+          "text": "are not allowed to criticise the government.",
+          "explanation": "The booklet says people can criticise the government, and newspapers, television and radio outlets have the same freedom."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Newspapers, television and radio outlets have the same freedom.",
+      "keyFact": "Newspapers, television and radio outlets in Australia have the same freedom as other people.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-038",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-speech",
+      "section": "Freedom of speech",
+      "prompt": "Kim posts online urging people to damage public property at a protest. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is illegal to encourage others to break the law.",
+          "explanation": "Correct. The booklet says it is illegal to make false allegations or encourage others to break the law."
+        },
+        {
+          "id": "b",
+          "text": "It is allowed, because it is only words online.",
+          "explanation": "The booklet says it is illegal to encourage others to break the law, so posting such a message is not allowed."
+        },
+        {
+          "id": "c",
+          "text": "It is allowed, because protests are free from legal limits.",
+          "explanation": "The booklet says all protests must be within the law, so protests are not free from legal limits."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "It is also illegal to make false allegations or encourage others to break the law.",
+      "keyFact": "It is illegal to encourage others to break the law.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-015",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-association",
+      "section": "Freedom of association",
+      "prompt": "Maya's social club says she must stay. What do Australian values say?",
+      "options": [
+        {
+          "id": "a",
+          "text": "She is free to leave, as long as she acts within the law.",
+          "explanation": "Correct. The booklet says people are free to join or leave any group voluntarily, as long as it is within the law."
+        },
+        {
+          "id": "b",
+          "text": "She must stay, because club members can never leave.",
+          "explanation": "The booklet says people are free to join or leave any group voluntarily, so club members are not bound to stay."
+        },
+        {
+          "id": "c",
+          "text": "She may leave only if the club's rules allow it.",
+          "explanation": "The booklet says people are free to leave any group voluntarily, so club rules cannot stop a member from leaving."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "In Australia, people are free to join or leave any group voluntarily as long as it is within the law.",
+      "keyFact": "In Australia, people are free to join or leave any group voluntarily, as long as it is within the law.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-016",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-association",
+      "section": "Freedom of association",
+      "prompt": "In Australia, joining an organisation is",
+      "options": [
+        {
+          "id": "a",
+          "text": "voluntary, and no one can be compelled to join.",
+          "explanation": "Correct. The booklet says people are free to join any legal organisation, and individuals cannot be compelled to join one."
+        },
+        {
+          "id": "b",
+          "text": "required if a government department approves it.",
+          "explanation": "The booklet says individuals cannot be compelled to join an organisation, so a department's approval does not make joining required."
+        },
+        {
+          "id": "c",
+          "text": "required if a person's family wants it.",
+          "explanation": "The booklet says individuals cannot be compelled to join an organisation, so a family's wishes do not make joining required."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "In Australia, people are free to join or leave any group voluntarily as long as it is within the law. People are free to join any legal organisation, such as a political party, trade union, religious, cultural or social group. Individuals cannot be compelled to join an organisation or forced to leave it.",
+      "keyFact": "Individuals in Australia cannot be compelled to join an organisation, and joining is voluntary.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-017",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-association",
+      "section": "Freedom of association",
+      "prompt": "Hannah's community group plans a protest against a council decision. What is the rule?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It must be peaceful and must not injure anyone or damage property.",
+          "explanation": "Correct. The booklet says protests must be peaceful, and must not injure any person or damage property."
+        },
+        {
+          "id": "b",
+          "text": "It may be violent if the group believes its cause is good.",
+          "explanation": "The booklet says protests must be peaceful and must not injure any person, so violence is not allowed."
+        },
+        {
+          "id": "c",
+          "text": "It is not allowed, because all protests are unlawful.",
+          "explanation": "The booklet says Australians can gather to protest, but all protests must be within the law. Protests are not unlawful in themselves."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "This means they must be peaceful, and must not injure any person or damage property.",
+      "keyFact": "Protests in Australia must be peaceful and must not injure any person or damage property.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-018",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-equality-under-law",
+      "section": "Equality of all people under the law",
+      "prompt": "Under Australian law, Buddhists and people of all other faiths",
+      "options": [
+        {
+          "id": "a",
+          "text": "receive the same treatment as Christians.",
+          "explanation": "Correct. The booklet says Buddhists and people of all other faiths receive the same treatment as Christians."
+        },
+        {
+          "id": "b",
+          "text": "are treated differently by the law, depending on their religion.",
+          "explanation": "The booklet says the law is applied so that people are not given preferential treatment or discriminated against."
+        },
+        {
+          "id": "c",
+          "text": "must follow Christian religious rules.",
+          "explanation": "Australia has no official national religion, and religious laws have no legal status in Australia."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "For example, Buddhists and people of all other faiths receive the same treatment as Christians.",
+      "keyFact": "Buddhists and people of all other faiths receive the same treatment under Australian law as Christians.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p4a-019",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "In Australia, religious laws",
+      "options": [
+        {
+          "id": "a",
+          "text": "override Australian law for people of that faith.",
+          "explanation": "The booklet says Australian law prevails over religious practice, so religious laws do not override it."
+        },
+        {
+          "id": "b",
+          "text": "have no legal status.",
+          "explanation": "Correct. The booklet says religious laws have no legal status in Australia."
+        },
+        {
+          "id": "c",
+          "text": "have the same legal status as Australian law.",
+          "explanation": "The booklet says religious laws have no legal status in Australia, and Australian law must be followed by everyone."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Religious laws have no legal status in Australia.",
+      "keyFact": "Religious laws have no legal status in Australia; Australian law prevails over religious practice.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-020",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "Daniel's faith allows him to marry two people at once. What does the law say?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Polygamy is against the law in Australia, even where a religion allows it.",
+          "explanation": "Correct. The booklet says polygamy is against the law in Australia, and Australian law must be followed where it differs from religious laws."
+        },
+        {
+          "id": "b",
+          "text": "A religious leader's written approval makes polygamy legal in Australia.",
+          "explanation": "Religious laws have no legal status in Australia, so a religious leader's approval does not make polygamy legal."
+        },
+        {
+          "id": "c",
+          "text": "Polygamy is legal if both spouses agree to it.",
+          "explanation": "The booklet says polygamy is against the law in Australia, so the spouses' agreement does not make it legal."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Religious laws have no legal status in Australia. Australian law must be followed by everyone in Australia, including where it is different from religious laws. Some religious or cultural practices, such as polygamy (being married to more than one person at the same time) and forced marriage, are against the law in Australia and can result in severe legal penalties, including imprisonment.",
+      "keyFact": "Polygamy is against the law in Australia, even where a religion allows it.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-021",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "Religious intolerance is",
+      "options": [
+        {
+          "id": "a",
+          "text": "acceptable when it protects a community's traditions and customs.",
+          "explanation": "The booklet says religious intolerance is not acceptable in Australian society, whatever the reason."
+        },
+        {
+          "id": "b",
+          "text": "not acceptable in Australian society.",
+          "explanation": "Correct. The booklet says religious intolerance is not acceptable in Australian society."
+        },
+        {
+          "id": "c",
+          "text": "a private matter that society does not need to address.",
+          "explanation": "The booklet says religious intolerance is not acceptable in Australian society, so it cannot be treated as a private matter that society ignores."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Religious intolerance is not acceptable in Australian society.",
+      "keyFact": "Religious intolerance is not acceptable in Australian society.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-022",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "A business refuses a qualified applicant because of her religion. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "She should have equal opportunity, whatever her religion.",
+          "explanation": "Correct. The booklet says all people should be provided equal opportunity regardless of their religion, as long as they obey Australian law."
+        },
+        {
+          "id": "b",
+          "text": "Employers may refuse applicants of a certain religion, if they choose.",
+          "explanation": "The booklet says religious intolerance is not acceptable, and people should have equal opportunity regardless of religion."
+        },
+        {
+          "id": "c",
+          "text": "Religion should decide which jobs a person may hold.",
+          "explanation": "The booklet says people should have equal opportunity regardless of their religion, so religion should not decide which jobs they may hold."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Religious intolerance is not acceptable in Australian society. All people should be provided equal opportunity to pursue their goals and interests regardless of their ethnicity or religion as long as they are obeying Australian law.",
+      "keyFact": "Everyone should have equal opportunity regardless of religion, as long as they obey Australian law.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-023",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-equality-under-law",
+      "section": "Equality of all people under the law",
+      "prompt": "Which statement about equal rights in Australia is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Equal rights apply only to men, and women have fewer rights under the law.",
+          "explanation": "The booklet says men and women have equal rights in Australia, so women do not have fewer rights."
+        },
+        {
+          "id": "b",
+          "text": "Equal rights apply only to people of one religion.",
+          "explanation": "The booklet says equal rights apply regardless of religion, not only to people of one religion."
+        },
+        {
+          "id": "c",
+          "text": "Equal rights apply regardless of gender, age, disability or religion.",
+          "explanation": "Correct. The booklet says Australian society values the equal rights of all people, regardless of gender, age, disability and religion."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Australian society values the equal rights of all people, regardless of gender, sexual orientation, age, disability, religion, race, or national or ethnic origin.",
+      "keyFact": "Australian society values the equal rights of all people, regardless of gender, age, disability, religion, race or ethnic origin.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p4a-024",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-equality-under-law",
+      "section": "Equality of all people under the law",
+      "prompt": "Under Australian law, two people",
+      "options": [
+        {
+          "id": "a",
+          "text": "can marry only if they are a man and a woman.",
+          "explanation": "The booklet says under our laws two people can marry each other, including marriage between two men or two women."
+        },
+        {
+          "id": "b",
+          "text": "can marry only if their religion allows it.",
+          "explanation": "The booklet says under our laws two people can marry each other, including two men or two women."
+        },
+        {
+          "id": "c",
+          "text": "can marry each other, including two men or two women.",
+          "explanation": "Correct. The booklet says under our laws two people can marry each other, including marriage between two men or two women."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Under our laws, two people can marry each other, including marriage between two men or two women.",
+      "keyFact": "Under Australian law, two people can marry each other, including two men or two women.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-025",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-equality-under-law",
+      "section": "Equality of all people under the law",
+      "prompt": "Under Australian law, people from different backgrounds should",
+      "options": [
+        {
+          "id": "a",
+          "text": "be given preferential treatment based on their faith or family background.",
+          "explanation": "The booklet says the law is applied so that people from different backgrounds are not given preferential treatment."
+        },
+        {
+          "id": "b",
+          "text": "not be given preferential treatment or discriminated against.",
+          "explanation": "Correct. The booklet says people from different backgrounds are not given preferential treatment, nor discriminated against."
+        },
+        {
+          "id": "c",
+          "text": "be discriminated against for their background.",
+          "explanation": "The booklet says people from different backgrounds are not discriminated against, so this is wrong."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "The law is applied in Australia so that people from different backgrounds are not given preferential treatment, nor discriminated against.",
+      "keyFact": "Under Australian law, people from different backgrounds are not given preferential treatment or discriminated against.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-026",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-equality-under-law",
+      "section": "Equality of all people under the law",
+      "prompt": "A landlord refuses a family a flat because of their ethnic origin. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is acceptable, because landlords may choose whoever they wish to rent to.",
+          "explanation": "The booklet says there are laws that protect a person from being treated differently from others, so this is not acceptable."
+        },
+        {
+          "id": "b",
+          "text": "It is wrong, because laws protect people from being treated differently.",
+          "explanation": "Correct. The booklet says there are a number of laws in Australia that protect a person from being treated differently from others."
+        },
+        {
+          "id": "c",
+          "text": "It is acceptable if the family is new to Australia.",
+          "explanation": "The booklet says equal rights apply regardless of national or ethnic origin, so a family's time in Australia does not change this."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Australian society values the equal rights of all people, regardless of gender, sexual orientation, age, disability, religion, race, or national or ethnic origin. There are a number of laws in Australia that protect a person from being treated differently from others.",
+      "keyFact": "Australian laws protect people from being treated differently, regardless of their national or ethnic origin.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-044",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-equality-under-law",
+      "section": "Commitment to the Rule of Law",
+      "prompt": "A new resident wants to keep an illegal practice from his culture. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He must follow Australian law, whatever his background or culture.",
+          "explanation": "Correct. The booklet says Australian laws apply to all people in Australia, regardless of your background or culture."
+        },
+        {
+          "id": "b",
+          "text": "He may keep the practice, because it is part of his culture.",
+          "explanation": "The booklet says Australian laws apply regardless of background or culture, so culture is not an exemption from the law."
+        },
+        {
+          "id": "c",
+          "text": "Australian law applies to him only after he becomes a citizen.",
+          "explanation": "The booklet says Australian laws apply to all people in Australia, not only to citizens."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Australian laws apply to all people in Australia. This means regardless of your background or culture, you must follow Australian laws.",
+      "keyFact": "Australian laws apply to all people in Australia, regardless of their background or culture.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-027",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Equality of all people under the law",
+      "prompt": "Sara is better qualified than Tom for the same job. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tom must get the job, because employers usually prefer men.",
+          "explanation": "The booklet says a job should go to the person with the best skills and experience, not because of their gender."
+        },
+        {
+          "id": "b",
+          "text": "Sara may get the job ahead of Tom, because she is better qualified.",
+          "explanation": "Correct. The booklet says it is a right for a woman to get a job ahead of a man if she has better qualifications and skills."
+        },
+        {
+          "id": "c",
+          "text": "Tom should get the job, because men usually do that kind of work.",
+          "explanation": "The booklet says it is against the law to discriminate against a person because of their gender."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "In Australia, it is a right for a woman to get a job ahead of a man, if she has better qualifications and skills.",
+      "keyFact": "A woman may get a job ahead of a man if she has better qualifications and skills.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-028",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "domestic and family violence",
+      "prompt": "Anika's partner makes threats to control her and cause fear. What does the law say?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The threats are domestic and family violence, which is against the law.",
+          "explanation": "Correct. The glossary says behaviour or threats that aim to control a partner by causing fear are domestic and family violence, which is against the law."
+        },
+        {
+          "id": "b",
+          "text": "It is a private family matter that the law does not cover at all.",
+          "explanation": "The glossary says domestic and family violence is against the law, so it is not outside the law's reach."
+        },
+        {
+          "id": "c",
+          "text": "It is only against the law if there is physical violence.",
+          "explanation": "The glossary includes behaviour or threats that aim to control a partner by causing fear, so threats alone can be covered."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "Behaviour or threats that aim to control a partner by causing fear or threatening their safety. Domestic and family violence is not accepted and is against the law.",
+      "keyFact": "Behaviour or threats that aim to control a partner by causing fear are domestic and family violence, which is against the law.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-029",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Equality of all people under the law",
+      "prompt": "Ben's wife wants to stay married, but Ben wants a divorce. What can Ben do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apply to the courts for a divorce, even though his wife objects.",
+          "explanation": "Correct. The booklet says either a husband or a wife may apply for a divorce to the courts, even if the other spouse wishes to continue the marriage."
+        },
+        {
+          "id": "b",
+          "text": "Divorce only if his wife agrees to it.",
+          "explanation": "The booklet says either a husband or a wife may apply for a divorce, even if the other spouse wishes to continue the marriage."
+        },
+        {
+          "id": "c",
+          "text": "Stay married, because divorce is not acceptable in Australian families.",
+          "explanation": "The booklet says divorce is acceptable in Australia."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Divorce is acceptable in Australia. Either a husband or a wife may apply for a divorce to the courts, even if the other spouse wishes to continue the marriage.",
+      "keyFact": "Either a husband or a wife may apply to the courts for a divorce, even if the other spouse wishes to continue the marriage.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-030",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Freedom of religion",
+      "prompt": "Leo's family insists he marry a person they have chosen. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Forced marriage is against the law in Australia.",
+          "explanation": "Correct. The booklet says forced marriage is against the law in Australia and can result in severe legal penalties, including imprisonment."
+        },
+        {
+          "id": "b",
+          "text": "It is lawful if the family's culture expects it.",
+          "explanation": "The booklet says Australian laws apply regardless of your background or culture, so cultural expectations do not make forced marriage lawful."
+        },
+        {
+          "id": "c",
+          "text": "It is lawful if a religious leader approves it.",
+          "explanation": "The booklet says religious laws have no legal status in Australia, so a religious leader's approval does not make forced marriage lawful."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Some religious or cultural practices, such as polygamy (being married to more than one person at the same time) and forced marriage, are against the law in Australia and can result in severe legal penalties, including imprisonment.",
+      "keyFact": "Forced marriage is against the law in Australia and can result in severe legal penalties, including imprisonment.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-032",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Equality of all people under the law",
+      "prompt": "Jordan's partner hits him during an argument. What does Australian law say?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Physical violence against a partner is acceptable during an argument.",
+          "explanation": "The booklet says physical violence against a spouse or partner is never acceptable."
+        },
+        {
+          "id": "b",
+          "text": "Physical violence against a partner is never acceptable and is a criminal offence.",
+          "explanation": "Correct. The booklet says physical violence against a spouse or partner is never acceptable and is a criminal offence in Australia."
+        },
+        {
+          "id": "c",
+          "text": "Physical violence against a partner is a private family matter, not a crime.",
+          "explanation": "The booklet says physical violence against a spouse or partner is a criminal offence in Australia, so it is not merely a private matter."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Physical violence against a spouse or partner is never acceptable and it is a criminal offence in Australia.",
+      "keyFact": "Physical violence against a spouse or partner is never acceptable and is a criminal offence in Australia.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-033",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Equality of all people under the law",
+      "prompt": "Grace wants to join the police force. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Women may join only with a husband's or father's permission.",
+          "explanation": "The booklet says men and women have equal access to join the police force. Permission from a husband or father is not required."
+        },
+        {
+          "id": "b",
+          "text": "Only men may join the police force.",
+          "explanation": "The booklet says men and women have equal access to join the police force, so this is wrong."
+        },
+        {
+          "id": "c",
+          "text": "Women and men have equal access to join the police force.",
+          "explanation": "Correct. The booklet says both men and women have equal access to join the Australian Defence Force and the police force."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Both men and women have equal access to education and employment, can vote at elections, stand for parliament, join the Australian Defence Force and the police force, and are treated equally in courts of law.",
+      "keyFact": "Men and women have equal access to education, employment, voting, parliament, the Defence Force and the police.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-034",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Equality of all people under the law",
+      "prompt": "Elena's parents want her to change her religion. What is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "She has the right to make her own choice about religion.",
+          "explanation": "Correct. The booklet says both men and women have the right to make their own independent choices about personal matters, such as religion."
+        },
+        {
+          "id": "b",
+          "text": "She must follow her parents' religion while living with them.",
+          "explanation": "The booklet says women have the right to make their own independent choices about personal matters, such as religion."
+        },
+        {
+          "id": "c",
+          "text": "Her parents may threaten her until she agrees.",
+          "explanation": "The booklet says both men and women are protected by the law from intimidation or violence."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Both men and women have the right to make their own independent choices about personal matters, such as marriage and religion, and are protected by the law from intimidation or violence.",
+      "keyFact": "Men and women have the right to make their own independent choices about personal matters, such as marriage and religion.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-035",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Equality of all people under the law",
+      "prompt": "Claire is refused a promotion because she is a woman. What does the law say?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Employers may promote by gender if they wish.",
+          "explanation": "The booklet says it is against the law to discriminate against a person because of their gender."
+        },
+        {
+          "id": "b",
+          "text": "It is against the law to discriminate because of gender.",
+          "explanation": "Correct. The booklet says it is against the law to discriminate against a person because of their gender."
+        },
+        {
+          "id": "c",
+          "text": "It is allowed if most of the staff are men.",
+          "explanation": "The booklet says discrimination because of gender is against the law, whatever the number of staff who are men."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "It is against the law to discriminate against a person because of their gender.",
+      "keyFact": "It is against the law to discriminate against a person because of their gender.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p4a-036",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Freedom of religion",
+      "prompt": "Under Australian law, polygamy and forced marriage can result in",
+      "options": [
+        {
+          "id": "a",
+          "text": "severe legal penalties, including imprisonment.",
+          "explanation": "Correct. The booklet says polygamy and forced marriage are against the law and can result in severe legal penalties, including imprisonment."
+        },
+        {
+          "id": "b",
+          "text": "a warning from a religious leader, but no legal penalty.",
+          "explanation": "Religious laws have no legal status in Australia. The booklet says these practices are against the law and can bring severe penalties."
+        },
+        {
+          "id": "c",
+          "text": "no penalty, because they are private family matters.",
+          "explanation": "The booklet says polygamy and forced marriage are against the law in Australia, so they are not exempt as private family matters."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Some religious or cultural practices, such as polygamy (being married to more than one person at the same time) and forced marriage, are against the law in Australia and can result in severe legal penalties, including imprisonment.",
+      "keyFact": "Polygamy and forced marriage are against the law in Australia and can result in severe penalties, including imprisonment.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-042",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Mutual respect and tolerance for others",
+      "prompt": "Under Australian law, a 20-year-old man having sexual relations with a 15-year-old girl is",
+      "options": [
+        {
+          "id": "a",
+          "text": "against the law in every Australian state and territory.",
+          "explanation": "Correct. The booklet says this is against the law in all Australian states and territories."
+        },
+        {
+          "id": "b",
+          "text": "against the law in some states, but not in others.",
+          "explanation": "The booklet says this is against the law in all Australian states and territories, not only some."
+        },
+        {
+          "id": "c",
+          "text": "allowed in states where the age of sexual consent is 15.",
+          "explanation": "The booklet says the age of sexual consent is 16 or 17, depending on the state or territory, so 15 is not the consent age."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "For example, in Australia, a 20 year old man cannot have sexual relations with a 15 year old girl, because that is against the law in all Australian states and territories.",
+      "keyFact": "Sexual relations between a 20-year-old man and a 15-year-old girl are against the law in all states and territories.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p4a-043",
+      "part": 4,
+      "isValues": true,
+      "topic": "p4-gender-equality-family",
+      "section": "Loyalty to Australia",
+      "prompt": "Australian citizens who are overseas must still follow",
+      "options": [
+        {
+          "id": "a",
+          "text": "some Australian laws, such as the law on sexual activity with a child under 16.",
+          "explanation": "Correct. The booklet says some Australian laws must be followed by citizens overseas, for example the law against sexual activity with a child under 16."
+        },
+        {
+          "id": "b",
+          "text": "only the laws of the country they are visiting.",
+          "explanation": "The booklet says some Australian laws must also be followed by Australian citizens even when they are overseas."
+        },
+        {
+          "id": "c",
+          "text": "no Australian laws once they leave Australia.",
+          "explanation": "The booklet says an Australian citizen within Australia must follow all Australian laws, and some laws still apply overseas."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part4-australian-values.md",
+      "sourceQuote": "Some Australian laws must also be followed by Australian citizens even when they are overseas. For example, it's illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age.",
+      "keyFact": "Some Australian laws, including the law against sexual activity with a child under 16, apply to citizens overseas.",
+      "origin": "generated",
+      "difficulty": 2
+    }
+  ]
+}

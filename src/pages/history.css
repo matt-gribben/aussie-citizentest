@@ -1,0 +1,55 @@
+.history-page {
+  max-width: 100%;
+}
+
+.history-summary {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+}
+
+.history-summary dt {
+  font-weight: 700;
+}
+
+.history-summary dd {
+  margin: 0;
+}
+
+.history-topics {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.history-topic__label {
+  font-weight: 700;
+  margin: 0;
+}
+
+.history-topic .part-label,
+.history-topic p {
+  margin: var(--space-1) 0;
+}
+
+.history-table-wrap {
+  overflow-x: auto;
+}
+
+.history-table-wrap:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+.history-table-wrap .table {
+  min-width: 48rem;
+}
+
+.history-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

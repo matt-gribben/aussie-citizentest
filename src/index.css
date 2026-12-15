@@ -1,0 +1,5 @@
+@import './styles/base.css';
+
+#root {
+  min-height: 100svh;
+}

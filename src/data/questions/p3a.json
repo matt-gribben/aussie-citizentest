@@ -1,0 +1,1249 @@
+{
+  "schemaVersion": 1,
+  "packageId": "p3a",
+  "questions": [
+    {
+      "id": "p3a-001",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-voting-and-elections",
+      "section": "Voting",
+      "prompt": "Lee's friend asks whom Lee voted for. Lee",
+      "options": [
+        {
+          "id": "a",
+          "text": "can keep the vote secret, because it is a secret ballot.",
+          "explanation": "Correct. Voting in Australia is by secret ballot, so no one is allowed to know whom you have voted for unless you choose to tell them. Lee can keep the vote secret."
+        },
+        {
+          "id": "b",
+          "text": "must tell the friend, because voting in Australia is public.",
+          "explanation": "Voting in Australia is by secret ballot, so it is not open to the public. Lee does not have to tell anyone."
+        },
+        {
+          "id": "c",
+          "text": "must tell the police who was chosen, if the police ask.",
+          "explanation": "The booklet says no one is allowed to know whom you have voted for, unless you choose to tell them. Lee is not required to tell the police."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "No one is allowed to know whom you have voted for, unless you choose to tell them.",
+      "keyFact": "In Australia, voting is by secret ballot, so no one is allowed to know whom you voted for unless you choose to tell them.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3a-002",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-voting-and-elections",
+      "section": "Voting",
+      "prompt": "The Australian Electoral Commission (AEC) is",
+      "options": [
+        {
+          "id": "a",
+          "text": "controlled by political parties.",
+          "explanation": "Political parties cannot influence the decisions of the AEC, so the AEC is not controlled by them."
+        },
+        {
+          "id": "b",
+          "text": "independent of the government.",
+          "explanation": "Correct. The booklet says the AEC is independent of the government, and political parties or people in government cannot influence its decisions."
+        },
+        {
+          "id": "c",
+          "text": "part of the office of the Prime Minister.",
+          "explanation": "The AEC is a Commonwealth agency that is independent of the government, so it is not part of the Prime Minister's office."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The AEC is independent of the government.",
+      "keyFact": "The Australian Electoral Commission conducts federal elections and referendums and is independent of the government.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-003",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-voting-and-elections",
+      "section": "Voting",
+      "prompt": "Ana is an Australian citizen who has just turned 18. What must she do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enrol to vote in federal, state and territory elections.",
+          "explanation": "Correct. The booklet says citizens aged 18 years or over must enrol to vote in federal, state and territory elections and referenda."
+        },
+        {
+          "id": "b",
+          "text": "Wait until she is 21, then enrol to vote in federal elections.",
+          "explanation": "The booklet says citizens aged 18 years or over must enrol, so Ana should not wait until she is 21."
+        },
+        {
+          "id": "c",
+          "text": "Do nothing, because enrolment is optional for adults.",
+          "explanation": "Citizens aged 18 years or over must enrol to vote, so enrolment is not optional for adults."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "As outlined in Part 2, in Australia, citizens aged 18 years or over must enrol to vote in federal, state and territory elections and referenda on constitutional change.",
+      "keyFact": "Citizens aged 18 years or over must enrol to vote in federal, state and territory elections and referenda.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3a-004",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-voting-and-elections",
+      "section": "Voting",
+      "prompt": "Raj is enrolled, but he skips voting without any good reason. What may happen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He may have to pay a fine for not voting.",
+          "explanation": "Correct. The booklet says that if you do not vote in an election and do not have a good reason for not voting, you may have to pay a fine."
+        },
+        {
+          "id": "b",
+          "text": "Nothing, because voting is optional for citizens.",
+          "explanation": "The booklet says voting is compulsory in Australian elections, so voting is not optional for citizens."
+        },
+        {
+          "id": "c",
+          "text": "He will lose his right to vote.",
+          "explanation": "The booklet does not say that. The consequence it gives for not voting without a good reason is that you may have to pay a fine."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "If you do not vote in an election and do not have a good reason for not voting, you may have to pay a fine.",
+      "keyFact": "Voting is compulsory; if you do not vote without a good reason, you may have to pay a fine.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3a-005",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-voting-and-elections",
+      "section": "electoral roll",
+      "prompt": "What is the electoral roll?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A list of candidates who are standing for election to the Parliament.",
+          "explanation": "The electoral roll lists people registered to vote, not the candidates who stand for election."
+        },
+        {
+          "id": "b",
+          "text": "A list of people registered to vote in an election or referendum.",
+          "explanation": "Correct. The glossary defines the electoral roll as the list of people registered to vote in an election or referendum."
+        },
+        {
+          "id": "c",
+          "text": "A list of the laws passed by the Parliament each year.",
+          "explanation": "The electoral roll lists registered voters, not the laws passed by Parliament."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "the list of people registered to vote in an election or referendum",
+      "keyFact": "The electoral roll is the list of people registered to vote in an election or referendum; you must be correctly enrolled to vote.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-006",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-representatives",
+      "section": "Raising matters with your representatives",
+      "prompt": "Australian citizens can contact their elected representative to",
+      "options": [
+        {
+          "id": "a",
+          "text": "order the police to arrest someone.",
+          "explanation": "The booklet says contacting a representative is a way to raise concerns about government policy. It does not allow citizens to order the police, who are independent of the government."
+        },
+        {
+          "id": "b",
+          "text": "raise concerns about government policy.",
+          "explanation": "Correct. The booklet says Australian citizens can contact their elected representative to raise their concerns about government policy."
+        },
+        {
+          "id": "c",
+          "text": "overturn a decision of the High Court.",
+          "explanation": "The High Court has the ultimate power to apply and interpret the laws of Australia. Contacting a representative is a way to raise concerns about government policy, not to overturn a court decision."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Australian citizens can contact their elected representative to raise their concerns about government policy.",
+      "keyFact": "Citizens can contact their elected representative to raise concerns about government policy.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-007",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-representatives",
+      "section": "Raising matters with your representatives",
+      "prompt": "If a citizen says a law needs changing, the elected representative should",
+      "options": [
+        {
+          "id": "a",
+          "text": "ignore what has been suggested.",
+          "explanation": "The booklet says the elected representative should consider what has been suggested, not ignore it."
+        },
+        {
+          "id": "b",
+          "text": "consider what has been suggested.",
+          "explanation": "Correct. The booklet says the elected representative should consider what has been suggested."
+        },
+        {
+          "id": "c",
+          "text": "change the law at once without consulting anyone.",
+          "explanation": "Parliament has the power to make and change laws, and the booklet says the representative should consider the suggestion first."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "If a citizen tells his or her elected representative a law needs to be changed, the elected representative should consider what has been suggested.",
+      "keyFact": "An elected representative should consider a citizen's suggestion that a law needs to be changed.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-008",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-federation",
+      "section": "Federation",
+      "prompt": "Before 1901, Australia was made up of",
+      "options": [
+        {
+          "id": "a",
+          "text": "one independent nation with its own federal constitution.",
+          "explanation": "Before 1901 the colonies were separate and each had its own constitution. The nation was united on 1 January 1901."
+        },
+        {
+          "id": "b",
+          "text": "six separate, self-governing British colonies.",
+          "explanation": "Correct. The booklet says that after British settlement and before 1901, Australia was made up of six separate, self-governing British colonies."
+        },
+        {
+          "id": "c",
+          "text": "a single self-governing British colony.",
+          "explanation": "The booklet says there were six separate self-governing British colonies, not a single colony."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "After British settlement and before 1901, Australia was made up of six separate, self-governing British colonies.",
+      "keyFact": "Before 1901, Australia was six separate, self-governing British colonies, united into one nation on 1 January 1901.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-009",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-federation",
+      "section": "Federation",
+      "prompt": "Before 1901, each colony had its own constitution and laws relating to",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Parliament of the Commonwealth of Australia and its Senate.",
+          "explanation": "The Parliament of the Commonwealth was established by the Australian Constitution, which came into effect on 1 January 1901, when the colonies were united."
+        },
+        {
+          "id": "b",
+          "text": "defence, immigration, postage, trade and transport.",
+          "explanation": "Correct. The booklet says each colony had its own constitution and laws relating to defence, immigration, postage, trade and transport."
+        },
+        {
+          "id": "c",
+          "text": "the High Court of Australia, which the Constitution established.",
+          "explanation": "The Constitution established the High Court, but it only came into effect on 1 January 1901, when the colonies were united."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Each colony had its own constitution and laws relating to defence, immigration, postage, trade and transport.",
+      "keyFact": "Before federation, each colony had its own constitution and laws on defence, immigration, postage, trade and transport.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-010",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-federation",
+      "section": "federation",
+      "prompt": "In Australian history, federation means",
+      "options": [
+        {
+          "id": "a",
+          "text": "a single colony ruling all the others from its capital.",
+          "explanation": "Federation united the colonies into one nation, so a single colony did not rule the others."
+        },
+        {
+          "id": "b",
+          "text": "colonies united into one nation, keeping certain powers.",
+          "explanation": "Correct. The glossary defines federation as the union of colonies into one nation with the colonies retaining certain powers."
+        },
+        {
+          "id": "c",
+          "text": "each colony becoming a separate independent country.",
+          "explanation": "Federation united the separate colonies into one nation, rather than making each colony a separate country."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "the union of colonies into one nation with the colonies retaining certain powers",
+      "keyFact": "Federation is the union of colonies into one nation, with the colonies retaining certain powers.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-011",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "Constitution",
+      "prompt": "The Constitution is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a rule that applies only to the states and the territories.",
+          "explanation": "The booklet says the Constitution sets out the basic rules for the government of Australia, so it is not limited to the states."
+        },
+        {
+          "id": "b",
+          "text": "the supreme law of Australia that the government must obey.",
+          "explanation": "Correct. The glossary describes the Constitution as the supreme law of Australia by which the government must abide."
+        },
+        {
+          "id": "c",
+          "text": "an optional guide that the government may choose to follow.",
+          "explanation": "The government must abide by the Constitution, so it is not an optional guide."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "the supreme law of Australia by which the government must abide",
+      "keyFact": "The Constitution is the supreme law of Australia, and the government must abide by it.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-012",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "The Australian Constitution",
+      "prompt": "In what year was the Constitution originally passed as part of a British Act?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1901.",
+          "explanation": "1901 is the year the Australian Constitution came into effect, not the year it was passed by the British Parliament."
+        },
+        {
+          "id": "b",
+          "text": "1967.",
+          "explanation": "1967 is the year of the referendum in which more than 90 per cent of Australians voted 'Yes' to allow Aboriginal peoples to be counted in the Census."
+        },
+        {
+          "id": "c",
+          "text": "1900.",
+          "explanation": "Correct. The booklet says the Australian Constitution was originally passed as part of a British Act of Parliament in 1900."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Australian Constitution was originally passed as part of a British Act of Parliament in 1900.",
+      "keyFact": "The Australian Constitution was passed as part of a British Act of Parliament in 1900 and took effect on 1 January 1901.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-013",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "The Australian Constitution",
+      "prompt": "On what date did the Australian Constitution come into effect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 January 1900.",
+          "explanation": "1 January 1900 is not the date given in the booklet. The Constitution was passed as part of a British Act of Parliament in 1900, but came into effect on 1 January 1901."
+        },
+        {
+          "id": "b",
+          "text": "26 January 1788.",
+          "explanation": "26 January 1788 is the date the First Fleet arrived, long before the Australian Constitution came into effect."
+        },
+        {
+          "id": "c",
+          "text": "1 January 1901.",
+          "explanation": "Correct. The booklet says that on 1 January 1901 the Australian Constitution came into effect and the colonies became one nation."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "On 1 January 1901, the Australian Constitution came into effect and the Australian colonies became one independent nation: the Commonwealth of Australia.",
+      "keyFact": "The Constitution came into effect on 1 January 1901, when the colonies became the Commonwealth of Australia.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-014",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "The Australian Constitution",
+      "prompt": "In the 1967 referendum, more than 90 per cent of Australians voted 'Yes' to",
+      "options": [
+        {
+          "id": "a",
+          "text": "change the name of the Commonwealth of Australia.",
+          "explanation": "The booklet's example of the 1967 referendum is about counting Aboriginal peoples in the Census, not the country's name."
+        },
+        {
+          "id": "b",
+          "text": "allow Aboriginal peoples to be counted in the Census.",
+          "explanation": "Correct. The booklet gives the 1967 referendum as an example where more than 90 per cent of Australians voted 'Yes' to allow Aboriginal peoples to be counted in the Census."
+        },
+        {
+          "id": "c",
+          "text": "change the national anthem for a new song.",
+          "explanation": "The 1967 referendum was about counting Aboriginal peoples in the Census, not the national anthem."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Australian people can change the Australian Constitution by voting in a referendum, such as the 1967 Referendum where more than 90 per cent of Australians voted 'Yes' to allow Aboriginal peoples to be counted in the Census.",
+      "keyFact": "In the 1967 referendum, more than 90 per cent of Australians voted 'Yes' to allow Aboriginal peoples to be counted in the Census.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-015",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "The Australian Constitution",
+      "prompt": "For a referendum to change the Constitution, what is a 'double majority'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A majority of voters in every state, with no separate national vote at all.",
+          "explanation": "The double majority also needs a majority of voters across the nation, so a vote in every state alone is not enough."
+        },
+        {
+          "id": "b",
+          "text": "A majority of voters in a majority of states and a majority of voters nationally.",
+          "explanation": "Correct. The booklet says a referendum needs both a majority of voters in a majority of states and a majority of voters across the nation."
+        },
+        {
+          "id": "c",
+          "text": "A majority of members of Parliament in both the House of Representatives and the Senate.",
+          "explanation": "Referendum results are decided by voters, not by members of Parliament. The double majority is about voters in states and across the nation."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "That is, both the majority of voters in a majority of states and a majority of voters across the nation must vote for the change.",
+      "keyFact": "A referendum to change the Constitution needs a majority of voters in a majority of states and a majority nationally.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-016",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-separation-of-powers",
+      "section": "The Australian Constitution",
+      "prompt": "Which body has the ultimate power to apply and interpret Australia's laws?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Australian Parliament.",
+          "explanation": "Parliament has the power to make and change laws. It does not have the ultimate power to apply and interpret them, which the High Court has."
+        },
+        {
+          "id": "b",
+          "text": "The High Court of Australia.",
+          "explanation": "Correct. The booklet says the High Court of Australia has the ultimate power to apply and interpret the laws of Australia."
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister and the Cabinet.",
+          "explanation": "The Prime Minister and the Cabinet are part of the Executive, which puts the laws into practice. They do not have the ultimate power to interpret them."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Constitution also established the High Court of Australia, which has the ultimate power to apply and interpret the laws of Australia.",
+      "keyFact": "Under the Constitution, the High Court of Australia has the ultimate power to interpret and apply Australian law.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-017",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-separation-of-powers",
+      "section": "Executive power",
+      "prompt": "Executive power is the power to",
+      "options": [
+        {
+          "id": "a",
+          "text": "make and change the laws.",
+          "explanation": "Making and changing laws is legislative power, which belongs to Parliament."
+        },
+        {
+          "id": "b",
+          "text": "put the laws into practice.",
+          "explanation": "Correct. The booklet says executive power is the power to put the laws into practice."
+        },
+        {
+          "id": "c",
+          "text": "interpret and apply the law.",
+          "explanation": "Interpreting and applying the law is judicial power, which belongs to judges."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Executive power is the power to put the laws into practice.",
+      "keyFact": "Legislative power makes laws, executive power puts them into practice, and judicial power interprets and applies them.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-018",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-separation-of-powers",
+      "section": "Executive power",
+      "prompt": "Which of these is part of the Executive?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The judges of the High Court of Australia.",
+          "explanation": "Judges have the judicial power to interpret and apply the law. Courts and judges are independent of parliament and government, so they are not part of the Executive."
+        },
+        {
+          "id": "b",
+          "text": "The Prime Minister and government ministers.",
+          "explanation": "Correct. The booklet says the Executive includes the Prime Minister and Australian government ministers, along with the Governor-General."
+        },
+        {
+          "id": "c",
+          "text": "The members of a jury in a criminal trial.",
+          "explanation": "A jury is a group of ordinary Australian citizens randomly chosen from the general population. The Executive includes the Prime Minister, Australian government ministers and the Governor-General."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Executive includes the Prime Minister, Australian government ministers and the Governor-General.",
+      "keyFact": "The Executive, which puts laws into practice, includes the Prime Minister, ministers and the Governor-General.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-019",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-separation-of-powers",
+      "section": "How is the power of government controlled?",
+      "prompt": "Why does the Australian Constitution divide government power?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To let the Governor-General make laws without Parliament.",
+          "explanation": "The Governor-General is not part of the government and must remain neutral. Parliament has the power to make and change the laws, so this is not why power is divided."
+        },
+        {
+          "id": "b",
+          "text": "To stop one person or group from holding all the power.",
+          "explanation": "Correct. The booklet says the Constitution divides the power of government to stop one person, or one group, from holding all the power."
+        },
+        {
+          "id": "c",
+          "text": "To let judges make the laws in place of Parliament.",
+          "explanation": "Judges have the power to interpret and apply the law, while Parliament has the power to make laws. Judges do not make the laws."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Australian Constitution divides the power of government between the legislative (Parliament), executive (for example the Prime Minister and the Cabinet) and judicial powers (judges), to stop one person, or one group, from holding all the power.",
+      "keyFact": "The Constitution divides government power into legislative, executive and judicial powers to stop one group holding all the power.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-020",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-separation-of-powers",
+      "section": "Judicial power",
+      "prompt": "A judge decides a case under Australian law. The judge is using",
+      "options": [
+        {
+          "id": "a",
+          "text": "legislative power.",
+          "explanation": "Legislative power is the power to make and change laws. That is Parliament's power, not a judge's."
+        },
+        {
+          "id": "b",
+          "text": "judicial power.",
+          "explanation": "Correct. Judges have the power to interpret and apply the law, which is judicial power."
+        },
+        {
+          "id": "c",
+          "text": "executive power.",
+          "explanation": "Executive power is the power to put the laws into practice. It belongs to the Executive, not to judges."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Judges have the power to interpret and apply the law.",
+      "keyFact": "Judges have the power to interpret and apply the law, and courts and judges are independent of parliament and government.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3a-021",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-head-of-state",
+      "section": "Who is Australia's Head of State?",
+      "prompt": "Who is Australia's Head of State?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Prime Minister, who leads the Australian Government.",
+          "explanation": "The Prime Minister is the leader of the Australian Government, not the Head of State."
+        },
+        {
+          "id": "b",
+          "text": "The King of Australia, His Majesty King Charles III.",
+          "explanation": "Correct. The booklet says Australia's Head of State is the King of Australia, His Majesty King Charles III."
+        },
+        {
+          "id": "c",
+          "text": "The Governor-General, who is appointed by Parliament.",
+          "explanation": "The King of Australia appoints the Governor-General as his representative, so the Governor-General is not the Head of State."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Australia's Head of State is the King of Australia, His Majesty King Charles III.",
+      "keyFact": "Australia's Head of State is the King of Australia, His Majesty King Charles III, who does not live in Australia.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-022",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-head-of-state",
+      "section": "Constitutional monarchy",
+      "prompt": "Australia is a constitutional monarchy, which means that the King",
+      "options": [
+        {
+          "id": "a",
+          "text": "can make any law without the approval of Parliament.",
+          "explanation": "Parliament has the power to make and change the laws in Australia, so the King cannot make laws without it."
+        },
+        {
+          "id": "b",
+          "text": "is Australia's Head of State but must follow the Constitution.",
+          "explanation": "Correct. The booklet says the King is Australia's Head of State but has to act in accordance with the Constitution."
+        },
+        {
+          "id": "c",
+          "text": "runs the government from day to day, through the ministers.",
+          "explanation": "The booklet says the King does not have a day-to-day role in government."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Australia is a constitutional monarchy, which means that the King is Australia's Head of State, but has to act in accordance with the Constitution.",
+      "keyFact": "In a constitutional monarchy, the King is Head of State but must act in accordance with the Constitution.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-023",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-head-of-state",
+      "section": "Constitutional monarchy",
+      "prompt": "Because the King lives outside Australia, his powers are",
+      "options": [
+        {
+          "id": "a",
+          "text": "given in full to the Prime Minister of Australia.",
+          "explanation": "The booklet says the King's powers are delegated to the Governor-General, not given in full to the Prime Minister. The Prime Minister leads the government but is not Head of State."
+        },
+        {
+          "id": "b",
+          "text": "delegated to the Governor-General in Australia.",
+          "explanation": "Correct. The booklet says that as the King does not live in Australia, his powers are delegated to the Governor-General in Australia."
+        },
+        {
+          "id": "c",
+          "text": "held by the High Court of Australia and the judges.",
+          "explanation": "The High Court and judges apply and interpret the law. The booklet says the King's powers are delegated to the Governor-General, not held by the courts."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "As the King does not live in Australia, his powers are delegated to the Governor-General in Australia.",
+      "keyFact": "The King does not live in Australia, so his powers in Australia are delegated to the Governor-General.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-024",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-governor-general",
+      "section": "The role of the Governor-General",
+      "prompt": "The Governor-General approves the appointment of",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Australian Government, its ministers and federal judges.",
+          "explanation": "Correct. The booklet lists approving the appointment of the Australian Government, its ministers and federal judges among the Governor-General's roles."
+        },
+        {
+          "id": "b",
+          "text": "the Premiers and ministers of each state government.",
+          "explanation": "Each state has a Governor who represents the King, and each state government has its own parliament and constitution. The Governor-General's listed roles do not cover state Premiers or state governments."
+        },
+        {
+          "id": "c",
+          "text": "the mayors and councillors of each local council.",
+          "explanation": "The booklet says councils are responsible for planning and delivering services, and citizens elect their councillors. The Governor-General's listed roles do not include local councils."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "approving the appointment of the Australian Government and its ministers, federal judges and other officials",
+      "sourceContext": "The Governor-General's role includes:",
+      "keyFact": "The Governor-General approves the appointment of the Australian Government and its ministers, federal judges and other officials.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-025",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-governor-general",
+      "section": "The role of the Governor-General",
+      "prompt": "The Governor-General acts as",
+      "options": [
+        {
+          "id": "a",
+          "text": "head of the High Court of Australia, which interprets the law.",
+          "explanation": "The booklet says courts and judges are independent of parliament and government, and it does not give the Governor-General a role heading the High Court."
+        },
+        {
+          "id": "b",
+          "text": "Commander-in-Chief of the Australian Defence Force.",
+          "explanation": "Correct. The booklet lists acting as Commander-in-Chief of the Australian Defence Force among the Governor-General's roles."
+        },
+        {
+          "id": "c",
+          "text": "leader of the Australian Government and its ministers.",
+          "explanation": "The leader of the Australian Government is the Prime Minister. The Governor-General is not part of the government."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "acting as Commander-in-Chief of the Australian Defence Force.",
+      "sourceContext": "The Governor-General's role includes:",
+      "keyFact": "The Governor-General's listed roles include acting as Commander-in-Chief of the Australian Defence Force.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-026",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-governor-general",
+      "section": "The role of the Governor-General",
+      "prompt": "Which role does the Governor-General have in federal elections?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conducting federal elections and referendums.",
+          "explanation": "The booklet says the Australian Electoral Commission is responsible for conducting federal elections and referendums, not the Governor-General."
+        },
+        {
+          "id": "b",
+          "text": "Starting the process for a federal election.",
+          "explanation": "Correct. The booklet lists starting the process for a federal election among the Governor-General's roles."
+        },
+        {
+          "id": "c",
+          "text": "Standing as a candidate for the House of Representatives.",
+          "explanation": "The Governor-General is not part of the government and must remain neutral, so the Governor-General does not stand for election."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "starting the process for a federal election",
+      "sourceContext": "The Governor-General's role includes:",
+      "keyFact": "The Governor-General starts the process for a federal election, while the AEC conducts federal elections and referendums.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-027",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-governor-general",
+      "section": "The role of the Governor-General",
+      "prompt": "The Governor-General's 'reserve powers' can be used",
+      "options": [
+        {
+          "id": "a",
+          "text": "at any time, for any reason.",
+          "explanation": "The booklet says reserve powers can only be used in specific circumstances, not at any time for any reason."
+        },
+        {
+          "id": "b",
+          "text": "only in specific circumstances.",
+          "explanation": "Correct. The booklet says the Governor-General has special 'reserve powers' that can only be used in specific circumstances."
+        },
+        {
+          "id": "c",
+          "text": "only by the Prime Minister.",
+          "explanation": "The booklet says the Governor-General has the reserve powers, not the Prime Minister."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Governor-General also has special powers known as 'reserve powers' that can only be used in specific circumstances.",
+      "keyFact": "The Governor-General has special 'reserve powers' that can only be used in specific circumstances.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-028",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-leaders",
+      "section": "Premier",
+      "prompt": "The leader of a state government is called the",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chief Minister.",
+          "explanation": "The Chief Minister is the leader of a territory government, not a state government."
+        },
+        {
+          "id": "b",
+          "text": "Mayor or Shire President.",
+          "explanation": "The Mayor or Shire President is the leader of a local government, not a state government."
+        },
+        {
+          "id": "c",
+          "text": "Premier.",
+          "explanation": "Correct. The booklet says the Premier is the leader of a state government."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The leader of a state government",
+      "keyFact": "A state government is led by a Premier, a territory government by a Chief Minister, and a local government by a Mayor or Shire President.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-029",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-leaders",
+      "section": "Chief Minister",
+      "prompt": "The leader of a territory government is called the",
+      "options": [
+        {
+          "id": "a",
+          "text": "Premier.",
+          "explanation": "The Premier is the leader of a state government, not a territory government."
+        },
+        {
+          "id": "b",
+          "text": "Chief Minister.",
+          "explanation": "Correct. The booklet says the Chief Minister is the leader of a territory government."
+        },
+        {
+          "id": "c",
+          "text": "Mayor or Shire President.",
+          "explanation": "The Mayor or Shire President is the leader of a local government, not a territory government."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The leader of a territory government",
+      "keyFact": "A territory government is led by a Chief Minister, while a state government is led by a Premier.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-030",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-representatives",
+      "section": "representative",
+      "prompt": "What is a representative?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A person who acts or speaks for others.",
+          "explanation": "Correct. The glossary defines a representative as a person who acts or speaks for others."
+        },
+        {
+          "id": "b",
+          "text": "A person who makes the laws alone, without Parliament.",
+          "explanation": "Parliament makes and changes the laws. A representative does not make laws alone; the glossary says a representative acts or speaks for others."
+        },
+        {
+          "id": "c",
+          "text": "A person who decides court cases alone.",
+          "explanation": "Judges have the power to interpret and apply the law, which is judicial power. Deciding cases is not representing others; a representative is a person who acts or speaks for others."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "a person who acts or speaks for others",
+      "keyFact": "A representative is a person who acts or speaks for others, such as an elected member of parliament.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-031",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-leaders",
+      "section": "Mayor or Shire President",
+      "prompt": "Which title is used for the leader of a local government?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Governor or Administrator.",
+          "explanation": "A Governor represents the King in a state, and an Administrator is appointed by the Governor-General in the Northern Territory. Neither leads a local government."
+        },
+        {
+          "id": "b",
+          "text": "Mayor or Shire President.",
+          "explanation": "Correct. The booklet says the Mayor or Shire President is the leader of a local government."
+        },
+        {
+          "id": "c",
+          "text": "Premier or Chief Minister.",
+          "explanation": "A Premier leads a state government and a Chief Minister leads a territory government, not a local government."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The leader of a local government",
+      "keyFact": "A local government is led by a Mayor or Shire President, not by a Premier or a Chief Minister.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-032",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-voting-and-elections",
+      "section": "Voting",
+      "prompt": "Which body maintains the Commonwealth electoral roll?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Governor-General.",
+          "explanation": "The booklet does not give the Governor-General this role. It says the Australian Electoral Commission maintains the Commonwealth electoral roll."
+        },
+        {
+          "id": "b",
+          "text": "The Australian Electoral Commission.",
+          "explanation": "Correct. The booklet says the Australian Electoral Commission (AEC) is responsible for conducting federal elections and referendums, and maintaining the Commonwealth electoral roll."
+        },
+        {
+          "id": "c",
+          "text": "The High Court of Australia.",
+          "explanation": "The High Court has the ultimate power to apply and interpret the law. The booklet says the AEC maintains the Commonwealth electoral roll."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Australian Electoral Commission (AEC) is a Commonwealth agency responsible for conducting federal elections and referendums, and maintaining the Commonwealth electoral roll.",
+      "keyFact": "The Australian Electoral Commission (AEC) maintains the Commonwealth electoral roll and conducts federal elections and referendums.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-033",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "referendum",
+      "prompt": "Who votes in a referendum on a change to the Constitution?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Members of the Australian Parliament.",
+          "explanation": "The booklet says the Australian people change the Constitution by voting in a referendum, not only members of Parliament."
+        },
+        {
+          "id": "b",
+          "text": "All voters across the whole nation.",
+          "explanation": "Correct. The glossary defines a referendum as a vote by all voters on a proposed change to the Australian Constitution, and the booklet says a change needs a majority of voters across the nation."
+        },
+        {
+          "id": "c",
+          "text": "The judges of the High Court of Australia.",
+          "explanation": "The booklet says the High Court has the ultimate power to apply and interpret the laws of Australia. A referendum is decided by all voters, not by judges."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "a vote by all voters on a proposed change to the Australian Constitution",
+      "keyFact": "In a referendum, all voters decide on a proposed change to the Australian Constitution.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-034",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-separation-of-powers",
+      "section": "legislative power",
+      "prompt": "Which power does Parliament hold?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Judicial power.",
+          "explanation": "Judicial power is the power to interpret and apply the law. It belongs to judges, not to Parliament."
+        },
+        {
+          "id": "b",
+          "text": "Legislative power.",
+          "explanation": "Correct. The glossary says that under the Constitution, Parliament has legislative power, the power to make and change the laws."
+        },
+        {
+          "id": "c",
+          "text": "Executive power.",
+          "explanation": "Executive power is the power to put the laws into practice. Parliament holds legislative power."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "Under the Constitution, Parliament has legislative power.",
+      "keyFact": "Parliament holds legislative power: the power to make and change the laws under the Australian Constitution.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-035",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-constitution",
+      "section": "The Australian Constitution",
+      "prompt": "The Australian Constitution established a Parliament consisting of",
+      "options": [
+        {
+          "id": "a",
+          "text": "a House of Representatives and a High Court.",
+          "explanation": "The Constitution also established the High Court, but the High Court is not one of the two Houses of Parliament."
+        },
+        {
+          "id": "b",
+          "text": "a House of Representatives and a Senate.",
+          "explanation": "Correct. The booklet says the Constitution established the Parliament of the Commonwealth of Australia, consisting of a House of Representatives and a Senate."
+        },
+        {
+          "id": "c",
+          "text": "a Senate and a Cabinet.",
+          "explanation": "The Cabinet is part of the Executive, which puts the laws into practice. It is not one of the Houses of Parliament."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Australian Constitution established the Parliament of the Commonwealth of Australia, consisting of a House of Representatives and a Senate.",
+      "keyFact": "The Constitution established the Parliament of the Commonwealth of Australia, with a House of Representatives and a Senate.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-036",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-head-of-state",
+      "section": "Who is Australia's Head of State?",
+      "prompt": "On whose advice does the King appoint the Governor-General?",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Chief Justice of the High Court.",
+          "explanation": "The booklet says the King appoints the Governor-General on advice from the Australian Prime Minister, not on advice from the courts."
+        },
+        {
+          "id": "b",
+          "text": "the Australian Prime Minister.",
+          "explanation": "Correct. The booklet says the King of Australia appoints the Governor-General as his representative, on advice from the Australian Prime Minister."
+        },
+        {
+          "id": "c",
+          "text": "the Australian Electoral Commission.",
+          "explanation": "The AEC conducts federal elections and referendums. The booklet says the King appoints the Governor-General on advice from the Australian Prime Minister."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The King of Australia appoints the Governor-General as his representative in Australia, on advice from the Australian Prime Minister.",
+      "keyFact": "The King appoints the Governor-General on advice from the Australian Prime Minister.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3a-037",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-head-of-state",
+      "section": "Who is Australia's Head of State?",
+      "prompt": "Who represents the King in each Australian state?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Premier.",
+          "explanation": "The Premier is the leader of a state government. The booklet says a governor represents the King in each state."
+        },
+        {
+          "id": "b",
+          "text": "A governor.",
+          "explanation": "Correct. The booklet says that in each of the states there is a governor who represents the King, in a role similar to the Governor-General."
+        },
+        {
+          "id": "c",
+          "text": "The Chief Minister.",
+          "explanation": "The Chief Minister leads a territory government. The booklet says a governor represents the King in each state."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "In each of the states there is a governor who represents the King in a role that is similar to the Governor-General.",
+      "keyFact": "In each state, a governor represents the King, in a role similar to the Governor-General.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-038",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-leaders",
+      "section": "Constitutional monarchy",
+      "prompt": "Who is the leader of the Australian Government?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Governor-General.",
+          "explanation": "The booklet says the Governor-General is not part of the government and must remain neutral."
+        },
+        {
+          "id": "b",
+          "text": "The Prime Minister.",
+          "explanation": "Correct. The booklet says the leader of the Australian Government is the Prime Minister."
+        },
+        {
+          "id": "c",
+          "text": "The King of Australia.",
+          "explanation": "The King is Australia's Head of State, and the booklet says he does not have a day-to-day role in government."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "In the Australian system, the leader of the Australian Government is the Prime Minister.",
+      "keyFact": "The leader of the Australian Government is the Prime Minister; the Governor-General is not part of the government.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-039",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-leaders",
+      "section": "Senator",
+      "prompt": "A senator is an elected representative of",
+      "options": [
+        {
+          "id": "a",
+          "text": "a local council.",
+          "explanation": "A councillor is an elected member of a local council. A senator is an elected representative of a state or territory in the Australian Parliament."
+        },
+        {
+          "id": "b",
+          "text": "a state or territory.",
+          "explanation": "Correct. The booklet says a senator is an elected representative of a state or territory in the Australian Parliament."
+        },
+        {
+          "id": "c",
+          "text": "a political party.",
+          "explanation": "The booklet defines a senator as an elected representative of a state or territory, not of a political party."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "An elected representative of a state or territory in the Australian Parliament",
+      "keyFact": "A senator is an elected representative of a state or territory in the Australian Parliament.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3a-040",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-federation",
+      "section": "Federation",
+      "prompt": "People wanted to unite the colonies because",
+      "options": [
+        {
+          "id": "a",
+          "text": "trade and transport between the colonies was expensive and slow.",
+          "explanation": "Correct. The booklet says trade and transport between the colonies was expensive and slow, and enforcing the law across borders was difficult."
+        },
+        {
+          "id": "b",
+          "text": "each colony had no constitution or laws of its own.",
+          "explanation": "The booklet says each colony had its own constitution and laws, so this was not the reason for uniting them."
+        },
+        {
+          "id": "c",
+          "text": "the colonies had very strong systems of defence.",
+          "explanation": "The booklet says the separate colonies had weak systems of defence, not very strong ones."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "For example, trade and transport between the colonies was expensive and slow, and enforcing the law across borders was difficult.",
+      "keyFact": "Before federation, trade and transport between the colonies was expensive and slow, and law enforcement across borders was difficult.",
+      "origin": "generated",
+      "difficulty": 2
+    }
+  ]
+}

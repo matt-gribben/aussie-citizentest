@@ -1,0 +1,1594 @@
+{
+  "schemaVersion": 1,
+  "packageId": "p3b",
+  "questions": [
+    {
+      "id": "p3b-001",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parliament-houses",
+      "section": "The Senate",
+      "prompt": "How many senators does each state elect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12.",
+          "explanation": "Correct. The booklet says each state elects 12 senators, so all states are equally represented in the Senate."
+        },
+        {
+          "id": "b",
+          "text": "2.",
+          "explanation": "Two senators each are elected by the Australian Capital Territory and the Northern Territory, not by each state."
+        },
+        {
+          "id": "c",
+          "text": "76.",
+          "explanation": "76 is the total number of senators in the Senate, not the number each state elects."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Each state elects 12 senators, and the Australian Capital Territory and Northern Territory elect two senators each.",
+      "keyFact": "Each state elects 12 senators; the ACT and the NT elect 2 each (76 senators in total).",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-002",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parliament-houses",
+      "section": "The Senate",
+      "prompt": "The Senate is sometimes called",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Upper House, the House of Review or the States' House.",
+          "explanation": "Correct. The booklet says the Senate is sometimes called the Upper House, the House of Review or the States' House."
+        },
+        {
+          "id": "b",
+          "text": "the Lower House or the People's House.",
+          "explanation": "The Lower House and the People's House are other names for the House of Representatives, not the Senate."
+        },
+        {
+          "id": "c",
+          "text": "the Cabinet, made up of ministers with the most important portfolios.",
+          "explanation": "The Cabinet is made up of ministers with the most important portfolios. It is not one of the two Houses of Parliament."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Senate is sometimes called the Upper House, the House of Review or the States' House.",
+      "keyFact": "The Senate is also called the Upper House, the House of Review or the States' House.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-003",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parliament-houses",
+      "section": "The House of Representatives",
+      "prompt": "How many members are elected to the House of Representatives?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Over 150.",
+          "explanation": "Correct. The booklet says there are over 150 members elected to the House of Representatives."
+        },
+        {
+          "id": "b",
+          "text": "76.",
+          "explanation": "76 is the total number of senators in the Senate, not the number of members in the House of Representatives."
+        },
+        {
+          "id": "c",
+          "text": "12.",
+          "explanation": "12 is the number of senators each state elects, not the number of members in the House of Representatives."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Overall, there are over 150 members elected to the House of Representatives.",
+      "keyFact": "The House of Representatives has over 150 members; the booklet gives no exact number.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-004",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parliament-houses",
+      "section": "electorate",
+      "prompt": "In Australia, an electorate is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a voting district for the House of Representatives.",
+          "explanation": "Correct. The glossary says electorates are districts made up of voters who vote to elect politicians in the House of Representatives."
+        },
+        {
+          "id": "b",
+          "text": "a local government area, such as a shire or a town.",
+          "explanation": "A local government area is a shire, city, town or municipality. An electorate is a district for the House of Representatives."
+        },
+        {
+          "id": "c",
+          "text": "a district that elects senators for a state.",
+          "explanation": "Senators are elected by the voters of each whole state, not by electorate districts. Electorates are for the House of Representatives."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "districts made up of voters who vote to elect politicians in the House of Representatives",
+      "keyFact": "An electorate is a district of voters who elect politicians to the House of Representatives.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-005",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parliament-houses",
+      "section": "The House of Representatives",
+      "prompt": "What is the role of the House of Representatives?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To debate and vote on proposals for new laws.",
+          "explanation": "Correct. The booklet says the House of Representatives considers, debates and votes on proposals for new laws or changes to the laws."
+        },
+        {
+          "id": "b",
+          "text": "To sign Bills passed by Parliament so they become law.",
+          "explanation": "The Governor-General signs a Bill so that it becomes law. That is Royal Assent, not the role of the House of Representatives."
+        },
+        {
+          "id": "c",
+          "text": "To decide if a person has broken the law.",
+          "explanation": "Courts decide if a person has or has not broken the law. The House of Representatives debates and votes on laws."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The role of the House of Representatives is to consider, debate, and vote on proposals for new laws or changes to the laws, and discuss matters of national importance.",
+      "keyFact": "The House of Representatives considers, debates and votes on proposals for new laws or changes to laws.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-006",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parliament-houses",
+      "section": "The Senate",
+      "prompt": "In the Senate, how are the states represented?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Equally, regardless of their size or population.",
+          "explanation": "Correct. The booklet says all states are equally represented in the Senate regardless of their size or population."
+        },
+        {
+          "id": "b",
+          "text": "According to the number of people in each state.",
+          "explanation": "Population decides the number of MPs in the House of Representatives. In the Senate, every state is equally represented."
+        },
+        {
+          "id": "c",
+          "text": "By the Premier of each state.",
+          "explanation": "The Premier leads a state government. Voters from each state elect senators to represent them in the Senate."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "All states are equally represented in the Senate regardless of their size or population.",
+      "keyFact": "Every state is equally represented in the Senate, whatever its size or population.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-007",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-state-local-government",
+      "section": "State and territory government",
+      "prompt": "Which of these has rights recognised by the Constitution?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The states.",
+          "explanation": "Correct. The booklet says states have rights recognised by the Constitution while territories do not."
+        },
+        {
+          "id": "b",
+          "text": "The territories.",
+          "explanation": "The booklet says territories do not have rights recognised by the Constitution, unlike the states."
+        },
+        {
+          "id": "c",
+          "text": "Local councils.",
+          "explanation": "The booklet says it is the states that have rights recognised by the Constitution. Local councils plan and deliver services to their local community."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "States have rights recognised by the Constitution while territories do not.",
+      "keyFact": "The states have rights recognised by the Constitution, while the territories do not.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-008",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-state-local-government",
+      "section": "State and territory government",
+      "prompt": "In the Northern Territory, who appoints the Administrator?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Governor-General.",
+          "explanation": "Correct. The booklet says that in the Northern Territory an Administrator is appointed by the Governor-General."
+        },
+        {
+          "id": "b",
+          "text": "The Prime Minister.",
+          "explanation": "The booklet says the Administrator is appointed by the Governor-General, not by the Prime Minister."
+        },
+        {
+          "id": "c",
+          "text": "The Chief Minister.",
+          "explanation": "The Chief Minister leads a territory government. The booklet says the Administrator is appointed by the Governor-General."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "In the Northern Territory, an Administrator is appointed by the Governor-General.",
+      "keyFact": "In the Northern Territory, the Governor-General appoints the Administrator, whose role is similar to a state Governor's.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-009",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-state-local-government",
+      "section": "State and territory government",
+      "prompt": "Which laws can the Australian Government alter or revoke at any time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Self-governing territory laws.",
+          "explanation": "Correct. The booklet says self-governing territory laws can be altered or revoked by the Australian Government at any time."
+        },
+        {
+          "id": "b",
+          "text": "State laws.",
+          "explanation": "States have rights recognised by the Constitution and the power to pass laws in their own right. Territories do not have these rights."
+        },
+        {
+          "id": "c",
+          "text": "The Australian Constitution.",
+          "explanation": "The booklet says the Australian people can change the Constitution by voting in a referendum, not by a government decision at any time."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "self-governing territory laws can be altered or revoked by the Australian Government at any time.",
+      "keyFact": "Unlike states, self-governing territories have laws that the Australian Government can alter or revoke at any time.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-010",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-state-local-government",
+      "section": "shire",
+      "prompt": "In Australia, a shire is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a local government area.",
+          "explanation": "Correct. The glossary defines a shire as a local government area."
+        },
+        {
+          "id": "b",
+          "text": "a state government.",
+          "explanation": "A state government has its own parliament and constitution. The glossary defines a shire as a local government area."
+        },
+        {
+          "id": "c",
+          "text": "a federal electorate.",
+          "explanation": "A federal electorate is a district for the House of Representatives. A shire is a local government area."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "a local government area",
+      "keyFact": "The states and the Northern Territory are divided into local government areas, which may be called shires.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-011",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "What do the three levels of government do?",
+      "prompt": "Which level of government is responsible for defence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Australian Government.",
+          "explanation": "Correct. The booklet lists defence among the responsibilities of the Australian Government."
+        },
+        {
+          "id": "b",
+          "text": "State and territory governments.",
+          "explanation": "The booklet lists hospitals, schools, roads, railways, forestry, police and public transport for state and territory governments, not defence."
+        },
+        {
+          "id": "c",
+          "text": "Local governments.",
+          "explanation": "Local governments are responsible for things such as rubbish collection and local roads, not defence."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "defence",
+      "sourceContext": "The Australian Government is responsible for:",
+      "keyFact": "Defence is a responsibility of the Australian Government, not of the states or local councils.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-012",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "What do the three levels of government do?",
+      "prompt": "Which level of government is primarily responsible for hospitals and health services?",
+      "options": [
+        {
+          "id": "a",
+          "text": "State and territory governments.",
+          "explanation": "Correct. The booklet says state and territory governments are primarily responsible for hospitals and health services."
+        },
+        {
+          "id": "b",
+          "text": "The Australian Government.",
+          "explanation": "The Australian Government's responsibilities in the booklet include defence, taxation and foreign affairs, not hospitals."
+        },
+        {
+          "id": "c",
+          "text": "Local governments.",
+          "explanation": "Local governments are responsible for local services such as parks, local roads and rubbish collection, not hospitals."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "hospitals and health services",
+      "sourceContext": "State and territory governments are primarily responsible for:",
+      "keyFact": "State and territory governments are primarily responsible for hospitals, schools, roads and police.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-013",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "Traffic offences",
+      "prompt": "Road and traffic rules are controlled by",
+      "options": [
+        {
+          "id": "a",
+          "text": "state and territory governments.",
+          "explanation": "Correct. The booklet says road and traffic rules are controlled by state and territory governments."
+        },
+        {
+          "id": "b",
+          "text": "the Australian Government.",
+          "explanation": "The booklet gives road and traffic rules to state and territory governments. The Australian Government handles matters such as defence and immigration."
+        },
+        {
+          "id": "c",
+          "text": "the Australian Federal Police.",
+          "explanation": "The AFP investigates crimes against federal laws. The booklet gives road and traffic rules to state and territory governments."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Road and traffic rules are controlled by state and territory governments.",
+      "keyFact": "Traffic laws are a state and territory responsibility, while defence and immigration are federal.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-014",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "What do the three levels of government do?",
+      "prompt": "Which of these jobs is done by the Australian Capital Territory Government?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Building permits.",
+          "explanation": "Correct. The booklet says local governments, and the Australian Capital Territory Government, are responsible for building permits."
+        },
+        {
+          "id": "b",
+          "text": "Defence.",
+          "explanation": "Defence is an Australian Government responsibility in the booklet, not one of the jobs the ACT Government does."
+        },
+        {
+          "id": "c",
+          "text": "Airports and air safety.",
+          "explanation": "Airports and air safety are listed as Australian Government responsibilities, not as jobs of the ACT Government."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "building permits",
+      "sourceContext": "Local governments (and the Australian Capital Territory Government) are responsible for:",
+      "keyFact": "The ACT Government does local government jobs, including building permits and rubbish collection.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-015",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "What do the three levels of government do?",
+      "prompt": "Which statement about the three levels of government is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Each level generally provides different services, though some may overlap.",
+          "explanation": "Correct. The booklet says that although some responsibilities may overlap, generally each level of government provides different services."
+        },
+        {
+          "id": "b",
+          "text": "Each level generally provides the same services, with no overlap.",
+          "explanation": "The booklet says each level generally provides different services, so they do not generally provide the same services with no overlap."
+        },
+        {
+          "id": "c",
+          "text": "Local governments generally provide all the services for their state.",
+          "explanation": "The booklet says states and territories are primarily responsible for services such as hospitals, schools and police, not local governments."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The main difference between the three levels of government is that, although some responsibilities may overlap, generally each level of government provides different services.",
+      "keyFact": "The three levels of government generally provide different services, though some responsibilities may overlap.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-016",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "How is the Australian Government formed?",
+      "prompt": "After a federal election, the Australian Government is generally formed by",
+      "options": [
+        {
+          "id": "a",
+          "text": "the party or coalition with the majority in the House of Representatives.",
+          "explanation": "Correct. The booklet says the Australian Government is generally formed by the party or coalition of parties with the majority of members in the House of Representatives."
+        },
+        {
+          "id": "b",
+          "text": "the party with the most members in the Senate.",
+          "explanation": "The booklet says the government is formed by the majority in the House of Representatives, not by the party with the most senators."
+        },
+        {
+          "id": "c",
+          "text": "the party or coalition with the second largest number of members.",
+          "explanation": "The party or coalition with the second largest number of members forms the Opposition, not the Government."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "After a federal election, the Australian Government is generally formed by the party or coalition of parties with the majority of members in the Houses of Representatives.",
+      "keyFact": "After a federal election, the government is generally formed by the party or coalition with the majority in the House of Representatives.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-017",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "How is the Australian Government formed?",
+      "prompt": "At a federal election, Party B wins the second largest number of members in the House of Representatives. What does Party B form?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Opposition.",
+          "explanation": "Correct. The booklet says the party or coalition with the second largest number of members in the House of Representatives forms the Opposition."
+        },
+        {
+          "id": "b",
+          "text": "The Government.",
+          "explanation": "The Government is formed by the party or coalition with the majority of members in the House of Representatives, not the second largest."
+        },
+        {
+          "id": "c",
+          "text": "The Cabinet.",
+          "explanation": "The Cabinet is made up of ministers with the most important portfolios in the Government, so it is not formed by the second largest party."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "After a federal election, the party or coalition of parties with the second largest number of members in the House of Representatives forms the Opposition.",
+      "keyFact": "The party or coalition with the second largest number of House of Representatives members forms the Opposition.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3b-018",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "How is the Australian Government formed?",
+      "prompt": "The Cabinet is made up of",
+      "options": [
+        {
+          "id": "a",
+          "text": "the ministers with the most important portfolios.",
+          "explanation": "Correct. The booklet says ministers with the most important portfolios make up the Cabinet, the key decision making body of government."
+        },
+        {
+          "id": "b",
+          "text": "all members of the House of Representatives.",
+          "explanation": "Only ministers with the most important portfolios make up the Cabinet, not every member of the House of Representatives."
+        },
+        {
+          "id": "c",
+          "text": "the leaders of the state and territory governments.",
+          "explanation": "State Premiers and territory Chief Ministers lead their governments. The booklet says the Cabinet is made up of ministers with the most important portfolios."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Ministers with the most important portfolios make up the Cabinet, which is the key decision making body of government.",
+      "keyFact": "The Cabinet is the key decision making body of government, made up of ministers with the most important portfolios.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-019",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "political party",
+      "prompt": "In Australia, a political party is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a group of people with similar ideas about how a country should be governed.",
+          "explanation": "Correct. The glossary defines a political party as a group of people who share similar ideas about how a country should be governed and usually seek to be elected."
+        },
+        {
+          "id": "b",
+          "text": "a group of people who check that federal elections are run fairly.",
+          "explanation": "The Australian Electoral Commission conducts federal elections. A political party is a group of people who share similar ideas about how a country should be governed."
+        },
+        {
+          "id": "c",
+          "text": "a group of ordinary citizens chosen at random to decide court cases.",
+          "explanation": "A jury is a group of ordinary Australian citizens chosen to decide in court whether a person is innocent or guilty. A political party is not a jury."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "a group of people who share similar ideas about how a country should be governed and usually seek to be elected",
+      "keyFact": "Political parties are groups of people who share similar ideas about governing a country and usually seek election.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-020",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-law-making",
+      "section": "How are laws made?",
+      "prompt": "In Australia, a proposal to introduce a new law or change an existing law is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "a Bill.",
+          "explanation": "Correct. The booklet says a proposal to introduce a new law or change an existing one is called a 'Bill'."
+        },
+        {
+          "id": "b",
+          "text": "Royal Assent.",
+          "explanation": "Royal Assent is the Governor-General signing a Bill so that it becomes law. It is not the proposal itself."
+        },
+        {
+          "id": "c",
+          "text": "a referendum.",
+          "explanation": "A referendum is a vote on changing the Australian Constitution, not a proposal for a new law."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "If a member of the Australian Parliament proposes to introduce a new law or change an existing one, this proposal is called a 'Bill'.",
+      "keyFact": "A proposal for a new law or a change to an existing law is called a Bill.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-021",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-law-making",
+      "section": "How are laws made?",
+      "prompt": "What is it called when the Governor-General signs a Bill so that it becomes law?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Royal Assent.",
+          "explanation": "Correct. The booklet says the Governor-General signs a Bill so that it becomes law, and this is called Royal Assent."
+        },
+        {
+          "id": "b",
+          "text": "A referendum.",
+          "explanation": "A referendum is a vote to change the Australian Constitution, not the signing of a Bill."
+        },
+        {
+          "id": "c",
+          "text": "A double majority.",
+          "explanation": "A double majority is needed for a referendum to change the Constitution. It is not the signing of a Bill."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Governor-General signs a Bill so that it becomes law. This is called 'Royal Assent'.",
+      "keyFact": "Royal Assent is the Governor-General signing a Bill so that it becomes law.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-022",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-law-making",
+      "section": "How are laws made?",
+      "prompt": "After both Houses agree to a Bill by majority, what happens next?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It goes to the Governor-General.",
+          "explanation": "Correct. The booklet says that if the majority of members in each House agree to the Bill, it goes to the Governor-General."
+        },
+        {
+          "id": "b",
+          "text": "It becomes law without any signature.",
+          "explanation": "The Governor-General must sign a Bill so that it becomes law. This is called Royal Assent."
+        },
+        {
+          "id": "c",
+          "text": "It goes to the High Court for approval.",
+          "explanation": "The High Court interprets and applies the law. The booklet says a Bill agreed to by each House goes to the Governor-General."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "If the majority of members in each House of Parliament agree to the Bill, it goes to the Governor-General.",
+      "keyFact": "Once each House agrees to a Bill by majority, the Bill goes to the Governor-General for signing.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-023",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-courts-and-juries",
+      "section": "The courts",
+      "prompt": "In Australia, the courts are",
+      "options": [
+        {
+          "id": "a",
+          "text": "independent.",
+          "explanation": "Correct. The booklet says the courts in Australia are independent."
+        },
+        {
+          "id": "b",
+          "text": "controlled by the Prime Minister.",
+          "explanation": "The booklet says courts are independent, and no one can tell judges and magistrates what to decide."
+        },
+        {
+          "id": "c",
+          "text": "run by the police.",
+          "explanation": "The police may give evidence in court, but the courts are independent and decide if a person is guilty or not."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The courts in Australia are independent.",
+      "keyFact": "Australian courts are independent, and no one can tell judges and magistrates what to decide.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-024",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-courts-and-juries",
+      "section": "Juries",
+      "prompt": "In Australia, people are considered",
+      "options": [
+        {
+          "id": "a",
+          "text": "innocent until they are found guilty in a court.",
+          "explanation": "Correct. The booklet says people are considered innocent until they are found guilty in a court."
+        },
+        {
+          "id": "b",
+          "text": "guilty until they prove their innocence.",
+          "explanation": "The booklet says people are considered innocent until they are found guilty in a court, not guilty until proven innocent."
+        },
+        {
+          "id": "c",
+          "text": "guilty if they are arrested by the police.",
+          "explanation": "The police may arrest someone, but a court decides if the person has broken the law."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "In Australia's court system, people are considered innocent until they are found guilty in a court.",
+      "keyFact": "Australians are innocent in law until a court finds them guilty.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-025",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-courts-and-juries",
+      "section": "magistrate",
+      "prompt": "A magistrate is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a judge of a lower court.",
+          "explanation": "Correct. The glossary defines a magistrate as a judge of a lower court."
+        },
+        {
+          "id": "b",
+          "text": "a police officer who arrests people.",
+          "explanation": "Police arrest people and may give evidence in court, but a magistrate is a judge."
+        },
+        {
+          "id": "c",
+          "text": "a member of a jury.",
+          "explanation": "A jury is a group of ordinary Australian citizens chosen to decide if a person is innocent or guilty. A magistrate is a judge."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "a judge of a lower court",
+      "keyFact": "A magistrate is a judge of a lower court, and judges and magistrates are independent of government.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-026",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-courts-and-juries",
+      "section": "criminal trial",
+      "prompt": "A criminal trial is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a court hearing to decide if a person is guilty or not guilty.",
+          "explanation": "Correct. The glossary defines a criminal trial as a hearing of facts by a court to decide if a person is guilty or not guilty of a crime."
+        },
+        {
+          "id": "b",
+          "text": "a meeting where Parliament debates and votes on new laws.",
+          "explanation": "Parliament debates and votes on laws. A criminal trial is a hearing in a court."
+        },
+        {
+          "id": "c",
+          "text": "a process where police decide whether a person is guilty or not.",
+          "explanation": "The police may give evidence in court, but the court decides if a person is guilty or not guilty."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "a hearing of facts by a court to decide if a person is guilty or not guilty of a crime",
+      "keyFact": "In a criminal trial, a court decides guilt; if a jury finds a person guilty, the judge decides the penalty.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-027",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-police",
+      "section": "The police",
+      "prompt": "Who does general police work in the Australian Capital Territory?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Australian Federal Police.",
+          "explanation": "Correct. The booklet says the AFP is responsible for general police work in the Australian Capital Territory."
+        },
+        {
+          "id": "b",
+          "text": "The Northern Territory Police.",
+          "explanation": "The Northern Territory has its own police force for crimes under territory laws. General police work in the ACT is done by the AFP."
+        },
+        {
+          "id": "c",
+          "text": "The New South Wales state police.",
+          "explanation": "The states have their own police forces for crimes under state laws. The AFP does general police work in the ACT."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The AFP is also responsible for general police work in the Australian Capital Territory.",
+      "keyFact": "The Australian Federal Police (AFP) does general police work in the Australian Capital Territory.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-028",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-police",
+      "section": "enforce the law",
+      "prompt": "To enforce the law means",
+      "options": [
+        {
+          "id": "a",
+          "text": "to make sure that people follow the law.",
+          "explanation": "Correct. The glossary defines enforcing the law as making sure that people follow the law."
+        },
+        {
+          "id": "b",
+          "text": "to make new laws in Parliament.",
+          "explanation": "Parliament has the power to make and change laws. Enforcing the law means making sure people follow it."
+        },
+        {
+          "id": "c",
+          "text": "to decide the penalty for a crime.",
+          "explanation": "A judge decides the penalty in a criminal trial. That is a court role, not the meaning of enforcing the law."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "to make sure that people follow the law",
+      "keyFact": "Enforcing the law means making sure that people follow the law.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-029",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-police",
+      "section": "The police",
+      "prompt": "What is the legal position if Sam offers a police officer a bribe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is a crime, even if the officer refuses it.",
+          "explanation": "Correct. The booklet says it is a crime to even offer a bribe to a police officer."
+        },
+        {
+          "id": "b",
+          "text": "It is legal if the officer refuses the bribe.",
+          "explanation": "The booklet says it is a crime to even offer a bribe, so an officer refusing it does not make the offer legal."
+        },
+        {
+          "id": "c",
+          "text": "It is a minor matter that the police can ignore.",
+          "explanation": "The booklet says it is a serious crime to bribe the police, so it is not a minor matter."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "It is a crime to even offer a bribe to a police officer.",
+      "keyFact": "Offering a bribe to a police officer is a crime in itself, and bribing the police is a serious crime.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3b-030",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-crime-and-traffic",
+      "section": "Criminal offences in Australia",
+      "prompt": "Who can go to jail for domestic and family violence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A man or a woman who commits it.",
+          "explanation": "Correct. The booklet says a person who commits these crimes can go to jail, whether they are a man or a woman."
+        },
+        {
+          "id": "b",
+          "text": "Only a man who commits it.",
+          "explanation": "The booklet says a person who commits these crimes can go to jail, whether they are a man or a woman. It does not say only men."
+        },
+        {
+          "id": "c",
+          "text": "No one, if it happens at home.",
+          "explanation": "The booklet says violence within the home is also illegal, and domestic and family violence is against the law."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "A person who commits these crimes can go to jail, whether they are a man or a woman.",
+      "keyFact": "Anyone who commits domestic or family violence can go to jail, whether they are a man or a woman.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-031",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-crime-and-traffic",
+      "section": "Traffic offences",
+      "prompt": "Lena is driving her two-year-old son. What does Australian law require?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Her son must be in an approved car seat.",
+          "explanation": "Correct. The booklet says babies and young children must be in an approved car seat."
+        },
+        {
+          "id": "b",
+          "text": "Her son can sit on an adult's lap.",
+          "explanation": "The booklet says babies and young children must be in an approved car seat, so sitting on an adult's lap is not allowed."
+        },
+        {
+          "id": "c",
+          "text": "Her son can travel without any restraint.",
+          "explanation": "The booklet says babies and young children must be in an approved car seat, so travelling without restraint is not allowed."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Babies and young children must be in an approved car seat.",
+      "keyFact": "Babies and young children must be in an approved car seat, and everybody travelling in a car must wear a seatbelt.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3b-032",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-crime-and-traffic",
+      "section": "drug trafficking",
+      "prompt": "What is drug trafficking?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Carrying or buying drugs to sell illegally.",
+          "explanation": "Correct. The glossary defines drug trafficking as carrying or buying drugs to sell illegally."
+        },
+        {
+          "id": "b",
+          "text": "Carrying or buying drugs to use personally.",
+          "explanation": "The glossary definition is about selling drugs illegally. It does not describe drugs carried or bought for personal use."
+        },
+        {
+          "id": "c",
+          "text": "Driving after taking drugs.",
+          "explanation": "Driving after taking drugs is illegal under traffic laws. It is not the glossary meaning of drug trafficking."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "carrying or buying drugs to sell illegally",
+      "keyFact": "Drug trafficking means carrying or buying drugs to sell them illegally.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-033",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "What do the three levels of government do?",
+      "prompt": "Which level of government handles immigration and citizenship?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Australian Government.",
+          "explanation": "Correct. The booklet lists immigration and citizenship among the responsibilities of the Australian Government."
+        },
+        {
+          "id": "b",
+          "text": "State and territory governments.",
+          "explanation": "The booklet lists hospitals, schools, roads and railways, police and public transport for state and territory governments, not immigration."
+        },
+        {
+          "id": "c",
+          "text": "The Australian Capital Territory Government.",
+          "explanation": "The ACT Government does local government jobs, such as building permits and rubbish collection, not immigration and citizenship."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "immigration and citizenship",
+      "sourceContext": "The Australian Government is responsible for:",
+      "keyFact": "Immigration and citizenship is a responsibility of the Australian Government.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-034",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "What do the three levels of government do?",
+      "prompt": "Which level of government is primarily responsible for public transport?",
+      "options": [
+        {
+          "id": "a",
+          "text": "State and territory governments.",
+          "explanation": "Correct. The booklet lists public transport among the responsibilities of state and territory governments."
+        },
+        {
+          "id": "b",
+          "text": "The Australian Government.",
+          "explanation": "The booklet lists taxation, foreign affairs and postal services among the Australian Government responsibilities, not public transport."
+        },
+        {
+          "id": "c",
+          "text": "Local governments.",
+          "explanation": "Local governments are responsible for local roads, footpaths, parks and rubbish collection, not public transport."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "public transport.",
+      "sourceContext": "State and territory governments are primarily responsible for:",
+      "keyFact": "State and territory governments are primarily responsible for public transport.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-035",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "What do the three levels of government do?",
+      "prompt": "Which level of government is responsible for rubbish collection?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Local governments.",
+          "explanation": "Correct. The booklet lists rubbish collection among the responsibilities of local governments."
+        },
+        {
+          "id": "b",
+          "text": "State and territory governments.",
+          "explanation": "The booklet lists roads and railways, police and public transport for state and territory governments, not rubbish collection."
+        },
+        {
+          "id": "c",
+          "text": "The Australian Government.",
+          "explanation": "The booklet lists taxation, defence and foreign affairs for the Australian Government, not rubbish collection."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "rubbish collection",
+      "sourceContext": "Local governments (and the Australian Capital Territory Government) are responsible for:",
+      "keyFact": "Rubbish collection is a local government responsibility.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-036",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-levels-responsibilities",
+      "section": "What do the three levels of government do?",
+      "prompt": "Which level of government is responsible for postal services?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Australian Government.",
+          "explanation": "Correct. The booklet lists postal services and the communications network among the responsibilities of the Australian Government."
+        },
+        {
+          "id": "b",
+          "text": "Local governments.",
+          "explanation": "Local governments are responsible for things such as local roads, parks and rubbish collection, not postal services."
+        },
+        {
+          "id": "c",
+          "text": "State and territory governments.",
+          "explanation": "The booklet lists hospitals, schools, roads and railways, forestry and police for state and territory governments, not postal services."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "postal services and the communications network",
+      "sourceContext": "The Australian Government is responsible for:",
+      "keyFact": "Postal services and the communications network are a responsibility of the Australian Government.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-037",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "What role do political parties play in the way Australia is governed?",
+      "prompt": "Parliamentarians who belong to no political party are called",
+      "options": [
+        {
+          "id": "a",
+          "text": "independents.",
+          "explanation": "Correct. The booklet says parliamentarians who do not belong to any political party are called independents."
+        },
+        {
+          "id": "b",
+          "text": "the Opposition.",
+          "explanation": "The Opposition is formed by the party or coalition with the second largest number of members in the House of Representatives, not by people who belong to no party."
+        },
+        {
+          "id": "c",
+          "text": "the Cabinet.",
+          "explanation": "Ministers with the most important portfolios make up the Cabinet, which is the key decision making body of government."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Some do not belong to any political party, and they are called 'independents'.",
+      "keyFact": "Parliamentarians who belong to no political party are called independents.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-038",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "What role do political parties play in the way Australia is governed?",
+      "prompt": "Which list names the main political parties in Australia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Liberal Party of Australia, the Australian Labor Party, the Nationals and the Australian Greens.",
+          "explanation": "Correct. The booklet names the Liberal Party of Australia, the Australian Labor Party, the Nationals and the Australian Greens as the main political parties in Australia."
+        },
+        {
+          "id": "b",
+          "text": "The Liberal Party of Australia, the Australian Labor Party, the Nationals and the Cabinet.",
+          "explanation": "The Cabinet is not a political party. The booklet says the Cabinet is made up of the ministers with the most important portfolios."
+        },
+        {
+          "id": "c",
+          "text": "The Liberal Party of Australia, the Australian Labor Party, the Australian Greens and the Senate.",
+          "explanation": "The Senate is not a political party. The booklet says it is the other House in the Australian Parliament, alongside the House of Representatives."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The main political parties in Australia are the Liberal Party of Australia, the Australian Labor Party, the Nationals and the Australian Greens.",
+      "keyFact": "The main political parties in Australia include the Liberal Party of Australia, the Australian Labor Party, the Nationals and the Australian Greens.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-039",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "How is the Australian Government formed?",
+      "prompt": "Who recommends members of Parliament to become ministers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Prime Minister.",
+          "explanation": "Correct. The booklet says the Prime Minister recommends members of the House of Representatives or Senators to become ministers."
+        },
+        {
+          "id": "b",
+          "text": "The Leader of the Opposition.",
+          "explanation": "The booklet says the Leader of the Opposition leads the Opposition. It is the Prime Minister who recommends ministers."
+        },
+        {
+          "id": "c",
+          "text": "The state Premier.",
+          "explanation": "The booklet says the Premier leads a state government. The Prime Minister recommends ministers for the Australian Government."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The Prime Minister recommends members of the House of Representatives or Senators to become ministers in the Australian Government.",
+      "keyFact": "The Prime Minister recommends members of Parliament to become ministers in the Australian Government.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-040",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "How is the Australian Government formed?",
+      "prompt": "A government minister's area of government is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "a portfolio.",
+          "explanation": "Correct. The booklet says government ministers are responsible for an area of government, called a portfolio."
+        },
+        {
+          "id": "b",
+          "text": "a coalition.",
+          "explanation": "A coalition is the joining of two or more political parties. It is not a minister's area of government."
+        },
+        {
+          "id": "c",
+          "text": "a Bill.",
+          "explanation": "A Bill is a proposal for a new law or a change to an existing law. It is not an area of government."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Government ministers are responsible for an area of government (called a portfolio), such as employment, Indigenous Affairs or the Treasury.",
+      "keyFact": "A government minister is responsible for an area of government called a portfolio.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-041",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-courts-and-juries",
+      "section": "The courts",
+      "prompt": "When deciding a case, a court can only base its decision on",
+      "options": [
+        {
+          "id": "a",
+          "text": "the evidence before it.",
+          "explanation": "Correct. The booklet says courts can only base their decision on the evidence before them."
+        },
+        {
+          "id": "b",
+          "text": "the wishes of the government.",
+          "explanation": "The booklet says the courts are independent, so the government cannot decide what a court decides."
+        },
+        {
+          "id": "c",
+          "text": "public opinion.",
+          "explanation": "The booklet says courts can only base their decision on the evidence before them, not on public opinion."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Courts can only base their decision on the evidence before them.",
+      "keyFact": "A court can only base its decision on the evidence before it.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-042",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-courts-and-juries",
+      "section": "Judges and magistrates",
+      "prompt": "A government disagrees with a judge's decision. Can it take the judge's job away?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, it cannot take the judge's job away.",
+          "explanation": "Correct. The booklet says the government cannot take judges' or magistrates' jobs away if it disagrees with their decisions."
+        },
+        {
+          "id": "b",
+          "text": "Yes, if the Prime Minister agrees.",
+          "explanation": "The booklet says the government cannot take a judge's job away if it disagrees with their decisions, whatever the Prime Minister says."
+        },
+        {
+          "id": "c",
+          "text": "Yes, if the judge's decision is unpopular.",
+          "explanation": "The booklet says the government cannot take a judge's job away because it disagrees with their decisions."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Judges and magistrates are appointed by the government, but the government cannot take their jobs away if it disagrees with their decisions.",
+      "keyFact": "Judges and magistrates are appointed by the government, but the government cannot remove them for disagreeing with their decisions.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3b-043",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-courts-and-juries",
+      "section": "Juries",
+      "prompt": "A jury is made up of",
+      "options": [
+        {
+          "id": "a",
+          "text": "ordinary Australian citizens chosen at random.",
+          "explanation": "Correct. The booklet says a jury is a group of ordinary Australian citizens randomly chosen from the general population."
+        },
+        {
+          "id": "b",
+          "text": "members of the Australian Parliament.",
+          "explanation": "The booklet says a jury is made up of ordinary Australian citizens, not members of Parliament."
+        },
+        {
+          "id": "c",
+          "text": "judges and magistrates.",
+          "explanation": "The booklet says the judge explains the law to the jury, so judges are not members of the jury."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "A jury is a group of ordinary Australian citizens randomly chosen from the general population.",
+      "keyFact": "A jury is made up of ordinary Australian citizens randomly chosen from the general population.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-044",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-police",
+      "section": "The police",
+      "prompt": "In Australia, it is the job of the police to",
+      "options": [
+        {
+          "id": "a",
+          "text": "protect life and property.",
+          "explanation": "Correct. The booklet says it is the job of the police to protect life and property."
+        },
+        {
+          "id": "b",
+          "text": "make the laws of Australia.",
+          "explanation": "The Australian Parliament has the power to make or change laws. The police do not make laws."
+        },
+        {
+          "id": "c",
+          "text": "decide if a person is guilty.",
+          "explanation": "The police may give evidence in court, but the court decides if a person is guilty or not guilty."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "It is their job to protect life and property.",
+      "keyFact": "The job of the police is to protect life and property, and they are independent of the government.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-045",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-police",
+      "section": "The police",
+      "prompt": "The Australian Federal Police (AFP) investigates",
+      "options": [
+        {
+          "id": "a",
+          "text": "crimes against federal laws, such as drug trafficking.",
+          "explanation": "Correct. The booklet says the AFP investigates crimes against federal laws, for example drug trafficking."
+        },
+        {
+          "id": "b",
+          "text": "traffic offences under state and territory laws.",
+          "explanation": "Road and traffic rules are controlled by state and territory governments. The AFP investigates crimes against federal laws."
+        },
+        {
+          "id": "c",
+          "text": "local rules about rubbish collection.",
+          "explanation": "Rubbish collection is a local government responsibility, not a job of the AFP."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "The AFP investigates crimes against federal laws, for example, drug trafficking, crimes against national security and crimes against the environment.",
+      "keyFact": "The AFP investigates crimes against federal laws, such as drug trafficking.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-046",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-crime-and-traffic",
+      "section": "Criminal offences in Australia",
+      "prompt": "In Australia, if you break a law you were unaware of, you",
+      "options": [
+        {
+          "id": "a",
+          "text": "could still be charged.",
+          "explanation": "Correct. The booklet says that if you break an Australian law you did not know about, you could be charged, as not knowing the law is no excuse."
+        },
+        {
+          "id": "b",
+          "text": "will be excused by the court.",
+          "explanation": "The booklet says not knowing the law is no excuse, so ignorance of the law does not excuse you in court."
+        },
+        {
+          "id": "c",
+          "text": "cannot be charged, since you did not know.",
+          "explanation": "The booklet says you could be charged even if you did not know about the law, because not knowing the law is no excuse."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "If you break an Australian law that you did not know about, you could be charged, as not knowing the law is no excuse.",
+      "keyFact": "Not knowing an Australian law is no excuse, and you could still be charged.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p3b-047",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-crime-and-traffic",
+      "section": "Traffic offences",
+      "prompt": "To drive a car in Australia, you must have",
+      "options": [
+        {
+          "id": "a",
+          "text": "a local driver's licence and a registered car.",
+          "explanation": "Correct. The booklet says you must have a local driver's licence and the car must be registered."
+        },
+        {
+          "id": "b",
+          "text": "an overseas driver's licence and a registered car.",
+          "explanation": "The booklet says you must have a local driver's licence to drive a car in Australia, so an overseas licence is not enough."
+        },
+        {
+          "id": "c",
+          "text": "a local driver's licence and no car registration.",
+          "explanation": "The booklet says the car must be registered before you can drive it in Australia, so registration is not optional."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "To drive a car in Australia, you must have a local driver's licence and the car must be registered.",
+      "keyFact": "To drive in Australia, you need a local driver's licence and a registered car.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-048",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-crime-and-traffic",
+      "section": "Traffic offences",
+      "prompt": "In Australia, who must wear a seatbelt in a car?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Everybody travelling in the car.",
+          "explanation": "Correct. The booklet says everybody travelling in a car must wear a seatbelt."
+        },
+        {
+          "id": "b",
+          "text": "Only the driver.",
+          "explanation": "The booklet says everybody travelling in a car must wear a seatbelt, not only the driver."
+        },
+        {
+          "id": "c",
+          "text": "Only passengers in the front seat.",
+          "explanation": "The booklet says everybody travelling in a car must wear a seatbelt, not only passengers in the front seat."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "Everybody travelling in a car must wear a seatbelt.",
+      "keyFact": "Everybody travelling in a car must wear a seatbelt.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-049",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-crime-and-traffic",
+      "section": "Traffic offences",
+      "prompt": "Breaking traffic laws in Australia can mean",
+      "options": [
+        {
+          "id": "a",
+          "text": "a fine or time in prison.",
+          "explanation": "Correct. The booklet says people can be fined or sent to prison for breaking traffic laws."
+        },
+        {
+          "id": "b",
+          "text": "a warning, but never a fine.",
+          "explanation": "The booklet says people can be fined or sent to prison for breaking traffic laws, so a fine is possible."
+        },
+        {
+          "id": "c",
+          "text": "no penalty, because traffic laws are optional.",
+          "explanation": "The booklet says traffic laws are very strict, so they are not optional."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part3-government-and-the-law.md",
+      "sourceQuote": "People can be fined or sent to prison for breaking traffic laws.",
+      "keyFact": "Breaking traffic laws can result in a fine or being sent to prison.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p3b-050",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parties-and-government",
+      "section": "coalition",
+      "prompt": "In Australia, a coalition is",
+      "options": [
+        {
+          "id": "a",
+          "text": "two or more political parties joining together.",
+          "explanation": "Correct. The glossary defines a coalition as the joining of two or more political parties, usually to form a government or opposition."
+        },
+        {
+          "id": "b",
+          "text": "a single party with the most members in the House.",
+          "explanation": "A coalition is two or more parties joining together, so one party on its own is not a coalition."
+        },
+        {
+          "id": "c",
+          "text": "a group of ministers who make key decisions.",
+          "explanation": "Ministers with the most important portfolios make up the Cabinet. A coalition is the joining of two or more political parties."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "the joining of two or more political parties, usually to form a government or opposition",
+      "keyFact": "A coalition is two or more political parties joining, usually to form a government or opposition.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-051",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-courts-and-juries",
+      "section": "court",
+      "prompt": "In Australia, a court is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a place where legal cases are heard by a judge or magistrate.",
+          "explanation": "Correct. The glossary defines a court as a place where legal cases are heard by a judge or magistrate."
+        },
+        {
+          "id": "b",
+          "text": "a place where Parliament debates and votes on new laws.",
+          "explanation": "Parliament debates and votes on new laws. It is not a place where legal cases are heard."
+        },
+        {
+          "id": "c",
+          "text": "a group of voters who elect senators in each state.",
+          "explanation": "Voters from each state elect senators. A court is a place where legal cases are heard by a judge or magistrate."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "a place where legal cases are heard by a judge or magistrate",
+      "keyFact": "A court is a place where legal cases are heard by a judge or magistrate.",
+      "origin": "generated",
+      "difficulty": 1
+    }
+  ]
+}

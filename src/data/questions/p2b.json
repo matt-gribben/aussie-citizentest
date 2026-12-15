@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": 1,
+  "packageId": "p2b",
+  "questions": [
+    {
+      "id": "p2b-001",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-responsibilities",
+      "section": "Obey the laws of Australia",
+      "prompt": "Who must obey the laws of Australia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All Australian citizens and other people in Australia.",
+          "explanation": "Correct. The booklet says all Australian citizens and other people in Australia must obey the laws of Australia."
+        },
+        {
+          "id": "b",
+          "text": "Only Australian citizens who are aged 18 years or over.",
+          "explanation": "The booklet does not limit the duty to citizens aged 18 or over. It says all Australian citizens and other people in Australia must obey the laws."
+        },
+        {
+          "id": "c",
+          "text": "Only people who were born in Australia.",
+          "explanation": "The booklet says the duty applies to all Australian citizens and other people in Australia, not only to people born in Australia."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "All Australian citizens and other people in Australia must obey the laws of Australia.",
+      "keyFact": "All Australian citizens and other people in Australia must obey the laws of Australia.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-002",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-responsibilities",
+      "section": "Obey the laws of Australia",
+      "prompt": "Why do representatives in government make laws?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To maintain an orderly, free and safe society.",
+          "explanation": "Correct. The booklet says representatives in government make laws to maintain an orderly, free and safe society and to protect our rights."
+        },
+        {
+          "id": "b",
+          "text": "To stop people from criticising the government.",
+          "explanation": "The booklet says people can criticise the government, so laws are not made to stop criticism. Laws maintain an orderly, free and safe society."
+        },
+        {
+          "id": "c",
+          "text": "To give religious rules the same force as the law of Australia.",
+          "explanation": "Religious laws have no legal status, and Australian law prevails over religious practice. Laws are made to maintain an orderly, free and safe society."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Our representatives in government make laws to maintain an orderly, free and safe society and to protect our rights.",
+      "keyFact": "Representatives in government make laws to maintain an orderly, free and safe society and to protect our rights.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-003",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-responsibilities",
+      "section": "Obey the laws of Australia",
+      "prompt": "Kiran is an Australian citizen who thinks a law is unfair. What must Kiran do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obey the law, as all Australian citizens must.",
+          "explanation": "Correct. The booklet says all Australian citizens and other people in Australia must obey the laws of Australia, including laws a person disagrees with."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the law, because citizens may choose which laws to obey.",
+          "explanation": "The booklet says all Australian citizens must obey the laws of Australia. Citizens may not choose which laws to obey."
+        },
+        {
+          "id": "c",
+          "text": "Break it as a protest, as long as no one is hurt.",
+          "explanation": "The booklet says people may campaign to change laws only so long as at all times they are still obeying Australian laws."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "All Australian citizens and other people in Australia must obey the laws of Australia.",
+      "keyFact": "All Australian citizens must obey the laws of Australia, whether or not they agree with them.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p2b-004",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-responsibilities",
+      "section": "Responsibilities-what you will give Australia",
+      "sourceContext": "As an Australian citizen you must:",
+      "prompt": "Which of these is a responsibility of Australian citizens?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Defend Australia should the need arise.",
+          "explanation": "Correct. The booklet lists defending Australia should the need arise as a responsibility of Australian citizens."
+        },
+        {
+          "id": "b",
+          "text": "Apply for an Australian passport.",
+          "explanation": "Applying for an Australian passport is a privilege, listed under privileges, not a responsibility."
+        },
+        {
+          "id": "c",
+          "text": "Seek election to parliament.",
+          "explanation": "Seeking election to parliament is a privilege listed in the booklet, not a responsibility of citizens."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "defend Australia should the need arise",
+      "keyFact": "Defending Australia should the need arise is a responsibility, not a privilege, of Australian citizens.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-005",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-voting-duty",
+      "section": "Voting in federal and state or territory elections, and in a referendum",
+      "prompt": "From what age is voting a responsibility for Australian citizens?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18 years or over.",
+          "explanation": "Correct. The booklet says it is a responsibility for Australian citizens aged 18 years or over to vote in federal and state or territory elections, and in a referendum."
+        },
+        {
+          "id": "b",
+          "text": "16 years or over.",
+          "explanation": "The booklet sets the voting responsibility at citizens aged 18 years or over, not 16 years or over."
+        },
+        {
+          "id": "c",
+          "text": "17 years or over.",
+          "explanation": "The booklet sets the voting responsibility at citizens aged 18 years or over, not 17 years or over."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "It is a responsibility for Australian citizens aged 18 years or over to vote in federal and state or territory elections, and in a referendum, which is a vote to change the Australian Constitution.",
+      "keyFact": "Voting in federal and state or territory elections, and in a referendum, is a responsibility for citizens aged 18 or over.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-006",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-voting-duty",
+      "section": "Voting in federal and state or territory elections, and in a referendum",
+      "prompt": "Voting in federal and state or territory elections is",
+      "options": [
+        {
+          "id": "a",
+          "text": "compulsory for citizens.",
+          "explanation": "Correct. The booklet says voting is compulsory in federal and state or territory elections."
+        },
+        {
+          "id": "b",
+          "text": "optional for citizens.",
+          "explanation": "The booklet says voting is compulsory in federal and state or territory elections, so it is not optional."
+        },
+        {
+          "id": "c",
+          "text": "compulsory only in local government elections.",
+          "explanation": "The booklet says voting is compulsory in federal and state or territory elections. It is local government elections that may not be compulsory in some states."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Voting is compulsory in federal and state or territory elections.",
+      "keyFact": "Voting is compulsory in federal and state or territory elections.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-007",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-voting-duty",
+      "section": "Voting in federal and state or territory elections, and in a referendum",
+      "prompt": "Voting may be optional in some states for",
+      "options": [
+        {
+          "id": "a",
+          "text": "local government elections.",
+          "explanation": "Correct. The booklet says it may not be compulsory to vote in local government elections in some states, so voting may be optional there."
+        },
+        {
+          "id": "b",
+          "text": "federal elections.",
+          "explanation": "The booklet says voting is compulsory in federal elections, in every state, so federal voting is not optional in some states."
+        },
+        {
+          "id": "c",
+          "text": "state or territory elections.",
+          "explanation": "The booklet says voting is compulsory in state or territory elections, so it is not optional in some states."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "It may not be compulsory to vote in local government elections in some states.",
+      "keyFact": "Voting may not be compulsory in local government elections in some states.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-008",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-voting-duty",
+      "section": "Voting in federal and state or territory elections, and in a referendum",
+      "prompt": "Why is voting a responsibility for Australian citizens?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It gives citizens a say in how Australia is governed.",
+          "explanation": "Correct. The booklet says that by voting, Australian citizens have a say in how Australia is governed and contribute to its future."
+        },
+        {
+          "id": "b",
+          "text": "It replaces the need to pay tax.",
+          "explanation": "The booklet says paying tax is required by law. Voting is not described as a replacement for it."
+        },
+        {
+          "id": "c",
+          "text": "It decides who must serve in the Defence Force.",
+          "explanation": "The booklet says service in the Australian Defence Force is voluntary, so voting does not decide who serves."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "By doing this, Australian citizens have a say in how Australia is governed and contribute to its future.",
+      "keyFact": "Voting gives Australian citizens a say in how Australia is governed and helps shape its future.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-009",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-defence-and-jury",
+      "section": "Defend Australia should the need arise",
+      "prompt": "Service in the Australian Defence Force is",
+      "options": [
+        {
+          "id": "a",
+          "text": "voluntary for citizens.",
+          "explanation": "Correct. The booklet says that while service in the Australian Defence Force is voluntary, defending Australia is a responsibility."
+        },
+        {
+          "id": "b",
+          "text": "compulsory for all citizens.",
+          "explanation": "The booklet says service in the Australian Defence Force is voluntary, not compulsory."
+        },
+        {
+          "id": "c",
+          "text": "compulsory for citizens on the roll.",
+          "explanation": "The booklet says service in the Australian Defence Force is voluntary, even though defending Australia is a responsibility."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "While service in the Australian Defence Force is voluntary, a responsibility for Australian citizens is to defend Australia should the need arise.",
+      "keyFact": "Service in the Australian Defence Force is voluntary, but defending Australia should the need arise is a responsibility.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-010",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-defence-and-jury",
+      "section": "Serve on a jury if called to do so",
+      "prompt": "Jury service, if requested, is a responsibility for citizens aged",
+      "options": [
+        {
+          "id": "a",
+          "text": "18 years or over.",
+          "explanation": "Correct. The booklet says jury service, if requested, is a responsibility for Australian citizens aged 18 years or over."
+        },
+        {
+          "id": "b",
+          "text": "21 years or over.",
+          "explanation": "The booklet says jury service is a responsibility for Australian citizens aged 18 years or over, not 21."
+        },
+        {
+          "id": "c",
+          "text": "16 years or over.",
+          "explanation": "The booklet says jury service is a responsibility for Australian citizens aged 18 years or over, not 16."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Jury service, if requested, is a responsibility for Australian citizens aged 18 years or over.",
+      "keyFact": "Jury service, if requested, is a responsibility for Australian citizens aged 18 years or over.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-011",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-defence-and-jury",
+      "section": "Serve on a jury if called to do so",
+      "prompt": "In a court case, a jury",
+      "options": [
+        {
+          "id": "a",
+          "text": "listens to the evidence and decides if a person is guilty or not guilty.",
+          "explanation": "Correct. The booklet says a jury is a group of ordinary Australian men and women who listen to the evidence in a court case and decide if a person is guilty or not guilty."
+        },
+        {
+          "id": "b",
+          "text": "makes the laws that the courts must follow.",
+          "explanation": "The booklet says representatives in government make laws. A jury listens to the evidence and decides if a person is guilty or not guilty."
+        },
+        {
+          "id": "c",
+          "text": "decides the case without listening to the evidence in court.",
+          "explanation": "The booklet says a jury listens to the evidence in a court case before deciding if a person is guilty or not guilty."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "A jury is a group of ordinary Australian men and women who listen to the evidence in a court case and decide if a person is guilty or not guilty.",
+      "keyFact": "A jury listens to the evidence in a court case and decides if a person is guilty or not guilty.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-012",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-defence-and-jury",
+      "section": "Serve on a jury if called to do so",
+      "prompt": "Who can be called to serve on a jury?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Australian citizens who are on the electoral roll.",
+          "explanation": "Correct. The booklet says Australian citizens who are on the electoral roll can be called to serve on a jury."
+        },
+        {
+          "id": "b",
+          "text": "Anyone living in Australia, including visitors.",
+          "explanation": "The booklet says jury service applies to Australian citizens who are on the electoral roll, not to all people living in Australia."
+        },
+        {
+          "id": "c",
+          "text": "Any Australian citizen, whether or not on the electoral roll.",
+          "explanation": "The booklet says only Australian citizens who are on the electoral roll can be called to serve on a jury."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australian citizens who are on the electoral roll can be called to serve on a jury.",
+      "keyFact": "Australian citizens who are on the electoral roll can be called to serve on a jury.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-013",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-work-election",
+      "section": "Privileges-what Australia will give you",
+      "sourceContext": "As an Australian citizen you can:",
+      "prompt": "Which of these is a privilege of Australian citizenship?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Applying for a job in the Australian Defence Force.",
+          "explanation": "Correct. The booklet lists applying for a job in the Australian Defence Force as a privilege of Australian citizenship."
+        },
+        {
+          "id": "b",
+          "text": "Serving on a jury if called to do so.",
+          "explanation": "Serving on a jury is a responsibility of citizens, not a privilege. The booklet lists it under responsibilities."
+        },
+        {
+          "id": "c",
+          "text": "Defending Australia should the need arise.",
+          "explanation": "Defending Australia is a responsibility of citizens, not a privilege. The booklet lists it under responsibilities."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "apply for a job in the Australian Public Service or in the Australian Defence Force",
+      "keyFact": "Australian citizens have the right to apply for a job in the Australian Defence Force, which is a privilege.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-014",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-work-election",
+      "section": "Seek election to parliament",
+      "prompt": "Australian citizens can seek election to parliament",
+      "options": [
+        {
+          "id": "a",
+          "text": "at the federal, state or territory level.",
+          "explanation": "Correct. The booklet says Australian citizens can seek election to parliament at the federal, state or territory level."
+        },
+        {
+          "id": "b",
+          "text": "at the federal level only.",
+          "explanation": "The booklet says citizens can seek election at the federal, state or territory level, not only at the federal level."
+        },
+        {
+          "id": "c",
+          "text": "at the local council level only.",
+          "explanation": "The booklet says citizens can seek election to parliament at the federal, state or territory level, not at local council level."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australian citizens who are aged 18 years or over, and who are not dual citizens, can seek election to parliament at the federal, state or territory level.",
+      "keyFact": "Eligible citizens can seek election to parliament at the federal, state or territory level.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-015",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-work-election",
+      "section": "Seek election to parliament",
+      "prompt": "Sam is an Australian citizen who is also a citizen of another country. Can Sam seek election to parliament?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, dual citizens cannot seek election to parliament.",
+          "explanation": "Correct. The booklet says Australian citizens who are not dual citizens can seek election to parliament, so dual citizens cannot."
+        },
+        {
+          "id": "b",
+          "text": "Yes, any Australian citizen can seek election to parliament.",
+          "explanation": "The booklet limits seeking election to Australian citizens who are not dual citizens."
+        },
+        {
+          "id": "c",
+          "text": "Yes, but only at the state or territory level.",
+          "explanation": "The booklet limits seeking election at the federal, state or territory level to citizens who are not dual citizens, so Sam cannot seek a state or territory seat either."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australian citizens who are aged 18 years or over, and who are not dual citizens, can seek election to parliament at the federal, state or territory level.",
+      "keyFact": "Dual citizens cannot seek election to parliament; only Australian citizens who are not dual citizens can.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p2b-016",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-work-election",
+      "section": "Australian Public Service",
+      "sourceContext": "Australian Public Service",
+      "prompt": "The Australian Public Service is made up of",
+      "options": [
+        {
+          "id": "a",
+          "text": "private companies that contract with the government.",
+          "explanation": "The glossary defines the Australian Public Service as government departments and the people employed by them, so private companies are not part of it."
+        },
+        {
+          "id": "b",
+          "text": "government departments and the people employed by them.",
+          "explanation": "Correct. The glossary defines the Australian Public Service as government departments and people employed by them."
+        },
+        {
+          "id": "c",
+          "text": "the Australian Defence Force (the Army, Navy and Air Force).",
+          "explanation": "The booklet lists the Australian Defence Force, the Army, Navy and Air Force, separately from the Australian Public Service."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "government departments and people employed by them",
+      "keyFact": "The Australian Public Service means government departments and the people employed by them.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-017",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-travel-descent",
+      "section": "Apply for an Australian passport and re-enter Australia freely",
+      "prompt": "When an Australian citizen returns to Australia after travelling overseas, a visa is",
+      "options": [
+        {
+          "id": "a",
+          "text": "not needed.",
+          "explanation": "Correct. The booklet says that if you travel overseas as an Australian citizen, you are free to return to Australia without the need for a visa."
+        },
+        {
+          "id": "b",
+          "text": "always needed.",
+          "explanation": "The booklet says Australian citizens are free to return to Australia without the need for a visa, so a visa is not always needed."
+        },
+        {
+          "id": "c",
+          "text": "needed only for dual citizens.",
+          "explanation": "The booklet says any Australian citizen travelling overseas is free to return to Australia without the need for a visa."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "If you travel overseas as an Australian citizen, you are free to return to Australia without the need for a visa.",
+      "keyFact": "Australian citizens travelling overseas are free to return to Australia without the need for a visa.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-018",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-travel-descent",
+      "section": "Ask for consular assistance from an Australian official while overseas",
+      "prompt": "While overseas, an Australian citizen can ask an Australian official for help",
+      "options": [
+        {
+          "id": "a",
+          "text": "only if they hold dual citizenship.",
+          "explanation": "The booklet does not limit help to dual citizens. It says you can ask for help from an Australian government official in times of need."
+        },
+        {
+          "id": "b",
+          "text": "in times of need, including emergencies.",
+          "explanation": "Correct. The booklet says that while you are overseas, you can ask for help from an Australian government official in times of need, including emergencies."
+        },
+        {
+          "id": "c",
+          "text": "only to get a visa to re-enter Australia.",
+          "explanation": "The booklet says citizens can ask for help in times of need, and returning to Australia does not need a visa."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "While you are overseas, you can ask for help from an Australian government official in times of need.",
+      "keyFact": "While overseas, Australian citizens can ask an Australian government official for help in times of need.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-019",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-travel-descent",
+      "section": "Ask for consular assistance from an Australian official while overseas",
+      "prompt": "Priya is an Australian citizen visiting another country. What must she do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obey only the laws of Australia.",
+          "explanation": "The booklet says that when in another country, you must obey the laws of that country."
+        },
+        {
+          "id": "b",
+          "text": "Obey the laws of that country.",
+          "explanation": "Correct. The booklet says that when in another country, you must obey the laws of that country."
+        },
+        {
+          "id": "c",
+          "text": "Ask the Australian embassy to excuse her from local laws.",
+          "explanation": "Consular help is for times of need. The booklet says that when in another country you must obey that country's laws, so she cannot be excused from them."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "When in another country, you must obey the laws of that country.",
+      "keyFact": "When in another country, Australian citizens must obey the laws of that country.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p2b-020",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-participation-and-tax",
+      "section": "Participating in Australian society",
+      "prompt": "In Australia, paying tax is",
+      "options": [
+        {
+          "id": "a",
+          "text": "required by law.",
+          "explanation": "Correct. The booklet says paying tax is another important way you directly contribute to the Australian community and is required by law."
+        },
+        {
+          "id": "b",
+          "text": "optional for people who earn a salary.",
+          "explanation": "Paying tax is not optional. The booklet says it is required by law, for money earned from a job, a business or investments."
+        },
+        {
+          "id": "c",
+          "text": "required only for businesses.",
+          "explanation": "Tax is not only for businesses. The booklet says it is paid out of the money you earn, whether from a job, a business or investments."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Paying tax is another important way you directly contribute to the Australian community and is required by law.",
+      "keyFact": "Paying tax is required by law and is a way of contributing directly to the Australian community.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-021",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-participation-and-tax",
+      "section": "Participating in Australian society",
+      "prompt": "Which agency collects tax in Australia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Australian Taxation Office (ATO).",
+          "explanation": "Correct. The booklet says tax is collected by the ATO."
+        },
+        {
+          "id": "b",
+          "text": "Services Australia.",
+          "explanation": "Services Australia delivers health, social and welfare payments and services. The booklet says tax is collected by the ATO."
+        },
+        {
+          "id": "c",
+          "text": "The Australian Defence Force.",
+          "explanation": "The Australian Defence Force is the Army, Navy and Air Force. The booklet says tax is collected by the ATO."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Tax is paid out of the money you earn, whether it is from a job, a business or investments, and is collected by the ATO.",
+      "keyFact": "Tax is collected by the Australian Taxation Office (ATO).",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-022",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-participation-and-tax",
+      "section": "social security",
+      "prompt": "Social security means",
+      "options": [
+        {
+          "id": "a",
+          "text": "government pensions or benefits for people in need.",
+          "explanation": "Correct. The glossary defines social security as government pensions or benefits to help unemployed people, disabled people, elderly people and others in need."
+        },
+        {
+          "id": "b",
+          "text": "taxes on many goods and services.",
+          "explanation": "The booklet lists taxes on many goods and services separately from social security. The glossary defines social security as government pensions or benefits."
+        },
+        {
+          "id": "c",
+          "text": "private health insurance paid for by employers.",
+          "explanation": "The glossary defines social security as government pensions or benefits, not private health insurance paid for by employers."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "government pensions or benefits to help unemployed people, disabled people, elderly people and others in need",
+      "sourceContext": "social security",
+      "keyFact": "Social security means government pensions or benefits to help unemployed people, disabled people, elderly people and others in need.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-023",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-defence-and-jury",
+      "section": "Serve on a jury if called to do so",
+      "prompt": "Hana, an Australian citizen aged 19, is asked to serve on a jury. What should she do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Serve on the jury, because it is a responsibility.",
+          "explanation": "Correct. The booklet says jury service, if requested, is a responsibility for Australian citizens aged 18 years or over, and Hana is 19."
+        },
+        {
+          "id": "b",
+          "text": "Refuse, because jury service is a privilege for citizens.",
+          "explanation": "Jury service is not a privilege. The booklet lists it as a responsibility of citizens aged 18 years or over."
+        },
+        {
+          "id": "c",
+          "text": "Refuse, because jury service is only for people aged 21 or over.",
+          "explanation": "The booklet sets the age for jury service at 18 years or over, so Hana's age of 19 does not exclude her."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Jury service, if requested, is a responsibility for Australian citizens aged 18 years or over.",
+      "keyFact": "Jury service, if requested, is a responsibility, not a privilege, for Australian citizens aged 18 years or over.",
+      "origin": "generated",
+      "difficulty": 3
+    },
+    {
+      "id": "p2b-024",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-voting-duty",
+      "section": "Voting in federal and state or territory elections, and in a referendum",
+      "prompt": "For Australian citizens aged 18 or over, voting is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a responsibility, a right and a privilege.",
+          "explanation": "Correct. The booklet says voting is an important responsibility, right and privilege for all Australian citizens aged 18 years or over."
+        },
+        {
+          "id": "b",
+          "text": "a privilege only, not a responsibility.",
+          "explanation": "The booklet says voting is also a responsibility, so it is not only a privilege."
+        },
+        {
+          "id": "c",
+          "text": "a choice, like service in the Defence Force.",
+          "explanation": "Voting is compulsory in federal and state or territory elections, so it is not a choice. Service in the Defence Force is voluntary, but voting is not."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Voting is an important responsibility, right and privilege for all Australian citizens aged 18 years or over.",
+      "keyFact": "Voting is an important responsibility, right and privilege for Australian citizens aged 18 years or over.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-025",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-defence-and-jury",
+      "section": "Serve on a jury if called to do so",
+      "prompt": "Jury service helps to ensure that the court system is",
+      "options": [
+        {
+          "id": "a",
+          "text": "open and fair.",
+          "explanation": "Correct. The booklet says jury service helps to ensure that the court system is open and fair."
+        },
+        {
+          "id": "b",
+          "text": "closed to the public.",
+          "explanation": "The booklet says jury service helps to keep the court system open and fair, not closed to the public."
+        },
+        {
+          "id": "c",
+          "text": "run by religious leaders.",
+          "explanation": "Religious laws have no legal status, and Australian law prevails over religious practice. The booklet does not describe religious leaders running the courts."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Jury service helps to ensure that the court system is open and fair.",
+      "keyFact": "Jury service helps to ensure that the court system is open and fair.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-026",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-work-election",
+      "section": "Apply for work in the Australian Public Service and the Australian Defence Force",
+      "prompt": "A job with Services Australia or the Australian Taxation Office is a job in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "Australian Public Service.",
+          "explanation": "Correct. The booklet says applying for a job in the Australian Public Service means working for the Australian Government, for example in Services Australia or the ATO."
+        },
+        {
+          "id": "b",
+          "text": "Australian Defence Force (the Army, Navy and Air Force).",
+          "explanation": "The booklet lists the Australian Defence Force separately. Services Australia and the ATO are Australian Government agencies in the Australian Public Service."
+        },
+        {
+          "id": "c",
+          "text": "local council, which also collects taxes.",
+          "explanation": "Local councils collect taxes for services, but the booklet names Services Australia and the ATO as jobs in the Australian Public Service, not local councils."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "apply for a job in the Australian Public Service and work for the Australian Government, for example, in Services Australia or the Australian Taxation Office (ATO)",
+      "keyFact": "Jobs with Services Australia or the Australian Taxation Office are jobs in the Australian Public Service.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-027",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-work-election",
+      "section": "Seek election to parliament",
+      "prompt": "To seek election to parliament, an Australian citizen must be aged",
+      "options": [
+        {
+          "id": "a",
+          "text": "18 years or over.",
+          "explanation": "Correct. The booklet says Australian citizens who are aged 18 years or over, and who are not dual citizens, can seek election to parliament."
+        },
+        {
+          "id": "b",
+          "text": "21 years or over.",
+          "explanation": "The booklet sets the age for seeking election to parliament at 18 years or over, not 21."
+        },
+        {
+          "id": "c",
+          "text": "16 years or over.",
+          "explanation": "The booklet sets the age for seeking election to parliament at 18 years or over, not 16."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australian citizens who are aged 18 years or over",
+      "keyFact": "To seek election to parliament, an Australian citizen must be aged 18 years or over and not a dual citizen.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-028",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-travel-descent",
+      "section": "Apply for an Australian passport and re-enter Australia freely",
+      "prompt": "Applying for an Australian passport is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a privilege of Australian citizenship.",
+          "explanation": "Correct. The booklet says you also have the privilege to apply for an Australian passport."
+        },
+        {
+          "id": "b",
+          "text": "a responsibility of Australian citizenship.",
+          "explanation": "The booklet lists applying for a passport as a privilege, not as one of the responsibilities of citizens."
+        },
+        {
+          "id": "c",
+          "text": "available only to dual citizens.",
+          "explanation": "The booklet says you have the privilege to apply for an Australian passport when you become a citizen. It does not limit this to dual citizens."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "You also have the privilege to apply for an Australian passport.",
+      "keyFact": "Applying for an Australian passport is a privilege of Australian citizenship.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-029",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-travel-descent",
+      "section": "Apply for children born overseas to become Australian citizens by descent",
+      "prompt": "Australian citizens can apply for their child born overseas to become",
+      "options": [
+        {
+          "id": "a",
+          "text": "an Australian citizen by descent.",
+          "explanation": "Correct. The booklet says Australian citizens can apply for their child born overseas to become an Australian citizen by descent."
+        },
+        {
+          "id": "b",
+          "text": "a dual citizen without applying.",
+          "explanation": "The booklet describes the child becoming a citizen by descent through an application, so it does not happen without applying."
+        },
+        {
+          "id": "c",
+          "text": "a citizen by seeking election to parliament.",
+          "explanation": "The booklet describes seeking election to parliament as a separate privilege. It does not link it to citizenship by descent."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australian citizens can apply for their child born overseas to become an Australian citizen by descent.",
+      "keyFact": "Australian citizens can apply for their child born overseas to become an Australian citizen by descent.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-030",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-travel-descent",
+      "section": "Ask for consular assistance from an Australian official while overseas",
+      "prompt": "Overseas, Australian officials can help citizens with",
+      "options": [
+        {
+          "id": "a",
+          "text": "the issue of an emergency passport.",
+          "explanation": "Correct. The booklet says Australian officials can help Australian citizens overseas with the issue of an emergency passport."
+        },
+        {
+          "id": "b",
+          "text": "a visa to return to Australia.",
+          "explanation": "The booklet says citizens who travel overseas are free to return to Australia without the need for a visa."
+        },
+        {
+          "id": "c",
+          "text": "excusing them from local laws.",
+          "explanation": "The booklet says that when in another country, you must obey the laws of that country, so officials do not excuse citizens from them."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australian officials can also help Australian citizens overseas with the issue of an emergency passport",
+      "keyFact": "Australian officials overseas can help citizens with the issue of an emergency passport, and with advice and support after an accident, serious illness or death.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-031",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-privileges-travel-descent",
+      "section": "Ask for consular assistance from an Australian official while overseas",
+      "prompt": "Consular help overseas comes from an Australian",
+      "options": [
+        {
+          "id": "a",
+          "text": "embassy, high commission or consulate.",
+          "explanation": "Correct. The booklet says that in many countries, Australia has an embassy, high commission or consulate."
+        },
+        {
+          "id": "b",
+          "text": "Australian Electoral Commission office.",
+          "explanation": "The booklet says the Australian Electoral Commission is responsible for conducting federal elections and referendums, not for consular help."
+        },
+        {
+          "id": "c",
+          "text": "Australian Taxation Office branch.",
+          "explanation": "The Australian Taxation Office collects tax. The booklet says consular help comes from an embassy, high commission or consulate."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "In many countries, Australia has an embassy, high commission or consulate.",
+      "keyFact": "In many countries, Australia has an embassy, high commission or consulate where citizens can get help.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-032",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-participation-and-tax",
+      "section": "Participating in Australian society",
+      "prompt": "Which of these is paid for by taxes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Government-funded healthcare and education.",
+          "explanation": "Correct. The booklet says taxes are spent on services including government-funded healthcare and education."
+        },
+        {
+          "id": "b",
+          "text": "Private religious ceremonies and festivals.",
+          "explanation": "The booklet lists what taxes are spent on: government-funded healthcare and education, defence, roads and railways, and social security. Religious ceremonies are not among them."
+        },
+        {
+          "id": "c",
+          "text": "Membership fees for political parties.",
+          "explanation": "The booklet lists what taxes are spent on: government-funded healthcare and education, defence, roads and railways, and social security. Party fees are not among them."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Taxes are spent on services including government-funded healthcare and education, defence, roads and railways, and social security.",
+      "keyFact": "Taxes pay for government-funded healthcare and education, defence, roads and railways, and social security.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-033",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-participation-and-tax",
+      "section": "Participating in Australian society",
+      "prompt": "Besides the ATO, which bodies also collect taxes to pay for services?",
+      "options": [
+        {
+          "id": "a",
+          "text": "State and territory governments and local councils.",
+          "explanation": "Correct. The booklet says state and territory governments and local councils also collect taxes to pay for services."
+        },
+        {
+          "id": "b",
+          "text": "The Australian Electoral Commission, which is independent of the government.",
+          "explanation": "The booklet names the ATO, state and territory governments and local councils as tax collectors, not the Australian Electoral Commission."
+        },
+        {
+          "id": "c",
+          "text": "Services Australia, which delivers health and welfare payments.",
+          "explanation": "The booklet describes Services Australia as delivering health, social and welfare payments and services. State and territory governments and local councils collect taxes."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "State and territory governments and local councils also collect taxes to pay for services.",
+      "keyFact": "Besides the ATO, state and territory governments and local councils also collect taxes to pay for services.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2b-034",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-participation-and-tax",
+      "section": "The Australian Taxation Office (ATO)",
+      "prompt": "The Australian Taxation Office (ATO) manages",
+      "options": [
+        {
+          "id": "a",
+          "text": "the tax and superannuation systems.",
+          "explanation": "Correct. The glossary defines the ATO as an Australian Government agency that manages the tax and superannuation systems that support and fund services for Australians."
+        },
+        {
+          "id": "b",
+          "text": "Medicare and Centrelink.",
+          "explanation": "Medicare and Centrelink are delivered through Services Australia, not the ATO. The glossary says the ATO manages the tax and superannuation systems."
+        },
+        {
+          "id": "c",
+          "text": "defence forces and border security.",
+          "explanation": "The glossary says the ATO manages the tax and superannuation systems. It does not manage defence forces or border security."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "manages the tax and superannuation systems that support and fund services for Australians",
+      "keyFact": "The Australian Taxation Office (ATO) is an Australian Government agency that manages the tax and superannuation systems.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-035",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-participation-and-tax",
+      "section": "Services Australia",
+      "prompt": "Services Australia delivers payments and services through",
+      "options": [
+        {
+          "id": "a",
+          "text": "Medicare, Centrelink, and Child Support.",
+          "explanation": "Correct. The glossary says Services Australia delivers a range of health, social and welfare payments and services through Medicare, Centrelink, and Child Support."
+        },
+        {
+          "id": "b",
+          "text": "the Australian Electoral Commission.",
+          "explanation": "The glossary says Services Australia delivers payments and services through Medicare, Centrelink, and Child Support. The AEC runs federal elections and referendums."
+        },
+        {
+          "id": "c",
+          "text": "the Australian Defence Force.",
+          "explanation": "The glossary says Services Australia delivers health, social and welfare payments through Medicare, Centrelink, and Child Support, not through the Defence Force."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "delivers a range of health, social and welfare payments and services through Medicare, Centrelink, and Child Support",
+      "keyFact": "Services Australia delivers health, social and welfare payments and services through Medicare, Centrelink and Child Support.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2b-036",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-participation-and-tax",
+      "section": "Participating in Australian society",
+      "prompt": "Australia encourages all citizens to",
+      "options": [
+        {
+          "id": "a",
+          "text": "actively participate in society.",
+          "explanation": "Correct. The booklet says Australia encourages all citizens to actively participate in society."
+        },
+        {
+          "id": "b",
+          "text": "stay out of political life.",
+          "explanation": "The booklet says citizens can actively participate in political life, so staying out of it is not what Australia encourages."
+        },
+        {
+          "id": "c",
+          "text": "avoid joining community organisations.",
+          "explanation": "The booklet says you can join neighbourhood and local community organisations, so avoiding them is not what Australia encourages."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australia encourages all citizens to actively participate in society.",
+      "keyFact": "Australia encourages all citizens to actively participate in society, including through community organisations and political life.",
+      "origin": "generated",
+      "difficulty": 1
+    }
+  ]
+}

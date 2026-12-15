@@ -1,0 +1,1029 @@
+{
+  "schemaVersion": 1,
+  "packageId": "p2a",
+  "questions": [
+    {
+      "id": "p2a-001",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-parliamentary-democracy",
+      "section": "Parliamentary democracy",
+      "prompt": "In Australia, the power of the government comes from",
+      "options": [
+        {
+          "id": "a",
+          "text": "the High Court of Australia.",
+          "explanation": "The booklet says government power comes from the Australian people, who vote for representatives. It does not say it comes from the High Court."
+        },
+        {
+          "id": "b",
+          "text": "the Australian people.",
+          "explanation": "Correct. The booklet says the power of the government comes from the Australian people, because citizens vote for people to represent them in parliament."
+        },
+        {
+          "id": "c",
+          "text": "the Governor-General.",
+          "explanation": "The booklet says the power of the government comes from the Australian people, because citizens vote for representatives, not from one office-holder."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "As part of this system, the power of the government comes from the Australian people because Australian citizens vote for people to represent them in parliament.",
+      "keyFact": "In Australia's parliamentary democracy, government power comes from the Australian people, who vote for representatives.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-002",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-parliamentary-democracy",
+      "section": "Parliamentary democracy",
+      "prompt": "Representatives in parliament must answer to",
+      "options": [
+        {
+          "id": "a",
+          "text": "their party leaders, not the people.",
+          "explanation": "The booklet says representatives answer to the people through elections, not only to their party leaders."
+        },
+        {
+          "id": "b",
+          "text": "the Prime Minister, not the people.",
+          "explanation": "The booklet says representatives must answer to the people, through elections, for their decisions. It does not single out the Prime Minister."
+        },
+        {
+          "id": "c",
+          "text": "the people, through elections, for their decisions.",
+          "explanation": "Correct. The booklet says representatives in parliament must answer to the people, through elections, for the decisions they make."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "The representatives in parliament must answer to the people, through elections, for the decisions they make.",
+      "keyFact": "Parliamentary representatives must answer to the people, through elections, for the decisions they make.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-003",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-parliamentary-democracy",
+      "section": "democracy",
+      "prompt": "Democracy means government by",
+      "options": [
+        {
+          "id": "a",
+          "text": "the people through elected representatives.",
+          "explanation": "Correct. The glossary defines democracy as government by the people through elected representatives."
+        },
+        {
+          "id": "b",
+          "text": "leaders chosen by religious groups.",
+          "explanation": "The booklet says government power comes from the Australian people, who vote for their representatives, not from religious groups."
+        },
+        {
+          "id": "c",
+          "text": "one leader who is never elected.",
+          "explanation": "The glossary says democracy is government by the people through elected representatives, so a leader who is never elected does not fit the definition."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "government by the people through elected representatives",
+      "keyFact": "Democracy means government by the people through elected representatives.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-004",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-rule-of-law",
+      "section": "The Rule of Law",
+      "prompt": "In Australia, all people are",
+      "options": [
+        {
+          "id": "a",
+          "text": "above the law if they hold power.",
+          "explanation": "The booklet says everyone, including people who hold positions of power, must obey Australia's laws. No one is above the law."
+        },
+        {
+          "id": "b",
+          "text": "equal under the law.",
+          "explanation": "Correct. The booklet says all Australians are equal under the law, as part of the Rule of Law."
+        },
+        {
+          "id": "c",
+          "text": "excused from the law for religious reasons.",
+          "explanation": "The booklet says no person, group or religious rule is above the law, so religion does not excuse anyone from Australian law."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "All Australians are equal under the law.",
+      "keyFact": "All Australians are equal under the law, and no person, group or religious rule is above the law.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-005",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-rule-of-law",
+      "section": "The Rule of Law",
+      "prompt": "Under the Rule of Law, religious rules are",
+      "options": [
+        {
+          "id": "a",
+          "text": "above Australian law when they conflict with it.",
+          "explanation": "The booklet says Australian law prevails where there is a conflict between an Australian law and a religious practice."
+        },
+        {
+          "id": "b",
+          "text": "exempt from the Rule of Law.",
+          "explanation": "The booklet says no person, group or religious rule is above the law, so religious rules are not exempt from it."
+        },
+        {
+          "id": "c",
+          "text": "not above the law, whoever follows them.",
+          "explanation": "Correct. The booklet says the Rule of Law means no person, group or religious rule is above the law."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "The Rule of Law means that no person, group or religious rule is above the law.",
+      "keyFact": "Under the Rule of Law, no person, group or religious rule is above the law.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-006",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-rule-of-law",
+      "section": "The Rule of Law",
+      "prompt": "Under the Rule of Law, people in positions of power must",
+      "options": [
+        {
+          "id": "a",
+          "text": "obey Australia's laws.",
+          "explanation": "Correct. The booklet says everyone, including people who hold positions of power in the Australian community, must obey Australia's laws."
+        },
+        {
+          "id": "b",
+          "text": "be exempt from Australia's laws.",
+          "explanation": "The booklet says everyone, including people in positions of power, must obey the law, so no one is exempt."
+        },
+        {
+          "id": "c",
+          "text": "obey the laws they personally agree with.",
+          "explanation": "The booklet says everyone, including people in positions of power, must obey Australia's laws, not only the laws they agree with."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Everyone, including people who hold positions of power in the Australian community, must obey Australia's laws.",
+      "keyFact": "Under the Rule of Law, everyone, including people in positions of power, must obey Australia's laws.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-007",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-living-peacefully",
+      "section": "Living peacefully",
+      "prompt": "Australians believe that change should occur through",
+      "options": [
+        {
+          "id": "a",
+          "text": "force, when talking does not work.",
+          "explanation": "The booklet says Australians reject violence as a way to change a person's mind or the law, so force is not an accepted route to change."
+        },
+        {
+          "id": "b",
+          "text": "discussion and peaceful persuasion.",
+          "explanation": "Correct. The booklet says change should occur through discussion, peaceful persuasion and the democratic process."
+        },
+        {
+          "id": "c",
+          "text": "the rulings of religious leaders.",
+          "explanation": "The booklet says change should occur through discussion, peaceful persuasion and the democratic process, and no religious rule is above the law."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australians believe that change should occur through discussion, peaceful persuasion, and the democratic process.",
+      "keyFact": "Australians believe change should occur through discussion, peaceful persuasion and the democratic process, not violence.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-008",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-living-peacefully",
+      "section": "Living peacefully",
+      "prompt": "How do Australians view violence as a way to change minds or laws?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They accept it when the law is unfair.",
+          "explanation": "Even when people think a law is unfair, the booklet says they can campaign to change laws, and change should occur through discussion, peaceful persuasion and the democratic process, not violence."
+        },
+        {
+          "id": "b",
+          "text": "They accept it when someone refuses to listen.",
+          "explanation": "Even if someone refuses to listen, the booklet says Australians reject violence as a way to change a person's mind."
+        },
+        {
+          "id": "c",
+          "text": "They reject it and prefer peaceful persuasion.",
+          "explanation": "Correct. The booklet says Australians reject violence as a way to change a person's mind or the law, and that change should occur through discussion and peaceful persuasion."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "We reject violence as a way to change a person's mind or the law.",
+      "keyFact": "Australians reject violence as a way to change a person's mind or the law.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-009",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-living-peacefully",
+      "section": "civil unrest",
+      "prompt": "Civil unrest means",
+      "options": [
+        {
+          "id": "a",
+          "text": "demonstrations and riots by large numbers of people.",
+          "explanation": "Correct. The glossary defines civil unrest as demonstrations and riots by large numbers of people, usually protesting against a government decision or policy."
+        },
+        {
+          "id": "b",
+          "text": "a peaceful vote by the whole electorate.",
+          "explanation": "A vote by the electorate is not civil unrest. The glossary defines civil unrest as demonstrations and riots by large numbers of people."
+        },
+        {
+          "id": "c",
+          "text": "a government decision to change a law.",
+          "explanation": "A government decision is what people may protest against. The glossary defines civil unrest as the demonstrations and riots themselves, not the decision."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "demonstrations and riots by large numbers of people, usually protesting against a government decision or policy",
+      "keyFact": "Civil unrest means demonstrations and riots by large numbers of people, usually protesting against a government decision or policy.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-010",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-speech",
+      "section": "Freedom of speech and freedom of expression",
+      "prompt": "Under freedom of speech, people can",
+      "options": [
+        {
+          "id": "a",
+          "text": "criticise the government.",
+          "explanation": "Correct. The booklet says people can criticise the government, protest peacefully and campaign to change laws, so long as they obey Australian laws."
+        },
+        {
+          "id": "b",
+          "text": "stop other people from speaking their minds.",
+          "explanation": "The booklet says we must respect other people's freedom of speech, so people cannot stop others from saying what they think."
+        },
+        {
+          "id": "c",
+          "text": "break Australian laws to make a point.",
+          "explanation": "The booklet says the laws of Australia must be obeyed at all times, even while people are engaging in freedom of speech."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "For example, people can criticise the government, protest peacefully against government decisions and campaign to change laws, so long as at all times they are still obeying Australian laws.",
+      "keyFact": "Under freedom of speech, people can criticise the government, provided they still obey Australian laws.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-011",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-speech",
+      "section": "Freedom of speech and freedom of expression",
+      "prompt": "Freedom of expression means people can meet in public or private places for",
+      "options": [
+        {
+          "id": "a",
+          "text": "planning to damage property.",
+          "explanation": "The booklet says gatherings must not damage property, so planning to damage property is not allowed."
+        },
+        {
+          "id": "b",
+          "text": "organising violent protests.",
+          "explanation": "The booklet says protests must be peaceful and must not injure any person or damage property, so violent protests are not allowed."
+        },
+        {
+          "id": "c",
+          "text": "social or political discussion.",
+          "explanation": "Correct. The booklet says people are free to meet in public or private places for social or political discussion."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "People are free to meet in public or private places for social or political discussion.",
+      "keyFact": "Under freedom of expression, people are free to meet in public or private places for social or political discussion.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-012",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-speech",
+      "section": "Freedom of speech and freedom of expression",
+      "prompt": "Along with their own freedom of speech, Australians must also",
+      "options": [
+        {
+          "id": "a",
+          "text": "respect other people's freedom of speech and expression.",
+          "explanation": "Correct. The booklet says we must also respect other people's freedom of speech and freedom of expression."
+        },
+        {
+          "id": "b",
+          "text": "silence people whose views they dislike.",
+          "explanation": "The booklet says we must respect other people's freedom of speech, so silencing people whose views we dislike is not what the booklet asks of us."
+        },
+        {
+          "id": "c",
+          "text": "limit freedom of expression to art.",
+          "explanation": "The booklet says freedom of expression includes art, film, music and literature, so it is not limited to art."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "We must also respect other people's freedom of speech and freedom of expression.",
+      "keyFact": "Australians must respect other people's freedom of speech and freedom of expression, as well as their own.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-013",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-speech",
+      "section": "Freedom of speech and freedom of expression",
+      "prompt": "Freedom of expression means people can express their views through",
+      "options": [
+        {
+          "id": "a",
+          "text": "violence against those they disagree with.",
+          "explanation": "The booklet says Australians reject violence as a way to change a person's mind or the law, so violence is not a form of expression."
+        },
+        {
+          "id": "b",
+          "text": "art, film, music and literature.",
+          "explanation": "Correct. The booklet says freedom of expression means people can express their views, including through art, film, music and literature."
+        },
+        {
+          "id": "c",
+          "text": "breaking laws they think are unfair.",
+          "explanation": "The booklet says the laws of Australia must be obeyed at all times, even while people are engaging in freedom of expression."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Freedom of expression means people can express their views, including through art, film, music and literature.",
+      "keyFact": "Freedom of expression includes expressing views through art, film, music and literature.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-014",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-association",
+      "section": "Freedom of association",
+      "prompt": "Freedom of association is the right to",
+      "options": [
+        {
+          "id": "a",
+          "text": "form and join associations to pursue common goals.",
+          "explanation": "Correct. The booklet defines freedom of association as the right to form and join associations to pursue common goals."
+        },
+        {
+          "id": "b",
+          "text": "be forced to join any organisation.",
+          "explanation": "The booklet says people cannot be forced to join an organisation, so freedom of association does not mean being forced to join."
+        },
+        {
+          "id": "c",
+          "text": "join only government-run organisations.",
+          "explanation": "The booklet says people are free to join any legal organisation, not only government-run ones."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Freedom of association is the right to form and join associations to pursue common goals.",
+      "keyFact": "Freedom of association means people may form and join associations to pursue common goals, and may decline to join.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-015",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-association",
+      "section": "Freedom of association",
+      "prompt": "Under freedom of association, people",
+      "options": [
+        {
+          "id": "a",
+          "text": "can decide not to join any organisation.",
+          "explanation": "Correct. The booklet says people can decide not to join, and cannot be forced into doing so."
+        },
+        {
+          "id": "b",
+          "text": "must join a political party.",
+          "explanation": "The booklet says people are free to join any legal organisation, such as a political party, and cannot be forced into joining one."
+        },
+        {
+          "id": "c",
+          "text": "can be forced to join a trade union.",
+          "explanation": "The booklet says people cannot be forced into joining an organisation, so being forced to join a trade union is not part of freedom of association."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "People can also decide not to join, and cannot be forced into doing so.",
+      "keyFact": "Under freedom of association, people can decide not to join an organisation and cannot be forced to join one.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-016",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-association",
+      "section": "Freedom of association",
+      "prompt": "Australians may gather to protest, but such gatherings must be",
+      "options": [
+        {
+          "id": "a",
+          "text": "approved by a religious leader first.",
+          "explanation": "The booklet says such gatherings must be peaceful and must not injure any person or damage property. Religious approval is not mentioned, and no religious rule is above the law."
+        },
+        {
+          "id": "b",
+          "text": "peaceful, and must not injure anyone.",
+          "explanation": "Correct. The booklet says such gatherings must be peaceful, and must not injure any person or damage property."
+        },
+        {
+          "id": "c",
+          "text": "violent or damaging to property.",
+          "explanation": "The booklet says such gatherings must be peaceful and must not injure any person or damage property, so violent or damaging gatherings are not allowed."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "This means that such gatherings must be peaceful, and must not injure any person or damage property.",
+      "keyFact": "Gatherings to protest are allowed in Australia, but they must be peaceful and must not injure anyone or damage property.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-017",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "Which word describes a government that operates separately from churches?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Federal.",
+          "explanation": "The booklet says the government is secular, which means it operates separately from churches. Federal does not describe that separation."
+        },
+        {
+          "id": "b",
+          "text": "Religious.",
+          "explanation": "The booklet says the government is secular, which means it operates separately from churches. It is not a religious government."
+        },
+        {
+          "id": "c",
+          "text": "Secular.",
+          "explanation": "Correct. The booklet says the government in Australia is secular, which means it operates separately from churches or other religious entities."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "The government in Australia is secular, which means it operates separately from churches or other religious entities.",
+      "keyFact": "Australia's government is secular, which means it operates separately from churches or other religious entities.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-018",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "If an Australian law conflicts with a religious practice, which prevails?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Australian law.",
+          "explanation": "Correct. The booklet says where there is a conflict between an Australian law and a religious practice, Australian law prevails."
+        },
+        {
+          "id": "b",
+          "text": "The religious practice.",
+          "explanation": "The booklet says Australian law prevails over religious practice, so the religious practice does not win a conflict with the law."
+        },
+        {
+          "id": "c",
+          "text": "Both apply equally.",
+          "explanation": "The booklet does not give equal weight to both. It says Australian law prevails where there is a conflict with a religious practice."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Where there is a conflict between an Australian law and a religious practice, Australian law prevails.",
+      "keyFact": "Where an Australian law conflicts with a religious practice, Australian law prevails.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-019",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "Australians are free to",
+      "options": [
+        {
+          "id": "a",
+          "text": "follow any religion they choose, or none at all.",
+          "explanation": "Correct. The booklet says people are free to follow any religion they choose, and they may also choose not to follow a religion."
+        },
+        {
+          "id": "b",
+          "text": "follow only the religion chosen by the government.",
+          "explanation": "The booklet says the government is secular and treats all citizens equally, whatever their religion or beliefs, so it does not choose a religion."
+        },
+        {
+          "id": "c",
+          "text": "follow only Christianity.",
+          "explanation": "The booklet says there are people in Australia from all the large religions, so people are not limited to Christianity."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "People in Australia are free to follow any religion they choose. They may also not choose to follow a religion.",
+      "keyFact": "People in Australia are free to follow any religion they choose, or choose not to follow a religion.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-020",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-equality",
+      "section": "Equality of opportunity and a 'fair go'",
+      "prompt": "A 'fair go' means that what someone achieves should depend on",
+      "options": [
+        {
+          "id": "a",
+          "text": "their wealth or family background.",
+          "explanation": "The booklet says achievement should come from talents, work and effort, rather than wealth or background."
+        },
+        {
+          "id": "b",
+          "text": "the religion they follow.",
+          "explanation": "The booklet says achievement should come from talents, work and effort, rather than wealth or background. Religion is not one of the reasons it gives."
+        },
+        {
+          "id": "c",
+          "text": "their talents, work and effort.",
+          "explanation": "Correct. The booklet says what someone achieves should be the result of their talents, work and effort, rather than their wealth or background."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "This means that what someone achieves in life should be as a result of their talents, work and effort, rather than their wealth or background.",
+      "keyFact": "In a 'fair go', what someone achieves should result from their talents, work and effort, not their wealth or background.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-021",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-equality",
+      "section": "Our equalities",
+      "prompt": "Australian laws protect people from being treated differently because of their",
+      "options": [
+        {
+          "id": "a",
+          "text": "gender, race, disability or age.",
+          "explanation": "Correct. The booklet says laws ensure a person is not treated differently because of their gender, race, disability or age."
+        },
+        {
+          "id": "b",
+          "text": "trade union membership.",
+          "explanation": "The booklet lists gender, race, disability and age as the grounds these laws cover. Trade union membership is not listed, and people cannot be forced to join an organisation."
+        },
+        {
+          "id": "c",
+          "text": "political party membership.",
+          "explanation": "The booklet lists gender, race, disability and age as the grounds these laws cover. Political party membership is not listed, and people are free to join or not join a party."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "There are a number of laws in Australia that ensure a person is not treated differently to others because of their gender, race, disability or age.",
+      "keyFact": "Australian laws ensure a person is not treated differently because of their gender, race, disability or age.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-022",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-equality",
+      "section": "Equality of opportunity and a 'fair go'",
+      "prompt": "What does the 'fair go' aim to remove from Australian society?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compulsory voting.",
+          "explanation": "The booklet says voting is compulsory in federal and state or territory elections, so it is not what the fair go aims to remove."
+        },
+        {
+          "id": "b",
+          "text": "Formal class distinctions.",
+          "explanation": "Correct. The booklet says the fair go aims to ensure there are no formal class distinctions in Australian society."
+        },
+        {
+          "id": "c",
+          "text": "Freedom of religion.",
+          "explanation": "The booklet describes freedom of religion as a freedom people have, not something the fair go removes."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "This is to ensure that there are no formal class distinctions in Australian society.",
+      "keyFact": "The 'fair go' aims to ensure there are no formal class distinctions in Australian society.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-023",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-equality",
+      "section": "Gender equality",
+      "prompt": "In Australia, discriminating against a person because of their gender is",
+      "options": [
+        {
+          "id": "a",
+          "text": "allowed in private businesses.",
+          "explanation": "The booklet says it is against the law to discriminate against a person because of their gender. It makes no exception for private businesses."
+        },
+        {
+          "id": "b",
+          "text": "allowed if a religion requires it.",
+          "explanation": "The booklet says Australian law prevails over religious practice, so a religious requirement does not allow discrimination on the basis of gender."
+        },
+        {
+          "id": "c",
+          "text": "against the law.",
+          "explanation": "Correct. The booklet says it is against the law to discriminate against a person because of their gender."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "It is against the law to discriminate against a person because of their gender.",
+      "keyFact": "In Australia, it is against the law to discriminate against a person because of their gender.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-024",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-religion",
+      "section": "secular",
+      "prompt": "What does 'secular' mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Separate from religion.",
+          "explanation": "Correct. The glossary defines secular as separate from religion."
+        },
+        {
+          "id": "b",
+          "text": "Following one official religion.",
+          "explanation": "The booklet says Australia has no official national religion, so being secular does not mean following one official religion."
+        },
+        {
+          "id": "c",
+          "text": "Led by religious leaders.",
+          "explanation": "The booklet says the government in Australia is secular and operates separately from churches, so it is not led by religious leaders."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "separate from religion",
+      "keyFact": "Secular means separate from religion, and the Australian government is secular.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-025",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-speech",
+      "section": "liberties (liberty)",
+      "prompt": "The word 'liberty' means",
+      "options": [
+        {
+          "id": "a",
+          "text": "a duty owed to the government.",
+          "explanation": "A duty is a responsibility, such as obeying the laws of Australia. The glossary defines liberty as personal freedom and independence."
+        },
+        {
+          "id": "b",
+          "text": "personal freedom and independence.",
+          "explanation": "Correct. The glossary defines liberty as personal freedom and independence."
+        },
+        {
+          "id": "c",
+          "text": "a law made by parliament.",
+          "explanation": "The glossary defines liberty as personal freedom and independence, not a law. Parliament makes laws, but that is not what liberty means."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "personal freedom and independence",
+      "keyFact": "Liberty means personal freedom and independence.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-026",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-religion",
+      "section": "liberties (liberty)",
+      "prompt": "Which of these is one of the liberties Australians value?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Freedom from paying tax.",
+          "explanation": "The booklet says paying tax is required by law, so freedom from paying tax is not one of the liberties Australians value."
+        },
+        {
+          "id": "b",
+          "text": "Freedom to ignore unfair laws.",
+          "explanation": "The booklet says all Australians must obey the laws of Australia, so ignoring laws is not a liberty."
+        },
+        {
+          "id": "c",
+          "text": "Freedom of religion.",
+          "explanation": "Correct. The glossary says people in our democratic society have freedom of religion, and Australians value these liberties."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "In our democratic society, people have freedom of speech, freedom of expression, freedom of religion and freedom of association.",
+      "keyFact": "Freedom of speech, expression, religion and association are the liberties Australians value.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-027",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-speech",
+      "section": "Freedom of speech and freedom of expression",
+      "prompt": "What does freedom of speech allow people to do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Say and write what they think.",
+          "explanation": "Correct. The booklet says freedom of speech means people can say and write what they think, and discuss their ideas with others."
+        },
+        {
+          "id": "b",
+          "text": "Say anything, even if it breaks the law.",
+          "explanation": "The booklet says the laws of Australia must be obeyed at all times, even while people are engaging in freedom of speech."
+        },
+        {
+          "id": "c",
+          "text": "Speak about topics that the government approves.",
+          "explanation": "The booklet says people can discuss their ideas and criticise the government, so freedom of speech is not limited to topics the government approves."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Freedom of speech means people can say and write what they think, and discuss their ideas with others.",
+      "keyFact": "Freedom of speech means people can say and write what they think and discuss their ideas, while obeying Australian laws.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-028",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "In Australia, the government and the law treat all citizens",
+      "options": [
+        {
+          "id": "a",
+          "text": "differently, depending on their religion.",
+          "explanation": "The booklet says the government and the law treat all citizens equally, whatever their religion or beliefs, so religion does not change their treatment."
+        },
+        {
+          "id": "b",
+          "text": "equally, whatever their religion or beliefs.",
+          "explanation": "Correct. The booklet says the government and the law treat all citizens equally, whatever their religion or beliefs."
+        },
+        {
+          "id": "c",
+          "text": "with official favour for one religion.",
+          "explanation": "The booklet says Australia has no official national religion, and the government treats all citizens equally, whatever their religion."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "The government and the law treat all citizens equally, whatever their religion or beliefs.",
+      "keyFact": "The government and the law treat all citizens equally, whatever their religion or beliefs.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-029",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-religion",
+      "section": "Freedom of religion",
+      "prompt": "Australia has a heritage that is",
+      "options": [
+        {
+          "id": "a",
+          "text": "based on one official religion.",
+          "explanation": "The booklet says Australia has no official national religion, so its heritage is not based on one official religion."
+        },
+        {
+          "id": "b",
+          "text": "without any religious influence.",
+          "explanation": "The booklet says Australia has a Judaeo-Christian heritage, so it is not without religious influence."
+        },
+        {
+          "id": "c",
+          "text": "Judaeo-Christian.",
+          "explanation": "Correct. The booklet says Australia has a Judaeo-Christian heritage, and there are people in Australia from all the large religions."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australia has a Judaeo-Christian heritage, and many Australians describe themselves as Christians, but there are people in Australia from all the large religions.",
+      "keyFact": "Australia has a Judaeo-Christian heritage, with people in Australia from all the large religions.",
+      "origin": "generated",
+      "difficulty": 1
+    },
+    {
+      "id": "p2a-030",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-living-peacefully",
+      "section": "Respect for all individuals regardless of background",
+      "prompt": "Australia's democratic system is based on the principle that every individual",
+      "options": [
+        {
+          "id": "a",
+          "text": "has rights and equality under Australian law.",
+          "explanation": "Correct. The booklet says every individual, regardless of their background, has rights and equality under Australian law."
+        },
+        {
+          "id": "b",
+          "text": "has rights that depend on their wealth or family.",
+          "explanation": "The booklet says rights and equality apply regardless of background. Wealth is not the basis of rights, and the fair go rejects wealth or background as the basis of achievement."
+        },
+        {
+          "id": "c",
+          "text": "has rights that depend on their culture.",
+          "explanation": "The booklet says every individual has rights and equality under Australian law, regardless of their culture or heritage."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australia's democratic system is based on the principle that every individual, regardless of their background, has rights and equality under Australian law.",
+      "keyFact": "Every individual, regardless of background, has rights and equality under Australian law.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-031",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-freedom-of-association",
+      "section": "Freedom of association",
+      "prompt": "In Australia, people are free to join",
+      "options": [
+        {
+          "id": "a",
+          "text": "any organisation, even an illegal one.",
+          "explanation": "The booklet says people are free to join any legal organisation. Illegal organisations are not covered, because the laws of Australia must be obeyed at all times."
+        },
+        {
+          "id": "b",
+          "text": "any legal organisation, such as a trade union.",
+          "explanation": "Correct. The booklet says people are free to join any legal organisation, such as a political party, trade union, religious, cultural or social group."
+        },
+        {
+          "id": "c",
+          "text": "organisations that the government runs.",
+          "explanation": "The booklet says people are free to join any legal organisation, such as a political party, trade union, religious, cultural or social group. It does not limit them to government organisations."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "For example, in Australia people are free to join any legal organisation, such as a political party, trade union, religious, cultural or social group.",
+      "keyFact": "In Australia, people are free to join any legal organisation, such as a political party or trade union.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-032",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-rule-of-law",
+      "section": "The Rule of Law",
+      "prompt": "Under the Rule of Law, the police",
+      "options": [
+        {
+          "id": "a",
+          "text": "may break laws to catch criminals.",
+          "explanation": "The booklet says everyone, including the police, must obey Australia's laws. Breaking laws to catch criminals is not permitted."
+        },
+        {
+          "id": "b",
+          "text": "follow their own rules instead of the law.",
+          "explanation": "The booklet says no person or group is above the law, so the police cannot follow their own rules instead of Australia's laws."
+        },
+        {
+          "id": "c",
+          "text": "must obey Australia's laws.",
+          "explanation": "Correct. The booklet says everyone, including the police, must obey Australia's laws, and no one is above the law."
+        }
+      ],
+      "correctOptionId": "c",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "This includes government, community and religious leaders, as well as business people and the police.",
+      "keyFact": "Under the Rule of Law, everyone, including the police and business people, must obey Australia's laws.",
+      "origin": "generated",
+      "difficulty": 2
+    },
+    {
+      "id": "p2a-033",
+      "part": 2,
+      "isValues": false,
+      "topic": "p2-living-peacefully",
+      "section": "Living peacefully",
+      "prompt": "Australians are proud to live in a peaceful country with",
+      "options": [
+        {
+          "id": "a",
+          "text": "a stable system of government.",
+          "explanation": "Correct. The booklet says Australians are proud to live in a peaceful country with a stable system of government."
+        },
+        {
+          "id": "b",
+          "text": "one official national religion.",
+          "explanation": "The booklet says Australia has no official national religion, and people are free to follow any religion they choose."
+        },
+        {
+          "id": "c",
+          "text": "formal class distinctions.",
+          "explanation": "The booklet says there are no formal class distinctions in Australian society, as part of the fair go."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
+      "sourceQuote": "Australians are proud to live in a peaceful country with a stable system of government.",
+      "keyFact": "Australians are proud to live in a peaceful country with a stable system of government.",
+      "origin": "generated",
+      "difficulty": 1
+    }
+  ]
+}

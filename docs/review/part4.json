@@ -1,0 +1,337 @@
+{
+  "findings": [
+    {
+      "id": "p4a-010",
+      "severity": "fix",
+      "issue": "Validator error E_PROMPT_DUPLICATE. Rewording only the prompt is not enough: p2a-011 ('Under freedom of expression, people are free to') already tests the same fact with the identical correct option ('meet in public or private places for social or political discussion.') and a near-identical distractor about government approval, so a second recall item from the same angle also breaks rule 12.",
+      "suggestedFix": "Make it a scenario (difficulty 3), keeping the same sourceQuote. Prompt: 'Tomas and his friends want to meet in a park to discuss politics. Are they allowed to?' Options: (correct) 'Yes, they are free to meet in public to discuss politics.' / 'No, political meetings may only be held in private homes.' / 'Yes, but only with written approval from the government.' Wrong-option explanations: 'People are free to meet in public or private places for social or political discussion, so meetings are not limited to private homes.' / 'The booklet says people are free to meet in public or private places for social or political discussion. It sets no requirement for government approval.' (The prompt is checked as unique in the bank after lower-casing and stripping punctuation.) Alternative: retarget the question to the untested line 'Newspapers, television and radio outlets have the same freedom.' (see coverage gaps)."
+    },
+    {
+      "id": "p4a-030",
+      "severity": "fix",
+      "issue": "Writer flag confirmed. The question tests only the glossary definition of forced marriage. No question in the bank tests the values fact that forced marriage is against the law and can lead to severe penalties including imprisonment; p4a-020 uses that sentence for polygamy only. The distractors also give it away: 'a marriage where both partners freely chose each other' is the literal opposite of the stem term, and 'a divorce that the courts have approved' is a category error.",
+      "suggestedFix": "Rewrite as an illegality scenario, with no named culture or religion (rule 19). Prompt: 'Leo's family insists he marry someone he did not choose. What is correct?' (a male victim, to balance p4a-028, p4a-029 and p4a-032). Options: (correct) 'Forced marriage is against the law in Australia.' / 'It is lawful if the family's culture expects it.' / 'It is lawful if a religious leader approves it.' sourceQuote: 'Some religious or cultural practices, such as polygamy (being married to more than one person at the same time) and forced marriage, are against the law in Australia and can result in severe legal penalties, including imprisonment.' section 'Freedom of religion', difficulty 3. Wrong-option explanations: Australian law must be followed regardless of background or culture; religious laws have no legal status. keyFact: 'Forced marriage is against the law in Australia and can result in severe legal penalties, including imprisonment.' If the definition item is kept as well, replace distractor c with a plausible one, e.g. 'a marriage arranged quickly, with both people agreeing.'"
+    },
+    {
+      "id": "p4b-006",
+      "severity": "nit",
+      "issue": "Writer flag. 'This is not illegal.' is an inference. The booklet never states that peaceful disagreement or reporting a crime is lawful; it endorses both. The inference is sound, because the booklet says 'Australians believe in peaceful disagreement' and that people 'should report' a suspected serious crime, so the answer key is safe. The explanations should still be put in the booklet's own terms rather than as a legal statement.",
+      "suggestedFix": "Option b: 'Peaceful disagreement is what the booklet endorses: Australians believe in peaceful disagreement and the right to be safe and free from violence and intimidation.' Option c: 'The booklet asks people to do this: anyone who suspects a friend or neighbour is planning a serious crime should report it to Australian government authorities as soon as possible.'"
+    },
+    {
+      "id": "p4a-005",
+      "severity": "fix",
+      "issue": "Distractor b, 'Managers may ignore a law when they consider it too important to follow.', is garbled. 'It' refers to the law, so it says the law is too important to follow, which is not what the stem describes (the manager thinks HE is too important). A distractor that makes no sense is not plausible.",
+      "suggestedFix": "Option b: 'Managers may ignore a law if they hold a senior position.' This keeps it parallel and clearly contrary to 'Everyone, including people who hold positions of power ... must obey Australia's laws.'"
+    },
+    {
+      "id": "p4a-028",
+      "severity": "fix",
+      "issue": "Distractor c, 'It is acceptable if both partners agree to it.', is illogical: a partner cannot agree to being threatened into fear. The stronger, booklet-confusable misconception is that threats without physical violence are not domestic violence, and the glossary rules that out explicitly ('Behaviour or threats that aim to control a partner by causing fear').",
+      "suggestedFix": "Option c: 'It is only against the law if there is physical violence.' Explanation: 'The glossary says domestic and family violence includes behaviour or threats that aim to control a partner by causing fear. Threats alone are against the law.'"
+    },
+    {
+      "id": "p4a-031",
+      "severity": "fix",
+      "issue": "The correct option, 'Because Australian values are a reason for it.', is circular and reads badly after the stem. The distractors ('new citizens are excused from following Australian laws', 'citizens may ignore the values of their local community') are absurd, so the question gives itself away.",
+      "suggestedFix": "Change the angle to the overview sentence. Prompt: 'Australian values are expected to be respected, shared and upheld by' Options: (correct) 'all Australian people.' / 'new citizens only.' / 'people born in Australia only.' sourceQuote: 'It is therefore very important that you understand the values that all Australian people are expected to respect, share and uphold.' Or keep the topic with the prompt 'Australia's values' and the correct option 'define and shape our country.', with distractors 'apply only to people born in Australia.' / 'are expected only of new citizens.'"
+    },
+    {
+      "id": "p4a-009",
+      "severity": "fix",
+      "issue": "Rule 19 (stereotypes). The person who 'thinks elections are pointless and plans to skip voting' is given a Chinese name. A first name is not a named ethnicity, so this is not a blocker. But pairing a recognisably Chinese name with contempt for democratic elections can read as a political stereotype. The stem is also 18 words.",
+      "suggestedFix": "Use a name with no strong ethnic marker for the person with the negative attitude, or swap it with a positive role elsewhere. Shorten the stem, e.g. 'Sam plans not to vote because he thinks elections are pointless. What is correct?' (Check that the new prompt is not a duplicate.)"
+    },
+    {
+      "id": "p4a-026",
+      "severity": "fix",
+      "issue": "The sourceQuote ('There are a number of laws in Australia that protect a person from being treated differently from others.') does not mention ethnic or national origin. The scenario depends on the previous sentence, so the quote alone does not prove that refusing a family because of ethnic origin is covered.",
+      "suggestedFix": "Quote the whole paragraph line: 'Australian society values the equal rights of all people, regardless of gender, sexual orientation, age, disability, religion, race, or national or ethnic origin. There are a number of laws in Australia that protect a person from being treated differently from others.' (p4a-023 uses the first sentence of the same line. Reusing a quote is allowed; the validator only warns (W_QUOTE_REUSE) when more than 3 questions share a quote.)"
+    },
+    {
+      "id": "p4b-018",
+      "severity": "fix",
+      "issue": "The sourceQuote 'visiting someone who is sick, frail or lonely' is a lowercase fragment from the middle of a sentence. On its own it does not prove that this is mateship, and it has no sourceContext (rule 3).",
+      "suggestedFix": "sourceQuote: 'For example, this might mean taking a meal to an elderly neighbour, driving a friend to a medical appointment, or visiting someone who is sick, frail or lonely.' and sourceContext: 'Australians value 'mateship'. We help each other in times of need.' Or quote the full line, which begins 'Australians value 'mateship'.'"
+    },
+    {
+      "id": "p4b-023",
+      "severity": "fix",
+      "issue": "The sourceQuote 'they should report this to Australian government authorities as soon as possible.' is a fragment that leaves out its condition ('if people in Australia suspect their friend or neighbour may be planning to commit a serious crime'). On its own it does not prove the scenario. Distractors a and b are also padded ('...since it is not really Lee's business at all.', '...and tell no one else about the planned crime.').",
+      "suggestedFix": "sourceQuote: 'For example, if people in Australia suspect their friend or neighbour may be planning to commit a serious crime, they should report this to Australian government authorities as soon as possible.' Trim the distractors to 'keep quiet, because it is not Lee's business.' and 'warn the neighbour privately and tell no one else.'"
+    },
+    {
+      "id": "p4b-028",
+      "severity": "fix",
+      "issue": "The sourceQuote 'This is known as dual, or multiple, citizenship.' has a dangling 'This'. It names the term but does not prove what the term refers to.",
+      "suggestedFix": "sourceQuote: 'Australian citizens may also hold the citizenship of another country or countries if the laws of those countries allow. This is known as dual, or multiple, citizenship.'"
+    },
+    {
+      "id": "p4b-020",
+      "severity": "fix",
+      "issue": "The explanation for option a says English 'is not optional'. The booklet says people living in Australia 'should make an effort to learn English'. That is a recommendation, not a requirement (only citizenship applicants 'must undertake to make reasonable efforts'). The explanation overstates the booklet. The sourceQuote is also a truncated sentence with no full stop (a nit).",
+      "suggestedFix": "Explanation a: 'The booklet says Australian society values English as the national language and an important unifying element of society, and people living in Australia should make an effort to learn it.' sourceQuote: the full sentence 'Australian society values the English language as the national language of Australia, and as an important unifying element of society.'"
+    },
+    {
+      "id": "p4b (file)",
+      "severity": "fix",
+      "issue": "Rule 17 (at least 50% scenario or application questions at difficulty 3). p4b has 15 of 31 at difficulty 3 (48%). Several of those are glossary lookups dressed as scenarios (p4b-017 volunteer, p4b-022 integration, p4b-025 cyber abuse), and p4b-002 is a principle question. The real application share is nearer 35%. (p4a has 16 of 32, exactly 50%.)",
+      "suggestedFix": "Convert some recall items to scenarios using the coverage gaps below (e.g. cyber abuse examples, racist material online, encouraging others to break the law, English helping with education and jobs). Set p4b-002 to difficulty 2 or give it a named scenario."
+    },
+    {
+      "id": "p4a-022",
+      "severity": "fix",
+      "issue": "The correct option, 'Everyone should have equal opportunity regardless of religion, if they obey the law.', is the most qualified option and nearly the longest. Across the bank, the 'as long as / if within the law' qualifier appears only on correct options (p4a-012, p4a-015, p4a-022), which a test-wise learner can learn to spot.",
+      "suggestedFix": "Option a: 'She should have equal opportunity, whatever her religion.' Elsewhere, add a lawful-sounding qualifier to a distractor now and then (e.g. p4a-015 c: 'She may leave only if the club's rules allow it.')."
+    },
+    {
+      "id": "p4a-017",
+      "severity": "fix",
+      "issue": "Options b and c don't read as answers to 'What must the protest be?' ('Banned, because all protests are unlawful.' is not something a protest can 'be').",
+      "suggestedFix": "Prompt: 'Kofi's community group plans a protest against a council decision. Which rule applies?' Options: 'It must be peaceful and must not injure anyone or damage property.' / 'It may be violent if the cause is a good one.' / 'It is not allowed, because protests are unlawful.'"
+    },
+    {
+      "id": "p4b-012",
+      "severity": "fix",
+      "issue": "The stem plus the correct option reads 'In Australia, racism has no place in Australia.', which repeats itself. Distractor a, 'is acceptable in public places.', is absurd.",
+      "suggestedFix": "Prompt: 'Racism' (or 'In Australian society, racism'). Option a: 'is acceptable if it is meant as a joke.'"
+    },
+    {
+      "id": "p4b-004",
+      "severity": "fix",
+      "issue": "The options are padded to 99-113 characters ('...in their chosen career and community life.', '...as a matter of course.') and read unnaturally. The correct option is the glossary definition word for word, so it stands out.",
+      "suggestedFix": "Use short parallel options: 'everyone has an equal opportunity to succeed, whatever their background.' / 'people from wealthy families get the best chances.' / 'some backgrounds are given better opportunities.'"
+    },
+    {
+      "id": "p4b-010",
+      "severity": "fix",
+      "issue": "Distractor b ('avoid them completely and stop talking to them whenever they disagree with you about anything.', 94 characters) is padded and absurd.",
+      "suggestedFix": "Option b: 'never question any decision they make.' This is plausible but clearly not the glossary meaning. Explanation: 'Respect means showing consideration for someone or their decision. It does not mean you can never disagree; Australians believe in peaceful disagreement.'"
+    },
+    {
+      "id": "p4b-019",
+      "severity": "fix",
+      "issue": "Distractor b, 'keeping to yourself and avoiding everyone in all situations at all times.', is padded and absurd.",
+      "suggestedFix": "Option b: 'helping only members of your own family.'"
+    },
+    {
+      "id": "p4b-031",
+      "severity": "fix",
+      "issue": "Distractors a and c are padded to 86 and 99 characters ('every single one of their needs', 'shared community life entirely').",
+      "suggestedFix": "Options: 'relying on others to pay for your needs.' / 'able to provide for your own needs without help.' / 'living apart from the rest of the community.'"
+    },
+    {
+      "id": "p4b-008",
+      "severity": "nit",
+      "issue": "Distractors are padded with 'with no variation between them' to match the correct option's length. The answer is correct and the ages match the booklet ('16 or 17 depending on which state or territory').",
+      "suggestedFix": "Options: '18 in every state and territory.' / '16 or 17, depending on the state or territory.' / '14 in every state and territory.'"
+    },
+    {
+      "id": "p4a-027",
+      "severity": "fix",
+      "issue": "The stem is 22 words (the guide is 15 or fewer). Distractor c, 'The first male applicant must always get the job.', is absurd.",
+      "suggestedFix": "Prompt: 'Sara is better qualified than Tom for the same job. What is correct?' Option c: 'Tom should get it, because men usually do that job.'"
+    },
+    {
+      "id": "p4a-021",
+      "severity": "fix",
+      "issue": "Distractor c, 'encouraged in schools and in the workplace.', is absurd.",
+      "suggestedFix": "Option c: 'a private matter that the law does not cover.' Explanation: religious intolerance is not acceptable in Australian society."
+    },
+    {
+      "id": "p4b-026",
+      "severity": "fix",
+      "issue": "Distractor a, 'encouraged in Australian communities.', is absurd.",
+      "suggestedFix": "Option a: 'acceptable if it is only words, not actions.' Explanation: online abuse is not accepted, and examples include racially abusive comments online."
+    },
+    {
+      "id": "p4a-001",
+      "severity": "fix",
+      "issue": "The correct option is the longest, and the distractors ('wealth, power, rank and fame.', 'tradition, wealth, rank and secrecy.') are obviously wrong lists.",
+      "suggestedFix": "Use booklet-confusable lists of the same length, e.g. 'tradition, loyalty, duty and order.' / 'wealth, family, rank and religion.'"
+    },
+    {
+      "id": "p4a-032",
+      "severity": "fix",
+      "issue": "The correct option is the longest and combines the denials of both distractors. All three domestic-violence and divorce scenarios (p4a-028, p4a-029, p4a-032) have a female victim or applicant, although the booklet's wording is gender-neutral ('Both men and women...', 'Either a husband or a wife').",
+      "suggestedFix": "Option a: 'It is never acceptable and is a criminal offence.' In one of the three items, make the victim or applicant male."
+    },
+    {
+      "id": "p4a-003",
+      "severity": "nit",
+      "issue": "This tests the same fact from the same definitional angle as p2a-005 ('What does the Rule of Law mean?' => 'No person, group or religious rule is above the law.'). It is allowed (twice), but not from a clearly different angle.",
+      "suggestedFix": "Make it a scenario, e.g. a community leader or a wealthy business owner who says the law does not apply to them."
+    },
+    {
+      "id": "p4a-018",
+      "severity": "nit",
+      "issue": "This tests the same fact from the same recall angle as p2a-017 ('Does Australia have an official national religion?').",
+      "suggestedFix": "Retarget it to the untested 'Buddhists and people of all other faiths receive the same treatment as Christians.' (see coverage gaps), or make it a scenario."
+    },
+    {
+      "id": "p4a (file)",
+      "severity": "nit",
+      "issue": "All 32 p4a questions have correctOptionId 'a'. The engine shuffles display order (shuffledOptionOrder in src/engine/draw.ts), so learners never see this. It only matters for any unshuffled view or export.",
+      "suggestedFix": "Optionally vary the stored correct position, as p4b does."
+    },
+    {
+      "id": "p4a-011",
+      "severity": "fix",
+      "issue": "Only the correct option answers 'Why are Australians allowed to protest peacefully?'. The distractors ('Protest is only allowed for groups that the government has formally approved.', 'Protest is banned except during election campaigns.') state rules, not reasons, so they don't fit the stem and the answer is obvious.",
+      "suggestedFix": "Give reason-shaped distractors: 'Because the government must approve each protest first.' / 'Because protest is a way to avoid obeying the law.' Or change the stem to 'In Australia, peaceful public protest' => (correct) 'is an essential part of democracy.' / 'is allowed only for approved groups.' / 'is banned except during elections.'"
+    },
+    {
+      "id": "p4a-016",
+      "severity": "fix",
+      "issue": "Giveaway by form: the correct option is the only 'No, ...' answer, set against two 'Yes, if ...' options, so a learner can pick the odd one out without knowing the fact.",
+      "suggestedFix": "Use a completion stem with parallel options. Prompt: 'In Australia, joining an organisation is' Options: (correct) 'a free choice; no one can be compelled to join.' / 'required if a government department approves it.' / 'required if a person's family wants it.'"
+    },
+    {
+      "id": "p4a-007",
+      "severity": "fix",
+      "issue": "The distractors ('military dictatorship, ruled by a single leader.', 'one-party state with no elected parliament.') are absurd for this audience and much longer than the correct option. Don't use 'constitutional monarchy' as a replacement: the glossary says Australia is one, so it would be a second correct answer.",
+      "suggestedFix": "Test the booklet's next sentence instead. Prompt: 'In Australia, laws are determined by' Options: (correct) 'parliaments elected by the people.' / 'judges appointed by the government.' / 'the Prime Minister alone.' sourceQuote: 'Our laws are determined by parliaments elected by the people.'"
+    },
+    {
+      "id": "p4b-014",
+      "severity": "fix",
+      "issue": "The two distractors are near-duplicates ('keep to themselves and avoid taking part in any community life at all.', 'stay out of local community activities and rely on others for their needs.'), so the item has only one real distractor.",
+      "suggestedFix": "Option a: 'take part only in groups from their own background.' Option c: 'leave community life to people born in Australia.' Explanations: the booklet says everyone living in Australia is expected to participate in our society and make a contribution."
+    },
+    {
+      "id": "p4b-015",
+      "severity": "fix",
+      "issue": "The distractors are near-duplicates ('rely on others, since that is his right.', 'stop working and let others provide for him.'). Option c also doesn't fit the stem: Ben 'can work', but the stem never says he is working, so 'stop working' makes no sense. Ben is also used in p4b-009.",
+      "suggestedFix": "Rename him (e.g. 'Lucas'). Options: (correct) 'try to support himself and his family.' / 'rely on others, since that is his right.' / 'wait until a job is offered to him.' Explanation c: everyone has a responsibility to try and support themselves when they are able to."
+    },
+    {
+      "id": "p4b-022",
+      "severity": "fix",
+      "issue": "Giveaway by form: the correct option, 'integration.', is a single word, while both distractors are opposite-meaning phrases ('isolation from the community.', 'separation from local life.'), so it stands out.",
+      "suggestedFix": "Use parallel one- or two-word glossary terms: (correct) 'integration.' / 'self-sufficiency.' / 'civil unrest.'. They are booklet-confusable and clearly wrong. Explanations should use their glossary definitions."
+    },
+    {
+      "id": "p4a-028",
+      "severity": "fix",
+      "issue": "The sourceQuote, the glossary example 'Domestic and family violence is against the law in Australia and should be reported to the police.', does not establish that the scenario (threats to control a partner and cause fear) IS domestic and family violence. The definition line does that. This is the same standard as p4a-026.",
+      "suggestedFix": "Add sourceContext with the glossary definition line: 'Behaviour or threats that aim to control a partner by causing fear or threatening their safety. Domestic and family violence is not accepted and is against the law.' Or make that line the sourceQuote and change the correct option to 'It is domestic violence, which is against the law.'"
+    }
+  ],
+  "coverageGaps": [
+    {
+      "fact": "Some Australian laws apply to Australian citizens overseas: sexual activity with a child under 16 is illegal here or overseas (Loyalty).",
+      "booklet quote": "For example, it's illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age.",
+      "suggestedQuestion": "Principle, difficulty 2. 'Which Australian law must Australian citizens also follow when overseas?' Options: (correct) 'Any sexual activity with a child under 16 is illegal.' / 'Australian laws stop applying once a citizen leaves Australia.' / 'Only the laws of the country being visited apply.' Use 'a child under 16' exactly. Don't confuse it with the consent age (16 or 17). Keep it non-graphic."
+    },
+    {
+      "fact": "Forced marriage (not only polygamy) is against the law and can bring severe penalties including imprisonment.",
+      "booklet quote": "Some religious or cultural practices, such as polygamy (being married to more than one person at the same time) and forced marriage, are against the law in Australia and can result in severe legal penalties, including imprisonment.",
+      "suggestedQuestion": "See finding p4a-030: Leo's family insists he marry someone he did not choose; correct option 'Forced marriage is against the law in Australia.' A second item could test 'can result in severe legal penalties, including imprisonment' vs 'is only a private family matter'."
+    },
+    {
+      "fact": "Newspapers, television and radio outlets have the same freedom of speech.",
+      "booklet quote": "Newspapers, television and radio outlets have the same freedom.",
+      "suggestedQuestion": "'In Australia, newspapers, television and radio outlets' Options: (correct) 'have the same freedom of speech as people.' / 'may publish only what the government approves.' / 'are not allowed to criticise the government.'"
+    },
+    {
+      "fact": "Men and women have equal access to education, employment, voting, standing for parliament, the ADF and police, and are treated equally in courts.",
+      "booklet quote": "Both men and women have equal access to education and employment, can vote at elections, stand for parliament, join the Australian Defence Force and the police force, and are treated equally in courts of law.",
+      "suggestedQuestion": "Scenario, difficulty 3. 'Grace wants to join the police force. What is correct?' Options: (correct) 'Women and men have equal access to join the police force.' / 'Women may join only with a husband's or father's permission.' / 'Only men may join the police force.'"
+    },
+    {
+      "fact": "Men and women may make their own independent choices about personal matters such as marriage and religion, and are protected from intimidation or violence.",
+      "booklet quote": "Both men and women have the right to make their own independent choices about personal matters, such as marriage and religion, and are protected by the law from intimidation or violence.",
+      "suggestedQuestion": "Scenario, difficulty 3. 'Elena's parents want her to change her religion, but she does not want to. What is correct?' Options: (correct) 'She has the right to make her own choice about religion.' / 'She must follow her parents' religion while living with them.' / 'Her parents may threaten her until she agrees.' Don't name a religion. (Supported by the glossary 'respect' example: Emily's family respected her decision to become a Buddhist.)"
+    },
+    {
+      "fact": "It is against the law to discriminate against a person because of their gender (tested only indirectly, in p4a-027's explanation; off-06 tests 'men and women have equal rights').",
+      "booklet quote": "It is against the law to discriminate against a person because of their gender.",
+      "suggestedQuestion": "'Anh is refused a promotion only because she is a woman. What does Australian law say?' Options: (correct) 'It is against the law to discriminate because of gender.' / 'Employers may promote by gender if they wish.' / 'It is allowed if most of the staff are men.'"
+    },
+    {
+      "fact": "Australian laws apply to everyone, regardless of background or culture.",
+      "booklet quote": "Australian laws apply to all people in Australia. This means regardless of your background or culture, you must follow Australian laws.",
+      "suggestedQuestion": "Scenario with no named country or culture. 'A new resident says a practice is normal where he grew up, but it is illegal in Australia. What is correct?' Options: (correct) 'He must follow Australian law, whatever his background or culture.' / 'He may continue it because it is part of his culture.' / 'Australian law applies to him only after he becomes a citizen.'"
+    },
+    {
+      "fact": "Buddhists and people of all other faiths receive the same treatment as Christians; the government treats all citizens equally whatever their religion.",
+      "booklet quote": "For example, Buddhists and people of all other faiths receive the same treatment as Christians.",
+      "suggestedQuestion": "'Under Australian law, Buddhists and people of all other faiths' Options: (correct) 'receive the same treatment as Christians.' / 'receive less legal protection than Christians.' / 'must follow Christian religious rules.'"
+    },
+    {
+      "fact": "Promoting distrust in and fear of an ethnic community damages Australian community relations (shared obligations / Loyalty).",
+      "booklet quote": "Similarly, promoting distrust in and fear of an ethnic community would damage Australian community relations.",
+      "suggestedQuestion": "Scenario, difficulty 3. Name only the person posting and leave the community unnamed. 'Alex posts messages online urging people to fear an ethnic community. This would' Options: (correct) 'damage Australian community relations.' / 'help keep Australian society safe.' / 'have no effect on the community.'"
+    },
+    {
+      "fact": "In the citizenship pledge, citizens pledge loyalty to Australia and its people.",
+      "booklet quote": "In the citizenship pledge, Australian citizens pledge their loyalty to Australia and its people.",
+      "suggestedQuestion": "'In the citizenship pledge, Australian citizens pledge their loyalty to' Options: (correct) 'Australia and its people.' / 'the political party in government.' / 'the country where they were born.' Quote only this Part 4 sentence; the Pledge wording itself is front matter and not testable."
+    },
+    {
+      "fact": "It is illegal to encourage others to break the law (the second half of the sentence p4a-013 uses).",
+      "booklet quote": "It is also illegal to make false allegations or encourage others to break the law.",
+      "suggestedQuestion": "Scenario. 'Kim posts online urging people to damage public property at a protest. What is correct?' Options: (correct) 'It is illegal to encourage others to break the law.' / 'It is allowed because it is only words.' / 'It is allowed during a protest.' Use a different sourceQuote angle from p4a-013, or accept W_QUOTE_REUSE."
+    },
+    {
+      "fact": "Racism includes creating or sharing racially offensive material on the internet or in other publications (p4b-011 tests only comments at a sporting event).",
+      "booklet quote": "Racism has no place in Australia. This includes creating or sharing racially offensive material on the internet or other publications and making racially abusive comments in a public place or at a sporting event.",
+      "suggestedQuestion": "Scenario. 'Jordan shares a racially offensive meme in a group chat. This is' Options: (correct) 'racism, which has no place in Australia.' / 'acceptable because it is only online.' / 'acceptable if it is meant as a joke.' Possibly link the glossary: racism can be reported to the police or the Australian Human Rights Commission."
+    },
+    {
+      "fact": "Examples of cyber abuse (sharing sexual images without consent, online stalking, racially abusive comments online); many forms are illegal; it should be reported to the police and the online service.",
+      "booklet quote": "Examples include sharing sexual photos or videos online without consent, stalking a person online, or making racially abusive comments about a person online. Many forms of cyber abuse are illegal in Australia.",
+      "suggestedQuestion": "'Which of these is an example of cyber abuse?' Options: (correct) 'Stalking a person online.' / 'Posting a review of a restaurant.' / 'Disagreeing politely in an online forum.' Second idea, using the glossary example 'should be reported to the police and the online service': 'Someone is being abused on a social media platform. Where should it be reported?' Options: (correct) 'To the police and the online service.' / 'Nowhere; online abuse is a private matter.' / 'Only to the person's employer.'"
+    },
+    {
+      "fact": "Age-of-consent application: a 20-year-old cannot have sexual relations with a 15-year-old; that is against the law in all states and territories.",
+      "booklet quote": "For example, in Australia, a 20 year old man cannot have sexual relations with a 15 year old girl, because that is against the law in all Australian states and territories.",
+      "suggestedQuestion": "Non-graphic principle. 'Sexual relations between a 20-year-old and a 15-year-old are against the law in' Options: (correct) 'every Australian state and territory.' / 'only some Australian states.' / 'no state, if both families agree.' Don't restate the age as a single number; keep '16 or 17 depending on which state or territory'."
+    },
+    {
+      "fact": "Bushfire call-out: Australians come together in times of crisis and take care of each other; multicultural communities collected donations in the 2019-20 bushfires.",
+      "booklet quote": "In Australia, we come together in times of crisis and take care of each other in good times and bad.",
+      "suggestedQuestion": "Section 'Our community'. 'During the 2019-20 bushfire season, many multicultural communities' Options: (correct) 'collected money, clothes and food to help people affected.' / 'were told they were not allowed to help.' / 'left recovery work to the government alone.' Keep it positive and don't quiz which community did what. Alternative: 'In times of crisis, Australians' => 'come together and take care of each other.'"
+    },
+    {
+      "fact": "In conclusion: democratic institutions and shared values created a peaceful, stable society; 'Citizenship is our common bond.'",
+      "booklet quote": "Our democratic institutions and shared Australian values have created our peaceful and stable society.",
+      "suggestedQuestion": "'What has created Australia's peaceful and stable society?' Options: (correct) 'Our democratic institutions and shared Australian values.' / 'An official national religion.' / 'Rule by a single political party.'"
+    },
+    {
+      "fact": "All Australian people are expected to respect, share and uphold Australian values (values overview).",
+      "booklet quote": "It is therefore very important that you understand the values that all Australian people are expected to respect, share and uphold.",
+      "suggestedQuestion": "See the p4a-031 fix: 'Australian values are expected to be respected, shared and upheld by' => 'all Australian people.' / 'new citizens only.' / 'people born in Australia only.'"
+    },
+    {
+      "fact": "Australians recognise the importance of laws in maintaining a peaceful and orderly society; all Australians are protected by the laws.",
+      "booklet quote": "All Australians are protected by our laws and legal systems. Australians recognise the importance of laws in maintaining a peaceful and orderly society.",
+      "suggestedQuestion": "Low priority. 'Australians recognise that laws are important for' => 'maintaining a peaceful and orderly society.' / 'protecting only people in power.' / 'deciding which religion people follow.'"
+    },
+    {
+      "fact": "English is an important unifying element of society, essential for economic participation and social cohesion (only the 'national language' part is tested, in p4b-020).",
+      "booklet quote": "It is essential for economic participation and social cohesion.",
+      "suggestedQuestion": "'Learning English is essential for' => 'economic participation and social cohesion.' / 'practising a religion in Australia.' / 'voting in local government elections only.'"
+    },
+    {
+      "fact": "Glossary 'values': the principles that help a person decide what is right and wrong and how to act.",
+      "booklet quote": "the principles that help a person decide what is right and wrong, and how to act in various situations",
+      "suggestedQuestion": "Low priority, glossary recall. 'Values are' => 'the principles that help a person decide what is right and wrong.' / 'the laws passed by parliament each year.' / 'the customs of a person's country of birth.'"
+    },
+    {
+      "fact": "[Covered only by official question off-17] Learning English helps you get an education and a job, and integrate into the community.",
+      "booklet quote": "It is important to learn to speak English because it helps to get an education, a job, and better integrate into the community.",
+      "suggestedQuestion": "Generated item from a different angle (official items are in the random pool but are memorisable). Scenario: 'Ana has just arrived in Australia and is learning English. How will this help her?' Options: (correct) 'It will help her get an education and a job.' / 'It means she must stop using her first language.' / 'It is needed to practise her religion.' For option b use Part 1: 'Other languages are also valued'."
+    },
+    {
+      "fact": "[Covered only by official question off-19, plus p4b-001 indirectly] Australians believe in peaceful disagreement.",
+      "booklet quote": "Australians believe in peaceful disagreement and above all the right to be safe and free from violence and intimidation.",
+      "suggestedQuestion": "Scenario with a different context from off-19 and p4b-001: 'Ravi strongly disagrees with a local council plan at a public meeting. What should he do?' Options: (correct) 'Say why he disagrees, calmly and peacefully.' / 'Shout threats at the councillors.' / 'Damage council property to make his point.'"
+    },
+    {
+      "fact": "[Covered only by official question off-20] Volunteering is a strong tradition of community service that looks out for each other and strengthens the community.",
+      "booklet quote": "In this spirit of mateship, Australia has a strong tradition of community service and volunteering - to look out for each other and strengthen the community.",
+      "suggestedQuestion": "'Australia's strong tradition of volunteering helps to' Options: (correct) 'look out for each other and strengthen the community.' / 'replace paid jobs with unpaid work.' / 'meet a legal duty that all residents have.' (p4b-016 tests a different sentence.)"
+    }
+  ]
+}

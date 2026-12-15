@@ -178,8 +178,8 @@
         },
         {
           "id": "c",
-          "text": "compulsory only in local government elections.",
-          "explanation": "The booklet says voting is compulsory in federal and state or territory elections. It is local government elections that may not be compulsory in some states."
+          "text": "compulsory only for citizens born in Australia.",
+          "explanation": "The booklet says voting is a responsibility for all Australian citizens aged 18 years or over, not only those born in Australia."
         }
       ],
       "correctOptionId": "a",
@@ -323,7 +323,7 @@
       "options": [
         {
           "id": "a",
-          "text": "listens to the evidence and decides if a person is guilty or not guilty.",
+          "text": "decides if a person is guilty or not guilty.",
           "explanation": "Correct. The booklet says a jury is a group of ordinary Australian men and women who listen to the evidence in a court case and decide if a person is guilty or not guilty."
         },
         {
@@ -333,7 +333,7 @@
         },
         {
           "id": "c",
-          "text": "decides the case without listening to the evidence in court.",
+          "text": "decides the case without hearing evidence.",
           "explanation": "The booklet says a jury listens to the evidence in a court case before deciding if a person is guilty or not guilty."
         }
       ],
@@ -422,13 +422,13 @@
         },
         {
           "id": "b",
-          "text": "at the federal level only.",
-          "explanation": "The booklet says citizens can seek election at the federal, state or territory level, not only at the federal level."
+          "text": "at the federal level, but not state level.",
+          "explanation": "The booklet says citizens can seek election at the federal, state or territory level, so the state level is also allowed."
         },
         {
           "id": "c",
-          "text": "at the local council level only.",
-          "explanation": "The booklet says citizens can seek election to parliament at the federal, state or territory level, not at local council level."
+          "text": "at the state level, but not federal level.",
+          "explanation": "The booklet says citizens can seek election at the federal, state or territory level, so the federal level is also allowed."
         }
       ],
       "correctOptionId": "a",
@@ -517,7 +517,7 @@
         {
           "id": "b",
           "text": "always needed.",
-          "explanation": "The booklet says Australian citizens are free to return to Australia without the need for a visa, so a visa is not always needed."
+          "explanation": "The booklet says Australian citizens are free to return to Australia without the need for a visa, so a visa is not needed."
         },
         {
           "id": "c",
@@ -770,8 +770,8 @@
         },
         {
           "id": "c",
-          "text": "run by religious leaders.",
-          "explanation": "Religious laws have no legal status, and Australian law prevails over religious practice. The booklet does not describe religious leaders running the courts."
+          "text": "controlled by the government.",
+          "explanation": "The booklet says courts and judges are independent of parliament and government, so the government does not control them."
         }
       ],
       "correctOptionId": "a",
@@ -796,13 +796,13 @@
         },
         {
           "id": "b",
-          "text": "Australian Defence Force (the Army, Navy and Air Force).",
+          "text": "Australian Defence Force.",
           "explanation": "The booklet lists the Australian Defence Force separately. Services Australia and the ATO are Australian Government agencies in the Australian Public Service."
         },
         {
           "id": "c",
-          "text": "local council, which also collects taxes.",
-          "explanation": "Local councils collect taxes for services, but the booklet names Services Australia and the ATO as jobs in the Australian Public Service, not local councils."
+          "text": "local government.",
+          "explanation": "Services Australia and the ATO are Australian Government agencies. The booklet names them as jobs in the Australian Public Service, not in local government."
         }
       ],
       "correctOptionId": "a",
@@ -838,7 +838,7 @@
       ],
       "correctOptionId": "a",
       "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
-      "sourceQuote": "Australian citizens who are aged 18 years or over",
+      "sourceQuote": "Australian citizens who are aged 18 years or over, and who are not dual citizens, can seek election to parliament",
       "keyFact": "To seek election to parliament, an Australian citizen must be aged 18 years or over and not a dual citizen.",
       "origin": "generated",
       "difficulty": 1
@@ -880,22 +880,22 @@
       "isValues": false,
       "topic": "p2-privileges-travel-descent",
       "section": "Apply for children born overseas to become Australian citizens by descent",
-      "prompt": "Australian citizens can apply for their child born overseas to become",
+      "prompt": "For their child born overseas, Australian citizens can",
       "options": [
         {
           "id": "a",
-          "text": "an Australian citizen by descent.",
+          "text": "apply for citizenship by descent.",
           "explanation": "Correct. The booklet says Australian citizens can apply for their child born overseas to become an Australian citizen by descent."
         },
         {
           "id": "b",
-          "text": "a dual citizen without applying.",
-          "explanation": "The booklet describes the child becoming a citizen by descent through an application, so it does not happen without applying."
+          "text": "have the child seek election to parliament.",
+          "explanation": "The booklet says only Australian citizens aged 18 years or over, who are not dual citizens, can seek election to parliament. It does not link this to a child born overseas."
         },
         {
           "id": "c",
-          "text": "a citizen by seeking election to parliament.",
-          "explanation": "The booklet describes seeking election to parliament as a separate privilege. It does not link it to citizenship by descent."
+          "text": "get the child a passport without citizenship.",
+          "explanation": "The booklet lists applying for an Australian passport as a privilege of Australian citizenship, so it is not available without citizenship."
         }
       ],
       "correctOptionId": "a",
@@ -942,21 +942,21 @@
       "isValues": false,
       "topic": "p2-privileges-travel-descent",
       "section": "Ask for consular assistance from an Australian official while overseas",
-      "prompt": "Consular help overseas comes from an Australian",
+      "prompt": "While overseas, Australian citizens can ask for help at an Australian",
       "options": [
         {
           "id": "a",
           "text": "embassy, high commission or consulate.",
-          "explanation": "Correct. The booklet says that in many countries, Australia has an embassy, high commission or consulate."
+          "explanation": "Correct. The booklet says that in many countries, Australia has an embassy, high commission or consulate, where citizens can ask for help."
         },
         {
           "id": "b",
-          "text": "Australian Electoral Commission office.",
-          "explanation": "The booklet says the Australian Electoral Commission is responsible for conducting federal elections and referendums, not for consular help."
+          "text": "Electoral Commission office.",
+          "explanation": "The booklet says the Australian Electoral Commission is responsible for federal elections and referendums, not for consular help."
         },
         {
           "id": "c",
-          "text": "Australian Taxation Office branch.",
+          "text": "Taxation Office branch.",
           "explanation": "The Australian Taxation Office collects tax. The booklet says consular help comes from an embassy, high commission or consulate."
         }
       ],
@@ -977,17 +977,17 @@
       "options": [
         {
           "id": "a",
-          "text": "Government-funded healthcare and education.",
+          "text": "Healthcare and education.",
           "explanation": "Correct. The booklet says taxes are spent on services including government-funded healthcare and education."
         },
         {
           "id": "b",
-          "text": "Private religious ceremonies and festivals.",
+          "text": "Private religious ceremonies.",
           "explanation": "The booklet lists what taxes are spent on: government-funded healthcare and education, defence, roads and railways, and social security. Religious ceremonies are not among them."
         },
         {
           "id": "c",
-          "text": "Membership fees for political parties.",
+          "text": "Political party membership fees.",
           "explanation": "The booklet lists what taxes are spent on: government-funded healthcare and education, defence, roads and railways, and social security. Party fees are not among them."
         }
       ],
@@ -1013,13 +1013,13 @@
         },
         {
           "id": "b",
-          "text": "The Australian Electoral Commission, which is independent of the government.",
-          "explanation": "The booklet names the ATO, state and territory governments and local councils as tax collectors, not the Australian Electoral Commission."
+          "text": "Political parties and trade unions.",
+          "explanation": "The booklet names only the ATO, state and territory governments and local councils as tax collectors. It does not name political parties or trade unions."
         },
         {
           "id": "c",
-          "text": "Services Australia, which delivers health and welfare payments.",
-          "explanation": "The booklet describes Services Australia as delivering health, social and welfare payments and services. State and territory governments and local councils collect taxes."
+          "text": "Courts and the Australian Electoral Commission.",
+          "explanation": "The booklet names only the ATO, state and territory governments and local councils as tax collectors. Courts and the Australian Electoral Commission are not named as tax collectors."
         }
       ],
       "correctOptionId": "a",
@@ -1035,22 +1035,22 @@
       "isValues": false,
       "topic": "p2-participation-and-tax",
       "section": "The Australian Taxation Office (ATO)",
-      "prompt": "The Australian Taxation Office (ATO) manages",
+      "prompt": "Which Australian Government agency manages the superannuation system?",
       "options": [
         {
           "id": "a",
-          "text": "the tax and superannuation systems.",
-          "explanation": "Correct. The glossary defines the ATO as an Australian Government agency that manages the tax and superannuation systems that support and fund services for Australians."
+          "text": "The Australian Taxation Office.",
+          "explanation": "Correct. The glossary defines the ATO as an Australian Government agency that manages the tax and superannuation systems."
         },
         {
           "id": "b",
-          "text": "Medicare and Centrelink.",
-          "explanation": "Medicare and Centrelink are delivered through Services Australia, not the ATO. The glossary says the ATO manages the tax and superannuation systems."
+          "text": "Services Australia.",
+          "explanation": "The glossary says Services Australia delivers health, social and welfare payments and services. It does not say Services Australia manages superannuation."
         },
         {
           "id": "c",
-          "text": "defence forces and border security.",
-          "explanation": "The glossary says the ATO manages the tax and superannuation systems. It does not manage defence forces or border security."
+          "text": "The Australian Electoral Commission.",
+          "explanation": "The AEC conducts federal elections and referendums and maintains the electoral roll. The booklet gives it no role in superannuation."
         }
       ],
       "correctOptionId": "a",
@@ -1106,13 +1106,13 @@
         },
         {
           "id": "b",
-          "text": "stay out of political life.",
-          "explanation": "The booklet says citizens can actively participate in political life, so staying out of it is not what Australia encourages."
+          "text": "leave community work to the government.",
+          "explanation": "The booklet says you can volunteer to do social and community work, so community work is not left to the government."
         },
         {
           "id": "c",
-          "text": "avoid joining community organisations.",
-          "explanation": "The booklet says you can join neighbourhood and local community organisations, so avoiding them is not what Australia encourages."
+          "text": "leave political life to politicians.",
+          "explanation": "The booklet says you can actively participate in political life, so political life is not left only to politicians."
         }
       ],
       "correctOptionId": "a",

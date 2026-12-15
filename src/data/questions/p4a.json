@@ -12,8 +12,8 @@
       "options": [
         {
           "id": "a",
-          "text": "tradition, obedience, rank, secrecy and inherited privilege.",
-          "explanation": "The booklet does not give tradition, obedience, rank, secrecy or inherited privilege as the basis of Australian values. It names freedom, respect, fairness and equality of opportunity."
+          "text": "tradition, duty, social rank and inherited status.",
+          "explanation": "The booklet does not give tradition, duty, social rank or inherited status as the basis of Australian values. It names freedom, respect, fairness and equality of opportunity."
         },
         {
           "id": "b",
@@ -22,8 +22,8 @@
         },
         {
           "id": "c",
-          "text": "wealth, power, status, fame and personal connections.",
-          "explanation": "Wealth, power, status, fame and personal connections are not the basis of Australian values. The booklet names freedom, respect, fairness and equality of opportunity."
+          "text": "wealth, family connections, personal status and luck.",
+          "explanation": "Wealth, family connections, personal status and luck are not the basis of Australian values. The booklet names freedom, respect, fairness and equality of opportunity."
         }
       ],
       "correctOptionId": "b",
@@ -193,31 +193,31 @@
       "part": 4,
       "isValues": true,
       "topic": "p4-rule-of-law",
-      "section": "The Rule of Law",
-      "prompt": "Priya's manager says he is too important to follow a law. What is correct?",
+      "section": "Rule of Law",
+      "prompt": "Under the Rule of Law, the government",
       "options": [
         {
           "id": "a",
-          "text": "Managers may ignore a law if they hold a senior position.",
-          "explanation": "The booklet says everyone, including people who hold positions of power, must obey Australia's laws, so seniority does not allow ignoring a law."
+          "text": "may set aside laws it does not like.",
+          "explanation": "The booklet says no person or group is above the law, and the glossary says the government is bound by the law like everyone else. It may not set aside laws it dislikes."
         },
         {
           "id": "b",
-          "text": "Only the police must obey Australia's laws, not managers.",
-          "explanation": "The booklet says everyone must obey Australia's laws, including business people, so managers must obey them too."
+          "text": "is bound by the law, like all people.",
+          "explanation": "Correct. The glossary says that under the Rule of Law all people, including citizens and the government, are bound by the law."
         },
         {
           "id": "c",
-          "text": "Everyone, including those in power, must obey Australia's laws.",
-          "explanation": "Correct. The booklet says everyone, including people who hold positions of power in the Australian community, must obey Australia's laws."
+          "text": "makes the laws but need not obey them.",
+          "explanation": "The glossary says all people, including citizens and the government, are bound by the law, so making laws does not put the government above them."
         }
       ],
-      "correctOptionId": "c",
-      "sourceFile": "part2-democratic-beliefs-rights-liberties.md",
-      "sourceQuote": "Everyone, including people who hold positions of power in the Australian community, must obey Australia's laws.",
-      "keyFact": "Everyone, including people who hold positions of power, must obey Australia's laws.",
+      "correctOptionId": "b",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "all people, including citizens and the government, are bound by the law",
+      "keyFact": "Under the Rule of Law, all people, including citizens and the government, are bound by the law.",
       "origin": "generated",
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": "p4a-006",
@@ -229,17 +229,17 @@
       "options": [
         {
           "id": "a",
-          "text": "are excused if the act is part of their culture.",
+          "text": "are excused because of their culture.",
           "explanation": "Culture is not an excuse. The booklet says Australian laws apply regardless of your background or culture."
         },
         {
           "id": "b",
-          "text": "will face penalties.",
+          "text": "will face penalties under Australian law.",
           "explanation": "Correct. The booklet says everybody should obey the law and not break it at any time, otherwise they will face penalties."
         },
         {
           "id": "c",
-          "text": "are exempt if their religion allows the act.",
+          "text": "are exempt because of their religion.",
           "explanation": "Religion does not exempt anyone. The booklet says Australian law must be followed by everyone, including where it differs from religious laws."
         }
       ],
@@ -420,13 +420,13 @@
         },
         {
           "id": "b",
-          "text": "They may meet only in private homes, with written government approval.",
-          "explanation": "The booklet says people are free to meet in public or private places, so meetings are not limited to private homes."
+          "text": "They may meet only in private homes, never in public places.",
+          "explanation": "The booklet says people are free to meet in public places for social or political discussion, so they are not limited to private homes."
         },
         {
           "id": "c",
-          "text": "They may meet in a park only if the local council approves it first.",
-          "explanation": "The booklet says people are free to meet in public places for social or political discussion. It does not require council approval first."
+          "text": "They may meet only if the government gives written approval.",
+          "explanation": "The booklet says people are free to meet in public or private places for social or political discussion. It sets no requirement for government approval."
         }
       ],
       "correctOptionId": "a",
@@ -442,25 +442,25 @@
       "isValues": true,
       "topic": "p4-freedom-of-speech",
       "section": "Freedom of speech",
-      "prompt": "Why are Australians allowed to protest peacefully against the government?",
+      "prompt": "Australians are allowed to protest peacefully against the government because",
       "options": [
         {
           "id": "a",
-          "text": "Because the government must approve each protest first.",
-          "explanation": "The booklet gives the reason as tolerance of peaceful public protest, which is part of democracy, not government approval."
-        },
-        {
-          "id": "b",
-          "text": "Tolerance of peaceful public protest is an essential part of democracy.",
+          "text": "tolerance of peaceful public protest is an essential part of democracy.",
           "explanation": "Correct. The booklet says Australians may protest peacefully because tolerance of peaceful public protest is an essential part of democracy."
         },
         {
+          "id": "b",
+          "text": "the government must approve each protest before it takes place.",
+          "explanation": "The booklet gives the reason as tolerance of peaceful public protest being an essential part of democracy. It sets no approval requirement."
+        },
+        {
           "id": "c",
-          "text": "Because protest is a way to avoid obeying the law.",
-          "explanation": "The booklet says all protests must be within the law, so protest is not a way to avoid obeying it."
+          "text": "protests are exempt from the laws that apply to everyone else.",
+          "explanation": "The booklet says all protests must be within the law: they must be peaceful, and must not injure any person or damage property. Protests are not exempt."
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
       "sourceQuote": "Australians are allowed to peacefully protest against the actions of the government, because tolerance of peaceful public protest is an essential part of democracy.",
       "keyFact": "Tolerance of peaceful public protest is an essential part of democracy.",
@@ -586,7 +586,7 @@
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "Newspapers, television and radio outlets have the same freedom.",
+      "sourceQuote": "People are also free to say and write what they think about any topic and to discuss their ideas with others. Newspapers, television and radio outlets have the same freedom.",
       "keyFact": "Newspapers, television and radio outlets in Australia have the same freedom as other people.",
       "origin": "generated",
       "difficulty": 2
@@ -659,22 +659,22 @@
       "isValues": true,
       "topic": "p4-freedom-of-association",
       "section": "Freedom of association",
-      "prompt": "In Australia, joining an organisation is",
+      "prompt": "Felix's friends insist he join their sports club. What is correct?",
       "options": [
         {
           "id": "a",
-          "text": "voluntary, and no one can be compelled to join.",
+          "text": "He is free to decide; he cannot be compelled to join.",
           "explanation": "Correct. The booklet says people are free to join any legal organisation, and individuals cannot be compelled to join one."
         },
         {
           "id": "b",
-          "text": "required if a government department approves it.",
-          "explanation": "The booklet says individuals cannot be compelled to join an organisation, so a department's approval does not make joining required."
+          "text": "He must join, because all his friends are members.",
+          "explanation": "The booklet says individuals cannot be compelled to join an organisation, whatever their friends do."
         },
         {
           "id": "c",
-          "text": "required if a person's family wants it.",
-          "explanation": "The booklet says individuals cannot be compelled to join an organisation, so a family's wishes do not make joining required."
+          "text": "He may join only with his family's permission.",
+          "explanation": "The booklet says people are free to join any legal organisation and cannot be compelled to join one. It sets no requirement for family permission."
         }
       ],
       "correctOptionId": "a",
@@ -682,7 +682,7 @@
       "sourceQuote": "In Australia, people are free to join or leave any group voluntarily as long as it is within the law. People are free to join any legal organisation, such as a political party, trade union, religious, cultural or social group. Individuals cannot be compelled to join an organisation or forced to leave it.",
       "keyFact": "Individuals in Australia cannot be compelled to join an organisation, and joining is voluntary.",
       "origin": "generated",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": "p4a-017",
@@ -710,7 +710,7 @@
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "This means they must be peaceful, and must not injure any person or damage property.",
+      "sourceQuote": "Australians can gather freely with others, including to protest against a government action or an organisation. However, all protests must be within the law. This means they must be peaceful, and must not injure any person or damage property.",
       "keyFact": "Protests in Australia must be peaceful and must not injure any person or damage property.",
       "origin": "generated",
       "difficulty": 3
@@ -752,16 +752,16 @@
       "isValues": true,
       "topic": "p4-freedom-of-religion",
       "section": "Freedom of religion",
-      "prompt": "In Australia, religious laws",
+      "prompt": "Under Australian law, religious laws",
       "options": [
         {
           "id": "a",
-          "text": "override Australian law for people of that faith.",
+          "text": "override Australian law for their followers.",
           "explanation": "The booklet says Australian law prevails over religious practice, so religious laws do not override it."
         },
         {
           "id": "b",
-          "text": "have no legal status.",
+          "text": "have no legal status in Australia.",
           "explanation": "Correct. The booklet says religious laws have no legal status in Australia."
         },
         {
@@ -917,7 +917,7 @@
         {
           "id": "b",
           "text": "can marry only if their religion allows it.",
-          "explanation": "The booklet says under our laws two people can marry each other, including two men or two women."
+          "explanation": "Religious laws have no legal status in Australia. Under our laws, two people can marry each other, including two men or two women."
         },
         {
           "id": "c",
@@ -942,8 +942,8 @@
       "options": [
         {
           "id": "a",
-          "text": "be given preferential treatment based on their faith or family background.",
-          "explanation": "The booklet says the law is applied so that people from different backgrounds are not given preferential treatment."
+          "text": "be treated according to the laws of their country of origin.",
+          "explanation": "The booklet says Australian laws apply to all people in Australia, regardless of background or culture."
         },
         {
           "id": "b",
@@ -952,8 +952,8 @@
         },
         {
           "id": "c",
-          "text": "be discriminated against for their background.",
-          "explanation": "The booklet says people from different backgrounds are not discriminated against, so this is wrong."
+          "text": "receive extra protection if their family has lived here longest.",
+          "explanation": "The booklet says the law is applied so that people from different backgrounds are not given preferential treatment."
         }
       ],
       "correctOptionId": "b",
@@ -1035,8 +1035,8 @@
       "options": [
         {
           "id": "a",
-          "text": "Tom must get the job, because employers usually prefer men.",
-          "explanation": "The booklet says a job should go to the person with the best skills and experience, not because of their gender."
+          "text": "Tom should get the job, because he applied first.",
+          "explanation": "The booklet says the law supports selecting the person with the best skills and experience for the job, not the first applicant."
         },
         {
           "id": "b",
@@ -1124,7 +1124,7 @@
       "isValues": true,
       "topic": "p4-gender-equality-family",
       "section": "Freedom of religion",
-      "prompt": "Leo's family insists he marry a person they have chosen. What is correct?",
+      "prompt": "Leo's family is forcing him to marry someone against his will. What is correct?",
       "options": [
         {
           "id": "a",
@@ -1159,18 +1159,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Physical violence against a partner is acceptable during an argument.",
-          "explanation": "The booklet says physical violence against a spouse or partner is never acceptable."
+          "text": "It is allowed if it happens only once.",
+          "explanation": "The booklet says physical violence against a spouse or partner is never acceptable, so a single incident is not allowed."
         },
         {
           "id": "b",
-          "text": "Physical violence against a partner is never acceptable and is a criminal offence.",
+          "text": "It is a criminal offence in Australia.",
           "explanation": "Correct. The booklet says physical violence against a spouse or partner is never acceptable and is a criminal offence in Australia."
         },
         {
           "id": "c",
-          "text": "Physical violence against a partner is a private family matter, not a crime.",
-          "explanation": "The booklet says physical violence against a spouse or partner is a criminal offence in Australia, so it is not merely a private matter."
+          "text": "It is a private matter for the couple.",
+          "explanation": "The booklet says physical violence against a spouse or partner is a criminal offence in Australia, so it is not a private matter."
         }
       ],
       "correctOptionId": "b",
@@ -1340,29 +1340,29 @@
       "part": 4,
       "isValues": true,
       "topic": "p4-gender-equality-family",
-      "section": "Loyalty to Australia",
-      "prompt": "Australian citizens who are overseas must still follow",
+      "section": "Equality of all people under the law",
+      "prompt": "In Australian courts of law, men and women are",
       "options": [
         {
           "id": "a",
-          "text": "some Australian laws, such as the law on sexual activity with a child under 16.",
-          "explanation": "Correct. The booklet says some Australian laws must be followed by citizens overseas, for example the law against sexual activity with a child under 16."
+          "text": "given rights according to gender.",
+          "explanation": "The booklet says men and women have equal rights in Australia, so rights are not given according to gender."
         },
         {
           "id": "b",
-          "text": "only the laws of the country they are visiting.",
-          "explanation": "The booklet says some Australian laws must also be followed by Australian citizens even when they are overseas."
+          "text": "treated equally by the court.",
+          "explanation": "Correct. The booklet says men and women are treated equally in courts of law."
         },
         {
           "id": "c",
-          "text": "no Australian laws once they leave Australia.",
-          "explanation": "The booklet says an Australian citizen within Australia must follow all Australian laws, and some laws still apply overseas."
+          "text": "treated according to family custom.",
+          "explanation": "Australian laws apply regardless of your background or culture, and the booklet says men and women are treated equally in courts of law."
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "Some Australian laws must also be followed by Australian citizens even when they are overseas. For example, it's illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age.",
-      "keyFact": "Some Australian laws, including the law against sexual activity with a child under 16, apply to citizens overseas.",
+      "sourceQuote": "Both men and women have equal access to education and employment, can vote at elections, stand for parliament, join the Australian Defence Force and the police force, and are treated equally in courts of law.",
+      "keyFact": "Men and women are treated equally in Australian courts of law.",
       "origin": "generated",
       "difficulty": 2
     }

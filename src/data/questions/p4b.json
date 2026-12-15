@@ -10,9 +10,21 @@
       "section": "Mutual respect and tolerance for others",
       "prompt": "Hannah's neighbour has very different political views from hers. What should Hannah do?",
       "options": [
-        { "id": "a", "text": "Listen to his views and respect them, even if she disagrees.", "explanation": "Correct. The booklet says Australia values listening to others and respecting their views and opinions, even when they are different from your own." },
-        { "id": "b", "text": "Tell him that people are not allowed to talk about politics in Australia.", "explanation": "This is not true. The booklet says Australians are free to say what they think, and people should listen to others and respect their views." },
-        { "id": "c", "text": "Threaten him until he changes his views.", "explanation": "Intimidation is not acceptable in Australia. The booklet says Australians believe in peaceful disagreement and the right to be safe and free from violence and intimidation." }
+        {
+          "id": "a",
+          "text": "Listen to his views and respect them, even if she disagrees.",
+          "explanation": "Correct. The booklet says Australia values listening to others and respecting their views and opinions, even when they are different from your own."
+        },
+        {
+          "id": "b",
+          "text": "Tell him that people are not allowed to talk about politics in Australia.",
+          "explanation": "This is not true. The booklet says Australians are free to say what they think, and people should listen to others and respect their views."
+        },
+        {
+          "id": "c",
+          "text": "Threaten him until he changes his views.",
+          "explanation": "Intimidation is not acceptable in Australia. The booklet says Australians believe in peaceful disagreement and the right to be safe and free from violence and intimidation."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -29,9 +41,21 @@
       "section": "Equality of opportunity and a 'fair go'",
       "prompt": "Emma and Tom both apply for the same accounting job. Who should get the job?",
       "options": [
-        { "id": "a", "text": "The applicant with the better skills and experience.", "explanation": "Correct. The booklet says a person should get a job based on their skills and experience, not because of their gender, wealth or ethnicity." },
-        { "id": "b", "text": "The applicant from the wealthier family.", "explanation": "The booklet says a person should not get a job because of their wealth, so family wealth is not the basis for choosing an applicant." },
-        { "id": "c", "text": "The applicant who shares the employer's background.", "explanation": "The booklet says a person should get a job based on their skills and experience, not because of their gender, wealth or ethnicity." }
+        {
+          "id": "a",
+          "text": "The applicant with the better skills and experience.",
+          "explanation": "Correct. The booklet says a person should get a job based on their skills and experience, not because of their gender, wealth or ethnicity."
+        },
+        {
+          "id": "b",
+          "text": "The applicant from the wealthier family.",
+          "explanation": "The booklet says a person should not get a job because of their wealth, so family wealth is not the basis for choosing an applicant."
+        },
+        {
+          "id": "c",
+          "text": "The applicant who shares the employer's background.",
+          "explanation": "The booklet says a person should get a job based on their skills and experience, not because of their gender, wealth or ethnicity."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -46,16 +70,28 @@
       "isValues": true,
       "topic": "p4-fair-go",
       "section": "Equality of opportunity and a 'fair go'",
-      "prompt": "In Australia, what someone achieves in life should result from",
+      "prompt": "An important aspect of fairness in Australian society is",
       "options": [
-        { "id": "a", "text": "their family wealth.", "explanation": "The booklet says what someone achieves should be a result of their hard work and talents, not family wealth." },
-        { "id": "b", "text": "their hard work and talents.", "explanation": "Correct. The booklet says what someone achieves in life should be a result of their hard work and talents." },
-        { "id": "c", "text": "their social class.", "explanation": "The booklet says people should not be limited by any kind of class distinction, so social class should not decide what someone achieves." }
+        {
+          "id": "a",
+          "text": "giving extra rights to long-established families.",
+          "explanation": "The booklet says everyone, regardless of their background, is given an equal opportunity and has the same legal rights."
+        },
+        {
+          "id": "b",
+          "text": "ensuring that everyone has the same legal rights.",
+          "explanation": "Correct. The booklet says ensuring that everyone has the same legal rights is an important aspect of fairness in Australian society."
+        },
+        {
+          "id": "c",
+          "text": "letting each community set its own laws.",
+          "explanation": "The booklet says Australian law applies to all people in Australia, regardless of background or culture."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "What someone achieves in life should be a result of their hard work and talents.",
-      "keyFact": "What someone achieves should result from their hard work and talents, not from wealth or class distinctions.",
+      "sourceQuote": "Everyone, regardless of their background, is given an equal opportunity to achieve success in life, and ensuring that everyone has the same legal rights is an important aspect of fairness in Australian society.",
+      "keyFact": "Ensuring that everyone has the same legal rights is an important aspect of fairness in Australian society.",
       "origin": "generated",
       "difficulty": 1
     },
@@ -67,9 +103,21 @@
       "section": "fair go",
       "prompt": "In Australia, a 'fair go' means that",
       "options": [
-        { "id": "a", "text": "everyone, regardless of background, gets an equal opportunity to succeed.", "explanation": "Correct. The glossary defines a fair go as everyone, regardless of their background, being given an equal opportunity to achieve success in life." },
-        { "id": "b", "text": "only people from wealthy families get the best chances to succeed.", "explanation": "A fair go is about equal opportunity, not wealth. The booklet says everyone, regardless of their background, is given an equal opportunity to achieve success in life." },
-        { "id": "c", "text": "people from certain backgrounds are given better chances to succeed.", "explanation": "The booklet says everyone, regardless of their background, is given an equal opportunity, so better chances for certain backgrounds are not a fair go." }
+        {
+          "id": "a",
+          "text": "everyone, regardless of background, gets an equal opportunity to succeed.",
+          "explanation": "Correct. The glossary defines a fair go as everyone, regardless of their background, being given an equal opportunity to achieve success in life."
+        },
+        {
+          "id": "b",
+          "text": "only people from wealthy families get the best chances to succeed.",
+          "explanation": "A fair go is about equal opportunity, not wealth. The booklet says everyone, regardless of their background, is given an equal opportunity to achieve success in life."
+        },
+        {
+          "id": "c",
+          "text": "people from certain backgrounds are given better chances to succeed.",
+          "explanation": "The booklet says everyone, regardless of their background, is given an equal opportunity, so better chances for certain backgrounds are not a fair go."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "glossary-testable-section.md",
@@ -86,9 +134,21 @@
       "section": "Equality of opportunity and a 'fair go'",
       "prompt": "Many new migrants have become leaders in Australia through",
       "options": [
-        { "id": "a", "text": "their hard work and enterprise.", "explanation": "Correct. The booklet says many new migrants have become leaders in business, their profession, the arts, public service and sport through their hard work and enterprise." },
-        { "id": "b", "text": "inherited family wealth and connections.", "explanation": "The booklet credits migrant leaders with their hard work and enterprise, not with inherited family wealth or connections." },
-        { "id": "c", "text": "special favours from the government.", "explanation": "The booklet credits migrant leaders with their hard work and enterprise, not with special favours from the government." }
+        {
+          "id": "a",
+          "text": "their hard work and enterprise.",
+          "explanation": "Correct. The booklet says many new migrants have become leaders in business, their profession, the arts, public service and sport through their hard work and enterprise."
+        },
+        {
+          "id": "b",
+          "text": "inherited family wealth and connections.",
+          "explanation": "The booklet credits migrant leaders with their hard work and enterprise, not with inherited family wealth or connections."
+        },
+        {
+          "id": "c",
+          "text": "special favours from the government.",
+          "explanation": "The booklet credits migrant leaders with their hard work and enterprise, not with special favours from the government."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -105,9 +165,21 @@
       "section": "Mutual respect and tolerance for others",
       "prompt": "In Australia, which of these is illegal?",
       "options": [
-        { "id": "a", "text": "Verbal abuse of another person.", "explanation": "Correct. The booklet says violence of any kind, including verbal and physical abuse, is illegal." },
-        { "id": "b", "text": "Peaceful disagreement with another person.", "explanation": "Peaceful disagreement is what the booklet endorses: Australians believe in peaceful disagreement and the right to be safe and free from violence and intimidation." },
-        { "id": "c", "text": "Reporting a suspected serious crime to the authorities.", "explanation": "Reporting is what the booklet asks people to do: anyone who suspects a friend or neighbour is planning a serious crime should report it to Australian government authorities as soon as possible." }
+        {
+          "id": "a",
+          "text": "Verbal abuse of another person.",
+          "explanation": "Correct. The booklet says violence of any kind, including verbal and physical abuse, is illegal."
+        },
+        {
+          "id": "b",
+          "text": "Peaceful disagreement with another person.",
+          "explanation": "Peaceful disagreement is what the booklet endorses: Australians believe in peaceful disagreement and the right to be safe and free from violence and intimidation."
+        },
+        {
+          "id": "c",
+          "text": "Reporting a suspected serious crime to the authorities.",
+          "explanation": "Reporting is what the booklet asks people to do: anyone who suspects a friend or neighbour is planning a serious crime should report it to Australian government authorities as soon as possible."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -124,9 +196,21 @@
       "section": "Mutual respect and tolerance for others",
       "prompt": "A police officer lawfully asks Jo to step aside. What should Jo do?",
       "options": [
-        { "id": "a", "text": "Refuse the lawful request, because police have no right to ask.", "explanation": "The booklet says the lawful actions of the police should be supported, so refusing a lawful request is not what Australians do." },
-        { "id": "b", "text": "Shout insults at the officer, whatever the police ask.", "explanation": "The booklet says violence of any kind, including verbal and physical abuse, is illegal, so shouting insults at an officer is not acceptable." },
-        { "id": "c", "text": "Obey the lawful request, because all Australians commit to following the law.", "explanation": "Correct. The booklet says you should obey a lawful request from the police, because all Australians commit to following the law." }
+        {
+          "id": "a",
+          "text": "Refuse the lawful request, because police have no right to ask.",
+          "explanation": "The booklet says the lawful actions of the police should be supported, so refusing a lawful request is not what Australians do."
+        },
+        {
+          "id": "b",
+          "text": "Shout insults at the officer, whatever the police ask.",
+          "explanation": "The booklet says violence of any kind, including verbal and physical abuse, is illegal, so shouting insults at an officer is not acceptable."
+        },
+        {
+          "id": "c",
+          "text": "Obey the lawful request, because all Australians commit to following the law.",
+          "explanation": "Correct. The booklet says you should obey a lawful request from the police, because all Australians commit to following the law."
+        }
       ],
       "correctOptionId": "c",
       "sourceFile": "part4-australian-values.md",
@@ -143,9 +227,21 @@
       "section": "Mutual respect and tolerance for others",
       "prompt": "In Australia, the age of sexual consent is",
       "options": [
-        { "id": "a", "text": "18 in every Australian state and territory.", "explanation": "The booklet says the age is 16 or 17 depending on the state or territory, so it is not 18 everywhere." },
-        { "id": "b", "text": "16 or 17 depending on which state or territory you reside in.", "explanation": "Correct. The booklet says the age of sexual consent is 16 or 17 depending on which state or territory you reside in." },
-        { "id": "c", "text": "14 in every Australian state and territory.", "explanation": "The booklet says the age varies, being 16 or 17 depending on the state or territory, so it is not 14 everywhere." }
+        {
+          "id": "a",
+          "text": "18 in every Australian state and territory.",
+          "explanation": "The booklet says the age is 16 or 17 depending on the state or territory, so it is not 18 everywhere."
+        },
+        {
+          "id": "b",
+          "text": "16 or 17 depending on which state or territory you reside in.",
+          "explanation": "Correct. The booklet says the age of sexual consent is 16 or 17 depending on which state or territory you reside in."
+        },
+        {
+          "id": "c",
+          "text": "18 or 19 depending on which state or territory you reside in.",
+          "explanation": "The booklet says the age of sexual consent is 16 or 17 depending on which state or territory you reside in, not 18 or 19."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
@@ -160,11 +256,23 @@
       "isValues": true,
       "topic": "p4-mutual-respect",
       "section": "Mutual respect and tolerance for others",
-      "prompt": "Ben's coworker holds different opinions and personal choices from his. What should Ben do?",
+      "prompt": "Ben's coworkers mock a colleague for her personal choices. What should Ben remember?",
       "options": [
-        { "id": "a", "text": "Demand that the coworker change their opinions and choices at once.", "explanation": "Demanding change ignores the coworker's freedom and choices. The booklet says individuals must respect the freedom and dignity of others, and their opinions and choices." },
-        { "id": "b", "text": "Respect the coworker's freedom, dignity, opinions and choices.", "explanation": "Correct. The booklet says individuals must respect the freedom and dignity of others, and their opinions and choices." },
-        { "id": "c", "text": "Treat the coworker with contempt because they are different.", "explanation": "Contempt for someone because they are different is contrary to respect. The booklet says individuals must respect the freedom and dignity of others." }
+        {
+          "id": "a",
+          "text": "Mocking is fine if her choices seem unusual.",
+          "explanation": "The booklet says individuals must respect the freedom and dignity of others, and their opinions and choices, so mocking a person for her choices is not fine."
+        },
+        {
+          "id": "b",
+          "text": "Everyone must respect the freedom and dignity of others.",
+          "explanation": "Correct. The booklet says individuals must respect the freedom and dignity of others, and their opinions and choices."
+        },
+        {
+          "id": "c",
+          "text": "Respect is owed only to people who agree with us.",
+          "explanation": "The booklet says people should be tolerant of each other where they disagree, so respect is not owed only to people who agree."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
@@ -181,9 +289,21 @@
       "section": "respect",
       "prompt": "To respect someone means to",
       "options": [
-        { "id": "a", "text": "agree with every opinion they hold, whatever it is.", "explanation": "Respect does not require agreement. The glossary defines respect as showing consideration for someone as a person, or a decision they have made." },
-        { "id": "b", "text": "never question any decision they make.", "explanation": "Respect does not mean never questioning a decision. The booklet says Australians believe in peaceful disagreement." },
-        { "id": "c", "text": "show consideration for someone as a person, or a decision they have made.", "explanation": "Correct. The glossary defines respect as showing consideration for someone as a person, or a decision they have made." }
+        {
+          "id": "a",
+          "text": "agree with every opinion they hold, whatever it is.",
+          "explanation": "Respect does not require agreement. The glossary defines respect as showing consideration for someone as a person, or a decision they have made."
+        },
+        {
+          "id": "b",
+          "text": "never question any decision that they make.",
+          "explanation": "Respect does not mean never questioning a decision. The booklet says Australians believe in peaceful disagreement."
+        },
+        {
+          "id": "c",
+          "text": "show consideration for them, or for a decision they made.",
+          "explanation": "Correct. The glossary defines respect as showing consideration for someone as a person, or a decision they have made."
+        }
       ],
       "correctOptionId": "c",
       "sourceFile": "glossary-testable-section.md",
@@ -200,9 +320,21 @@
       "section": "Mutual respect and tolerance for others",
       "prompt": "At a sporting event, a spectator makes racially abusive comments. This is",
       "options": [
-        { "id": "a", "text": "a matter of personal opinion that others must accept.", "explanation": "The booklet includes racially abusive comments at a sporting event within racism, which has no place in Australia. It is not a matter of opinion." },
-        { "id": "b", "text": "racism, which has no place in Australia.", "explanation": "Correct. The booklet says racism has no place in Australia, and this includes making racially abusive comments in a public place or at a sporting event." },
-        { "id": "c", "text": "acceptable because it happens at a sporting event, where people cheer for their team.", "explanation": "The booklet says making racially abusive comments at a sporting event is racism, which has no place in Australia." }
+        {
+          "id": "a",
+          "text": "a matter of personal opinion that others must accept.",
+          "explanation": "The booklet includes racially abusive comments at a sporting event within racism, which has no place in Australia. It is not a matter of opinion."
+        },
+        {
+          "id": "b",
+          "text": "racism, which has no place in Australia.",
+          "explanation": "Correct. The booklet says racism has no place in Australia, and this includes making racially abusive comments in a public place or at a sporting event."
+        },
+        {
+          "id": "c",
+          "text": "acceptable because it happens at a sporting event, where people cheer for their team.",
+          "explanation": "The booklet says making racially abusive comments at a sporting event is racism, which has no place in Australia."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
@@ -219,9 +351,21 @@
       "section": "Mutual respect and tolerance for others",
       "prompt": "Which statement about racism is correct?",
       "options": [
-        { "id": "a", "text": "Racism is acceptable if it is meant as a joke.", "explanation": "The booklet says racism has no place in Australia, so it is not acceptable in Australia." },
-        { "id": "b", "text": "Racism is a private matter for each family.", "explanation": "The booklet says racism has no place in Australia. It is not a private matter for each family." },
-        { "id": "c", "text": "Racism has no place in Australia.", "explanation": "Correct. The booklet says racism has no place in Australia, including creating or sharing racially offensive material online." }
+        {
+          "id": "a",
+          "text": "Racism is acceptable if it is meant as a joke.",
+          "explanation": "The booklet says racism has no place in Australia, so it is not acceptable in Australia."
+        },
+        {
+          "id": "b",
+          "text": "Racism is a private matter for each family.",
+          "explanation": "The booklet says racism has no place in Australia. It is not a private matter for each family."
+        },
+        {
+          "id": "c",
+          "text": "Racism has no place in Australia.",
+          "explanation": "Correct. The booklet says racism has no place in Australia, including creating or sharing racially offensive material online."
+        }
       ],
       "correctOptionId": "c",
       "sourceFile": "part4-australian-values.md",
@@ -238,9 +382,21 @@
       "section": "Australian Human Rights Commission",
       "prompt": "Incidents of racism can be reported to",
       "options": [
-        { "id": "a", "text": "the Australian Human Rights Commission.", "explanation": "Correct. The glossary says incidents of racism can be reported to the Australian Human Rights Commission." },
-        { "id": "b", "text": "the Australian Electoral Commission.", "explanation": "The booklet describes the Australian Electoral Commission as the agency that conducts federal elections and referendums. It is not the body named for reporting racism." },
-        { "id": "c", "text": "nobody, because racism is a private matter.", "explanation": "Racism has no place in Australia, and the glossary says incidents can be reported to the Australian Human Rights Commission." }
+        {
+          "id": "a",
+          "text": "the Australian Human Rights Commission.",
+          "explanation": "Correct. The glossary says incidents of racism can be reported to the Australian Human Rights Commission."
+        },
+        {
+          "id": "b",
+          "text": "the Australian Electoral Commission.",
+          "explanation": "The booklet describes the Australian Electoral Commission as the agency that conducts federal elections and referendums. It is not the body named for reporting racism."
+        },
+        {
+          "id": "c",
+          "text": "nobody, because racism is a private matter.",
+          "explanation": "Racism has no place in Australia, and the glossary says incidents can be reported to the Australian Human Rights Commission."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "glossary-testable-section.md",
@@ -257,9 +413,21 @@
       "section": "Making a contribution",
       "prompt": "Australians expect everyone living in Australia to",
       "options": [
-        { "id": "a", "text": "take part only in groups from their own background.", "explanation": "The booklet says Australians expect everyone living in Australia to participate in our society, not only within their own background group." },
-        { "id": "b", "text": "participate in our society and make a contribution to our community.", "explanation": "Correct. The booklet says Australians expect everyone living in Australia to participate in our society and make a contribution to our community." },
-        { "id": "c", "text": "leave community life to others and not contribute.", "explanation": "The booklet says Australians expect everyone living in Australia to make a contribution to our community, so leaving community life to others is not expected." }
+        {
+          "id": "a",
+          "text": "take part only in groups from their own background.",
+          "explanation": "The booklet says Australians expect everyone living in Australia to participate in our society, not only within their own background group."
+        },
+        {
+          "id": "b",
+          "text": "participate in society and contribute to the community.",
+          "explanation": "Correct. The booklet says Australians expect everyone living in Australia to participate in our society and make a contribution to our community."
+        },
+        {
+          "id": "c",
+          "text": "leave community life to others and not contribute.",
+          "explanation": "The booklet says Australians expect everyone living in Australia to make a contribution to our community, so leaving community life to others is not expected."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
@@ -276,9 +444,21 @@
       "section": "Making a contribution",
       "prompt": "Lucas can work but expects others to pay all his living costs. He should",
       "options": [
-        { "id": "a", "text": "try to support himself and his family.", "explanation": "Correct. The booklet says everyone has a responsibility to try and support themselves and their families when they are able to do so." },
-        { "id": "b", "text": "rely on others, since that is his right.", "explanation": "The booklet says everyone has a responsibility to try and support themselves when able, so relying on others is not what is expected of Lucas." },
-        { "id": "c", "text": "wait until someone offers to pay his costs.", "explanation": "Lucas is able to work, so waiting for others to pay does not meet the booklet's responsibility to try and support himself and his family." }
+        {
+          "id": "a",
+          "text": "try to support himself and his family.",
+          "explanation": "Correct. The booklet says everyone has a responsibility to try and support themselves and their families when they are able to do so."
+        },
+        {
+          "id": "b",
+          "text": "rely on others, since that is his right.",
+          "explanation": "The booklet says everyone has a responsibility to try and support themselves when able, so relying on others is not what is expected of Lucas."
+        },
+        {
+          "id": "c",
+          "text": "wait until someone offers to pay his costs.",
+          "explanation": "Lucas is able to work, so waiting for others to pay does not meet the booklet's responsibility to try and support himself and his family."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -293,11 +473,23 @@
       "isValues": true,
       "topic": "p4-mateship-volunteering",
       "section": "Compassion for those in need",
-      "prompt": "Maria has free weekends and wants to be more involved in her community. Volunteering is a great opportunity to",
+      "prompt": "Maria wants to volunteer at weekends. Volunteering is a great opportunity to",
       "options": [
-        { "id": "a", "text": "earn large amounts of money.", "explanation": "A volunteer gives their time without expecting payment, so volunteering is not a way to earn money. The booklet says it is an opportunity to share knowledge and learn new skills." },
-        { "id": "b", "text": "avoid contact with the local community.", "explanation": "The booklet says volunteering increases your integration into and sense of belonging to the Australian community, which is the opposite of avoiding it." },
-        { "id": "c", "text": "share knowledge and learn new skills.", "explanation": "Correct. The booklet says volunteering is a great opportunity to share knowledge, learn new skills, and increase your integration into and sense of belonging to the Australian community." }
+        {
+          "id": "a",
+          "text": "replace paid work and earn an income.",
+          "explanation": "The glossary defines a volunteer as a person who gives their time without expecting payment, so volunteering does not replace paid work."
+        },
+        {
+          "id": "b",
+          "text": "meet a legal duty that all residents have.",
+          "explanation": "The booklet describes volunteering as a great opportunity for you. It does not describe it as a legal duty."
+        },
+        {
+          "id": "c",
+          "text": "share knowledge and learn new skills.",
+          "explanation": "Correct. The booklet says volunteering is a great opportunity to share knowledge, learn new skills, and increase your integration into and sense of belonging to the Australian community."
+        }
       ],
       "correctOptionId": "c",
       "sourceFile": "part4-australian-values.md",
@@ -314,9 +506,21 @@
       "section": "volunteer",
       "prompt": "Nina helps at a food bank every weekend and expects no payment. She is",
       "options": [
-        { "id": "a", "text": "a contractor, who is hired for a fixed task.", "explanation": "Nina does not expect payment. The glossary defines a volunteer as a person who gives their time without expecting payment, so contractor does not fit." },
-        { "id": "b", "text": "a volunteer, who gives their time without expecting payment.", "explanation": "Correct. The glossary defines a volunteer as a person who gives their time to a person or organisation without expecting payment." },
-        { "id": "c", "text": "a paid employee, who works for a regular wage.", "explanation": "Nina does not expect payment. The glossary defines a volunteer as a person who gives their time without expecting payment, not someone paid a regular wage." }
+        {
+          "id": "a",
+          "text": "a contractor.",
+          "explanation": "Nina does not expect payment. The glossary defines a volunteer as a person who gives their time without expecting payment, so contractor does not fit."
+        },
+        {
+          "id": "b",
+          "text": "a volunteer.",
+          "explanation": "Correct. The glossary defines a volunteer as a person who gives their time to a person or organisation without expecting payment."
+        },
+        {
+          "id": "c",
+          "text": "a paid employee.",
+          "explanation": "Nina does not expect payment. The glossary defines a volunteer as a person who gives their time without expecting payment, not someone paid a regular wage."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "glossary-testable-section.md",
@@ -333,9 +537,21 @@
       "section": "Compassion for those in need",
       "prompt": "Helen's neighbour is sick and lives alone. In the spirit of mateship, Helen could",
       "options": [
-        { "id": "a", "text": "visit the neighbour to check on them.", "explanation": "Correct. The booklet gives visiting someone who is sick, frail or lonely as an example of mateship, helping each other in times of need." },
-        { "id": "b", "text": "ignore the neighbour, as it is a private matter.", "explanation": "Mateship means we help each other in times of need. The booklet does not support ignoring someone who is sick." },
-        { "id": "c", "text": "charge the neighbour for each small favour.", "explanation": "Mateship means helping each other in times of need. The booklet's examples of mateship are acts of helping others, not paid services." }
+        {
+          "id": "a",
+          "text": "visit the neighbour to check on them.",
+          "explanation": "Correct. The booklet gives visiting someone who is sick, frail or lonely as an example of mateship, helping each other in times of need."
+        },
+        {
+          "id": "b",
+          "text": "ignore the neighbour, as it is a private matter.",
+          "explanation": "Mateship means we help each other in times of need. The booklet does not support ignoring someone who is sick."
+        },
+        {
+          "id": "c",
+          "text": "charge the neighbour for each small favour.",
+          "explanation": "Mateship means helping each other in times of need. The booklet's examples of mateship are acts of helping others, not paid services."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -352,9 +568,21 @@
       "section": "mateship",
       "prompt": "Mateship means",
       "options": [
-        { "id": "a", "text": "competing with others for personal gain, whatever it costs them.", "explanation": "The glossary defines mateship as helping and receiving help from others, especially in difficult times, not competing for personal gain." },
-        { "id": "b", "text": "helping only members of your own family.", "explanation": "Mateship is about helping and receiving help from others, not only within one's own family." },
-        { "id": "c", "text": "helping and receiving help from others, especially in difficult times.", "explanation": "Correct. The glossary defines mateship as helping and receiving help from others, especially in difficult times." }
+        {
+          "id": "a",
+          "text": "competing with others for personal gain, whatever it costs them.",
+          "explanation": "The glossary defines mateship as helping and receiving help from others, especially in difficult times, not competing for personal gain."
+        },
+        {
+          "id": "b",
+          "text": "helping only members of your own family.",
+          "explanation": "Mateship is about helping and receiving help from others, not only within one's own family."
+        },
+        {
+          "id": "c",
+          "text": "helping and receiving help from others, especially in difficult times.",
+          "explanation": "Correct. The glossary defines mateship as helping and receiving help from others, especially in difficult times."
+        }
       ],
       "correctOptionId": "c",
       "sourceFile": "glossary-testable-section.md",
@@ -369,11 +597,23 @@
       "isValues": true,
       "topic": "p4-english",
       "section": "English as the national language",
-      "prompt": "Australian society values English as",
+      "prompt": "Australian society values English as the national language and as",
       "options": [
-        { "id": "a", "text": "a language that Australian society does not value.", "explanation": "The booklet says Australian society values the English language as the national language and an important unifying element of society." },
-        { "id": "b", "text": "the national language of Australia.", "explanation": "Correct. The booklet says Australian society values the English language as the national language of Australia, and people living in Australia should make an effort to learn it." },
-        { "id": "c", "text": "a language used only in government offices.", "explanation": "The booklet describes English as the national language and an important unifying element of society, not one limited to government offices." }
+        {
+          "id": "a",
+          "text": "a language needed only for government work.",
+          "explanation": "The booklet says English helps people get an education and a job, and is an important unifying element of society, not a language needed only for government work."
+        },
+        {
+          "id": "b",
+          "text": "an important unifying element of society.",
+          "explanation": "Correct. The booklet says Australian society values the English language as the national language of Australia, and as an important unifying element of society."
+        },
+        {
+          "id": "c",
+          "text": "a language required only of new migrants.",
+          "explanation": "The booklet says people living in Australia should make an effort to learn English, not only new migrants."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
@@ -390,9 +630,21 @@
       "section": "English as the national language",
       "prompt": "Daniel is applying for citizenship and has a native language other than English. He must",
       "options": [
-        { "id": "a", "text": "undertake to make reasonable efforts to learn English.", "explanation": "Correct. The booklet says applicants for citizenship must undertake to make reasonable efforts to learn the English language, if it is not their native language." },
-        { "id": "b", "text": "wait until after citizenship to start learning English.", "explanation": "The booklet says applicants must undertake to make reasonable efforts to learn English, so waiting until after citizenship does not meet the requirement." },
-        { "id": "c", "text": "make no effort, since English is optional for applicants.", "explanation": "English is not optional for applicants. The booklet says they must undertake to make reasonable efforts to learn it, if it is not their native language." }
+        {
+          "id": "a",
+          "text": "undertake to make reasonable efforts to learn English.",
+          "explanation": "Correct. The booklet says applicants for citizenship must undertake to make reasonable efforts to learn the English language, if it is not their native language."
+        },
+        {
+          "id": "b",
+          "text": "wait until after citizenship to start learning English.",
+          "explanation": "The booklet says applicants must undertake to make reasonable efforts to learn English, so waiting until after citizenship does not meet the requirement."
+        },
+        {
+          "id": "c",
+          "text": "make no effort, since English is optional for applicants.",
+          "explanation": "English is not optional for applicants. The booklet says they must undertake to make reasonable efforts to learn it, if it is not their native language."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -409,9 +661,21 @@
       "section": "integration",
       "prompt": "Ruth moves to Australia, joins local clubs and adapts to her new society. This is called",
       "options": [
-        { "id": "a", "text": "isolation.", "explanation": "Joining local clubs and adapting to a new society is the opposite of isolation. The glossary defines integration as the process of adaptation by migrants so they can participate and contribute." },
-        { "id": "b", "text": "integration.", "explanation": "Correct. The glossary defines integration as the process of adaptation by migrants so that they can participate in and contribute to their new, evolving society." },
-        { "id": "c", "text": "separation.", "explanation": "Separation is the opposite of integration. The glossary says integration is the adaptation by migrants that lets them participate in and contribute to their new society." }
+        {
+          "id": "a",
+          "text": "volunteering.",
+          "explanation": "The glossary defines a volunteer as a person who gives their time to a person or organisation without expecting payment. Adapting to a new society so you can take part in it is called integration."
+        },
+        {
+          "id": "b",
+          "text": "integration.",
+          "explanation": "Correct. The glossary defines integration as the process of adaptation by migrants so that they can participate in and contribute to their new, evolving society."
+        },
+        {
+          "id": "c",
+          "text": "self-sufficiency.",
+          "explanation": "The glossary defines self-sufficient as able to provide for your own needs, without the help of other people. Adapting so you can participate in a new society is integration."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "glossary-testable-section.md",
@@ -428,9 +692,21 @@
       "section": "Helping to keep our society safe",
       "prompt": "Lee suspects a neighbour is planning a serious crime. Lee should",
       "options": [
-        { "id": "a", "text": "keep quiet, since it is not Lee's business.", "explanation": "The booklet says people who suspect a neighbour may be planning a serious crime should report it, so keeping quiet is not the expected response." },
-        { "id": "b", "text": "warn the neighbour privately and tell no one else.", "explanation": "The booklet says such suspicions should be reported to Australian government authorities as soon as possible, not handled privately." },
-        { "id": "c", "text": "report it to Australian government authorities as soon as possible.", "explanation": "Correct. The booklet says if people in Australia suspect a friend or neighbour may be planning a serious crime, they should report this to Australian government authorities as soon as possible." }
+        {
+          "id": "a",
+          "text": "keep quiet, since it is not Lee's business.",
+          "explanation": "The booklet says people who suspect a neighbour may be planning a serious crime should report it, so keeping quiet is not the expected response."
+        },
+        {
+          "id": "b",
+          "text": "warn the neighbour privately and tell no one else.",
+          "explanation": "The booklet says such suspicions should be reported to Australian government authorities as soon as possible, not handled privately."
+        },
+        {
+          "id": "c",
+          "text": "report it to the authorities as soon as possible.",
+          "explanation": "Correct. The booklet says if people in Australia suspect a friend or neighbour may be planning a serious crime, they should report this to Australian government authorities as soon as possible."
+        }
       ],
       "correctOptionId": "c",
       "sourceFile": "part4-australian-values.md",
@@ -447,9 +723,21 @@
       "section": "Helping to keep our society safe",
       "prompt": "Sam sees a child being abused. Sam should",
       "options": [
-        { "id": "a", "text": "report this to the police to investigate.", "explanation": "Correct. The booklet says if a person sees or has knowledge of a child being abused, they should report this to the police to investigate." },
-        { "id": "b", "text": "wait and see whether it happens again.", "explanation": "The booklet says a person who sees or has knowledge of a child being abused should report it to the police, not wait." },
-        { "id": "c", "text": "stay out of it, since it is a family matter.", "explanation": "The booklet says child abuse should be reported to the police to investigate, so it is not something to stay out of." }
+        {
+          "id": "a",
+          "text": "report this to the police to investigate.",
+          "explanation": "Correct. The booklet says if a person sees or has knowledge of a child being abused, they should report this to the police to investigate."
+        },
+        {
+          "id": "b",
+          "text": "wait and see whether it happens again.",
+          "explanation": "The booklet says a person who sees or has knowledge of a child being abused should report it to the police, not wait."
+        },
+        {
+          "id": "c",
+          "text": "stay out of it, since it is a family matter.",
+          "explanation": "The booklet says child abuse should be reported to the police to investigate, so it is not something to stay out of."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -466,9 +754,21 @@
       "section": "cyber abuse",
       "prompt": "Chris sends repeated threatening messages to a classmate through an app. This is",
       "options": [
-        { "id": "a", "text": "cyber abuse.", "explanation": "Correct. The glossary defines cyber abuse as behaviour that uses technology to threaten, intimidate, harass or humiliate someone with the intent to hurt them." },
-        { "id": "b", "text": "a harmless joke between classmates.", "explanation": "Repeated threats are not harmless. The glossary defines cyber abuse as using technology to threaten, intimidate, harass or humiliate someone with the intent to hurt them." },
-        { "id": "c", "text": "a form of respectful disagreement.", "explanation": "Respectful disagreement does not involve threats. The booklet says online abuse is not accepted in Australia, and cyber abuse involves threatening or intimidating someone." }
+        {
+          "id": "a",
+          "text": "cyber abuse.",
+          "explanation": "Correct. The glossary defines cyber abuse as behaviour that uses technology to threaten, intimidate, harass or humiliate someone with the intent to hurt them."
+        },
+        {
+          "id": "b",
+          "text": "freedom of expression.",
+          "explanation": "The booklet says freedom of expression applies only so long as it is within the law. Using technology to threaten someone is cyber abuse, which the booklet says is not accepted in Australia."
+        },
+        {
+          "id": "c",
+          "text": "peaceful disagreement.",
+          "explanation": "Australians believe in peaceful disagreement and the right to be free from intimidation. Repeated threats are cyber abuse, not disagreement."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "glossary-testable-section.md",
@@ -485,9 +785,21 @@
       "section": "Helping to keep our society safe",
       "prompt": "Online abuse, sometimes called cyber abuse, is",
       "options": [
-        { "id": "a", "text": "acceptable if it is only words, not actions.", "explanation": "The booklet says online abuse is not accepted in Australia. Its examples include racially abusive comments, which are words." },
-        { "id": "b", "text": "not accepted in Australia.", "explanation": "Correct. The booklet says online abuse is not accepted in Australia, and this is sometimes called cyber abuse." },
-        { "id": "c", "text": "a private matter for each family to decide.", "explanation": "The booklet says online abuse is not accepted in Australia, so it is not a private matter that families decide." }
+        {
+          "id": "a",
+          "text": "acceptable if it is only words, not actions.",
+          "explanation": "The booklet says online abuse is not accepted in Australia. Its examples include racially abusive comments, which are words."
+        },
+        {
+          "id": "b",
+          "text": "not accepted in Australia.",
+          "explanation": "Correct. The booklet says online abuse is not accepted in Australia, and this is sometimes called cyber abuse."
+        },
+        {
+          "id": "c",
+          "text": "a private matter for each family to decide.",
+          "explanation": "The booklet says online abuse is not accepted in Australia, so it is not a private matter that families decide."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
@@ -504,9 +816,21 @@
       "section": "from this time forward",
       "prompt": "The phrase 'from this time forward' means",
       "options": [
-        { "id": "a", "text": "from now and in the future.", "explanation": "Correct. The glossary defines 'from this time forward' as from now and in the future." },
-        { "id": "b", "text": "only for the past.", "explanation": "The glossary defines the phrase as from now and in the future, so it does not refer only to the past." },
-        { "id": "c", "text": "for a short trial period.", "explanation": "The glossary defines the phrase as from now and in the future, not as a short trial period." }
+        {
+          "id": "a",
+          "text": "from now and in the future.",
+          "explanation": "Correct. The glossary defines 'from this time forward' as from now and in the future."
+        },
+        {
+          "id": "b",
+          "text": "only for the past.",
+          "explanation": "The glossary defines the phrase as from now and in the future, so it does not refer only to the past."
+        },
+        {
+          "id": "c",
+          "text": "for a short trial period.",
+          "explanation": "The glossary defines the phrase as from now and in the future, not as a short trial period."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "glossary-testable-section.md",
@@ -523,9 +847,21 @@
       "section": "Loyalty to Australia",
       "prompt": "Holding citizenship of another country as well as Australia is known as",
       "options": [
-        { "id": "a", "text": "dual, or multiple, citizenship.", "explanation": "Correct. The booklet says Australian citizens may also hold the citizenship of another country or countries, and this is known as dual, or multiple, citizenship." },
-        { "id": "b", "text": "a permanent residence visa.", "explanation": "The booklet defines holding another country's citizenship alongside Australian citizenship as dual, or multiple, citizenship, not a visa." },
-        { "id": "c", "text": "a citizenship pledge.", "explanation": "The citizenship pledge is a promise of loyalty to Australia and its people. The booklet calls holding two or more citizenships dual, or multiple, citizenship." }
+        {
+          "id": "a",
+          "text": "dual, or multiple, citizenship.",
+          "explanation": "Correct. The booklet says Australian citizens may also hold the citizenship of another country or countries, and this is known as dual, or multiple, citizenship."
+        },
+        {
+          "id": "b",
+          "text": "a permanent residence visa.",
+          "explanation": "The booklet defines holding another country's citizenship alongside Australian citizenship as dual, or multiple, citizenship, not a visa."
+        },
+        {
+          "id": "c",
+          "text": "a citizenship pledge.",
+          "explanation": "The citizenship pledge is a promise of loyalty to Australia and its people. The booklet calls holding two or more citizenships dual, or multiple, citizenship."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -542,9 +878,21 @@
       "section": "Loyalty to Australia",
       "prompt": "Oliver is an Australian citizen who also holds another country's citizenship. Living in Australia, he must",
       "options": [
-        { "id": "a", "text": "follow only the laws of the other country.", "explanation": "The booklet says an Australian citizen within Australia must follow all Australian laws at all times, even if also a citizen of another country." },
-        { "id": "b", "text": "follow all Australian laws at all times.", "explanation": "Correct. The booklet says that even if a person is also a citizen of another country, an Australian citizen within Australia must follow all Australian laws at all times." },
-        { "id": "c", "text": "follow Australian laws only when it suits him.", "explanation": "The booklet says an Australian citizen within Australia must follow all Australian laws at all times, not only when convenient." }
+        {
+          "id": "a",
+          "text": "follow only the laws of the other country.",
+          "explanation": "The booklet says an Australian citizen within Australia must follow all Australian laws at all times, even if also a citizen of another country."
+        },
+        {
+          "id": "b",
+          "text": "follow all Australian laws at all times.",
+          "explanation": "Correct. The booklet says that even if a person is also a citizen of another country, an Australian citizen within Australia must follow all Australian laws at all times."
+        },
+        {
+          "id": "c",
+          "text": "follow Australian laws only when it suits him.",
+          "explanation": "The booklet says an Australian citizen within Australia must follow all Australian laws at all times, not only when convenient."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
@@ -561,9 +909,21 @@
       "section": "Loyalty to Australia",
       "prompt": "Jess shares official government secrets on social media. This",
       "options": [
-        { "id": "a", "text": "undermines Australia's interests.", "explanation": "Correct. The booklet says using social media to share official government secrets would be undermining Australia's interests." },
-        { "id": "b", "text": "strengthens Australia's interests.", "explanation": "The booklet says sharing official government secrets would undermine Australia's interests, so it does not strengthen them." },
-        { "id": "c", "text": "has no effect on Australia's interests.", "explanation": "The booklet says sharing official government secrets would be undermining Australia's interests, so it does have an effect." }
+        {
+          "id": "a",
+          "text": "undermines Australia's interests.",
+          "explanation": "Correct. The booklet says using social media to share official government secrets would be undermining Australia's interests."
+        },
+        {
+          "id": "b",
+          "text": "strengthens Australia's interests.",
+          "explanation": "The booklet says sharing official government secrets would undermine Australia's interests, so it does not strengthen them."
+        },
+        {
+          "id": "c",
+          "text": "has no effect on Australia's interests.",
+          "explanation": "The booklet says sharing official government secrets would be undermining Australia's interests, so it does have an effect."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -580,9 +940,21 @@
       "section": "self-sufficient",
       "prompt": "Self-sufficient means",
       "options": [
-        { "id": "a", "text": "relying on others to pay for all of your needs.", "explanation": "The glossary defines self-sufficient as being able to provide for your own needs, without the help of other people, so relying on others for every need is the opposite." },
-        { "id": "b", "text": "able to provide for your own needs, without the help of other people.", "explanation": "Correct. The glossary defines self-sufficient as able to provide for your own needs, without the help of other people." },
-        { "id": "c", "text": "wanting to live apart from other people.", "explanation": "The glossary defines self-sufficient by providing for your own needs without the help of other people. It does not mean wanting to live apart from people." }
+        {
+          "id": "a",
+          "text": "relying on others to pay for all of your needs.",
+          "explanation": "The glossary defines self-sufficient as being able to provide for your own needs, without the help of other people, so relying on others for every need is the opposite."
+        },
+        {
+          "id": "b",
+          "text": "able to provide for your own needs without help.",
+          "explanation": "Correct. The glossary defines self-sufficient as able to provide for your own needs, without the help of other people."
+        },
+        {
+          "id": "c",
+          "text": "wanting to live apart from other people.",
+          "explanation": "The glossary defines self-sufficient by providing for your own needs without the help of other people. It does not mean wanting to live apart from people."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "glossary-testable-section.md",
@@ -597,15 +969,27 @@
       "isValues": true,
       "topic": "p4-loyalty",
       "section": "Loyalty to Australia",
-      "prompt": "Dana is an Australian citizen living overseas. Which Australian law still applies to her there?",
+      "prompt": "Dana is an Australian citizen living overseas. What is correct?",
       "options": [
-        { "id": "a", "text": "The law against sexual activity with a child under 16 years of age.", "explanation": "Correct. The booklet says it is illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age." },
-        { "id": "b", "text": "None, because Australian laws stop at the border.", "explanation": "The booklet says some Australian laws must also be followed by citizens even when they are overseas, so they do not all stop at the border." },
-        { "id": "c", "text": "Only the laws of the country she is living in.", "explanation": "The booklet says some Australian laws must still be followed overseas, so the laws of the country she is in are not the only ones that apply." }
+        {
+          "id": "a",
+          "text": "Some Australian laws still apply to her overseas.",
+          "explanation": "Correct. The booklet says some Australian laws must also be followed by Australian citizens overseas: for example, it is illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age."
+        },
+        {
+          "id": "b",
+          "text": "No Australian laws apply once she leaves Australia.",
+          "explanation": "The booklet says some Australian laws must also be followed by citizens even when they are overseas, so not all Australian laws stop when she leaves."
+        },
+        {
+          "id": "c",
+          "text": "Only the laws of the country she lives in apply.",
+          "explanation": "The booklet says some Australian laws must still be followed overseas, so the laws of the country she lives in are not the only ones that apply."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "For example, it's illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age.",
+      "sourceQuote": "Some Australian laws must also be followed by Australian citizens even when they are overseas. For example, it's illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age.",
       "keyFact": "Some Australian laws still apply to citizens overseas, including the law against sexual activity with a child under 16.",
       "origin": "generated",
       "difficulty": 3
@@ -618,9 +1002,21 @@
       "section": "Mutual respect and tolerance for others",
       "prompt": "Michael strongly disagrees with a council plan and wants to speak at a public meeting. What should he do?",
       "options": [
-        { "id": "a", "text": "Say why he disagrees, calmly and peacefully.", "explanation": "Correct. The booklet says Australians believe in peaceful disagreement, so Michael can give his reasons calmly and peacefully." },
-        { "id": "b", "text": "Shout threats at the councillors.", "explanation": "Intimidation is not acceptable. The booklet says Australians believe in the right to be safe and free from violence and intimidation." },
-        { "id": "c", "text": "Damage council property to make his point.", "explanation": "The booklet says protests must be peaceful and must not injure any person or damage property, so damaging property is not acceptable." }
+        {
+          "id": "a",
+          "text": "Say why he disagrees, calmly and peacefully.",
+          "explanation": "Correct. The booklet says Australians believe in peaceful disagreement, so Michael can give his reasons calmly and peacefully."
+        },
+        {
+          "id": "b",
+          "text": "Shout threats at the councillors.",
+          "explanation": "Intimidation is not acceptable. The booklet says Australians believe in the right to be safe and free from violence and intimidation."
+        },
+        {
+          "id": "c",
+          "text": "Damage council property to make his point.",
+          "explanation": "The booklet says protests must be peaceful and must not injure any person or damage property, so damaging property is not acceptable."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -637,13 +1033,25 @@
       "section": "Mutual respect and tolerance for others",
       "prompt": "Jordan shares a racially offensive meme in a group chat. This is",
       "options": [
-        { "id": "a", "text": "acceptable because it is only online.", "explanation": "The booklet says racism has no place in Australia, and this includes creating or sharing racially offensive material on the internet." },
-        { "id": "b", "text": "racism, which has no place in Australia, including online.", "explanation": "Correct. The booklet says racism has no place in Australia, and this includes creating or sharing racially offensive material on the internet or other publications." },
-        { "id": "c", "text": "acceptable if it is meant as a joke.", "explanation": "The booklet says racism has no place in Australia and includes sharing racially offensive material online. It does not make an exception for jokes." }
+        {
+          "id": "a",
+          "text": "acceptable because it is only words shared online among friends.",
+          "explanation": "The booklet says racism has no place in Australia and includes sharing racially offensive material on the internet. Being shared online among friends does not make it acceptable."
+        },
+        {
+          "id": "b",
+          "text": "acceptable if it is meant only as a joke among friends.",
+          "explanation": "The booklet says racism has no place in Australia and includes sharing racially offensive material online. It does not make an exception for jokes."
+        },
+        {
+          "id": "c",
+          "text": "racism, which has no place in Australia, including online.",
+          "explanation": "Correct. The booklet says racism has no place in Australia, and this includes creating or sharing racially offensive material on the internet or other publications."
+        }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "This includes creating or sharing racially offensive material on the internet or other publications and making racially abusive comments in a public place or at a sporting event.",
+      "sourceQuote": "Racism has no place in Australia. This includes creating or sharing racially offensive material on the internet or other publications and making racially abusive comments in a public place or at a sporting event.",
       "keyFact": "Racism has no place in Australia, and creating or sharing racially offensive material on the internet is included.",
       "origin": "generated",
       "difficulty": 3
@@ -656,9 +1064,21 @@
       "section": "Helping to keep our society safe",
       "prompt": "Which of these is an example of cyber abuse?",
       "options": [
-        { "id": "a", "text": "Posting a review of a restaurant.", "explanation": "An honest review is not cyber abuse. The booklet's examples are sharing sexual photos or videos without consent, stalking a person online, and racially abusive comments about a person online." },
-        { "id": "b", "text": "Disagreeing politely in an online forum.", "explanation": "Polite disagreement is not cyber abuse. The booklet says Australians believe in peaceful disagreement." },
-        { "id": "c", "text": "Stalking a person online.", "explanation": "Correct. The booklet gives stalking a person online as an example of online abuse, which is not accepted in Australia." }
+        {
+          "id": "a",
+          "text": "Posting an honest review of a local restaurant.",
+          "explanation": "An honest review is not cyber abuse. The glossary defines cyber abuse as behaviour that uses technology to threaten, intimidate, harass or humiliate someone with the intent to hurt them."
+        },
+        {
+          "id": "b",
+          "text": "Disagreeing politely with someone in an online forum.",
+          "explanation": "Polite disagreement is not cyber abuse. The booklet says Australians believe in peaceful disagreement."
+        },
+        {
+          "id": "c",
+          "text": "Stalking a person online.",
+          "explanation": "Correct. The booklet gives stalking a person online as an example of online abuse, which is not accepted in Australia."
+        }
       ],
       "correctOptionId": "c",
       "sourceFile": "part4-australian-values.md",
@@ -675,9 +1095,21 @@
       "section": "cyber abuse",
       "prompt": "Jamie is being harassed online through a social media platform. Where should this cyber abuse be reported?",
       "options": [
-        { "id": "a", "text": "To the police and the online service it happened on.", "explanation": "Correct. The glossary says many types of cyber abuse should be reported to the police and the online service, such as the social media platform, that it occurred on." },
-        { "id": "b", "text": "Nowhere, because online abuse is a private matter.", "explanation": "The booklet says online abuse is not accepted in Australia, and cyber abuse should be reported to the police and the online service." },
-        { "id": "c", "text": "Only to the person's employer.", "explanation": "The booklet says cyber abuse should be reported to the police and the online service it occurred on, not only to an employer." }
+        {
+          "id": "a",
+          "text": "To the police and the online service it happened on.",
+          "explanation": "Correct. The glossary says many types of cyber abuse should be reported to the police and the online service, such as the social media platform, that it occurred on."
+        },
+        {
+          "id": "b",
+          "text": "Nowhere, because online abuse is a private matter.",
+          "explanation": "The booklet says online abuse is not accepted in Australia, and cyber abuse should be reported to the police and the online service."
+        },
+        {
+          "id": "c",
+          "text": "Only to the person's employer.",
+          "explanation": "The booklet says cyber abuse should be reported to the police and the online service it occurred on, not only to an employer."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "glossary-testable-section.md",
@@ -691,17 +1123,29 @@
       "part": 4,
       "isValues": true,
       "topic": "p4-community-safety",
-      "section": "Freedom of speech",
-      "prompt": "Sarah posts online urging people to damage public property at a protest. Under Australian law, this is",
+      "section": "Helping to keep our society safe",
+      "prompt": "Jack thinks protecting Australian society is someone else's job. What is correct?",
       "options": [
-        { "id": "a", "text": "illegal, because it encourages others to break the law.", "explanation": "Correct. The booklet says it is illegal to make false allegations or encourage others to break the law." },
-        { "id": "b", "text": "allowed, because it is only words.", "explanation": "The booklet says freedom of speech applies only so long as it is within the law, and encouraging others to break the law is illegal." },
-        { "id": "c", "text": "allowed, because protests are always lawful.", "explanation": "The booklet says all protests must be within the law, meaning they must be peaceful and must not damage property, so protests are not always lawful." }
+        {
+          "id": "a",
+          "text": "We each have responsibilities to help protect Australian society.",
+          "explanation": "Correct. The booklet says in Australia we each have responsibilities to help protect Australian society."
+        },
+        {
+          "id": "b",
+          "text": "Only the police and the courts are responsible for protecting Australian society.",
+          "explanation": "The booklet says we each have responsibilities to help protect Australian society, not only the police and the courts."
+        },
+        {
+          "id": "c",
+          "text": "Only people who work in government are responsible for protecting Australian society.",
+          "explanation": "The booklet says we each have responsibilities to help protect Australian society, not only people who work in government."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "It is also illegal to make false allegations or encourage others to break the law.",
-      "keyFact": "Encouraging others to break the law is illegal in Australia.",
+      "sourceQuote": "In Australia, we each have responsibilities to help protect Australian society.",
+      "keyFact": "In Australia, we each have responsibilities to help protect Australian society.",
       "origin": "generated",
       "difficulty": 3
     },
@@ -711,11 +1155,23 @@
       "isValues": true,
       "topic": "p4-mateship-volunteering",
       "section": "Our community",
-      "prompt": "During Australia's 2019-20 bushfire season, many multicultural communities",
+      "prompt": "In Australia's 2019-20 bushfire season, many multicultural communities",
       "options": [
-        { "id": "a", "text": "refused to help the people affected.", "explanation": "The booklet says many multicultural communities worked to collect donations to help people affected by the bushfires, so they did not refuse to help." },
-        { "id": "b", "text": "collected money, clothes and food to help people affected.", "explanation": "Correct. The booklet says many multicultural communities worked to collect money, clothes and food donations to help people affected by the bushfires." },
-        { "id": "c", "text": "left all the recovery work to the government.", "explanation": "The booklet describes communities working to collect donations for people affected, which is not leaving the work to government alone." }
+        {
+          "id": "a",
+          "text": "worked to collect donations only from government agencies.",
+          "explanation": "The booklet says members collected donations at shopping centres and through local community group events, not only from government agencies."
+        },
+        {
+          "id": "b",
+          "text": "worked to collect money, clothes and food donations.",
+          "explanation": "Correct. The booklet says many multicultural communities worked to collect money, clothes and food donations to help people affected by the bushfires."
+        },
+        {
+          "id": "c",
+          "text": "worked to send all of their donations overseas.",
+          "explanation": "The booklet says the donations helped people affected by Australia's bushfires, so they were not sent overseas."
+        }
       ],
       "correctOptionId": "b",
       "sourceFile": "part4-australian-values.md",
@@ -732,9 +1188,21 @@
       "section": "Loyalty to Australia",
       "prompt": "In the citizenship pledge, Australian citizens pledge their loyalty to",
       "options": [
-        { "id": "a", "text": "Australia and its people.", "explanation": "Correct. The booklet says Australian citizens pledge their loyalty to Australia and its people." },
-        { "id": "b", "text": "the political party in government.", "explanation": "Loyalty is pledged to Australia and its people, not to a political party in government." },
-        { "id": "c", "text": "their local council and its leaders.", "explanation": "Loyalty is pledged to Australia and its people, not to a local council." }
+        {
+          "id": "a",
+          "text": "Australia and its people.",
+          "explanation": "Correct. The booklet says Australian citizens pledge their loyalty to Australia and its people."
+        },
+        {
+          "id": "b",
+          "text": "the political party in government.",
+          "explanation": "Loyalty is pledged to Australia and its people, not to a political party in government."
+        },
+        {
+          "id": "c",
+          "text": "their local council and its leaders.",
+          "explanation": "Loyalty is pledged to Australia and its people, not to a local council."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -751,9 +1219,21 @@
       "section": "Loyalty to Australia",
       "prompt": "Alex posts messages online urging people to fear an ethnic community. This would",
       "options": [
-        { "id": "a", "text": "damage Australian community relations.", "explanation": "Correct. The booklet says promoting distrust in and fear of an ethnic community would damage Australian community relations." },
-        { "id": "b", "text": "help keep Australian society safe.", "explanation": "The booklet says promoting distrust in and fear of an ethnic community would damage community relations, not help keep society safe." },
-        { "id": "c", "text": "have no effect on community relations.", "explanation": "The booklet says it would damage Australian community relations, so it does have an effect." }
+        {
+          "id": "a",
+          "text": "damage Australian community relations.",
+          "explanation": "Correct. The booklet says promoting distrust in and fear of an ethnic community would damage Australian community relations."
+        },
+        {
+          "id": "b",
+          "text": "help keep Australian society safe.",
+          "explanation": "The booklet says promoting distrust in and fear of an ethnic community would damage community relations, not help keep society safe."
+        },
+        {
+          "id": "c",
+          "text": "have no effect on community relations.",
+          "explanation": "The booklet says it would damage Australian community relations, so it does have an effect."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -770,9 +1250,21 @@
       "section": "In conclusion",
       "prompt": "In the booklet's conclusion, citizenship is described as",
       "options": [
-        { "id": "a", "text": "our common bond.", "explanation": "Correct. The booklet's conclusion says: Citizenship is our common bond." },
-        { "id": "b", "text": "a temporary legal status.", "explanation": "The booklet does not describe citizenship as temporary. Its conclusion calls it our common bond." },
-        { "id": "c", "text": "a private matter for each person.", "explanation": "The booklet's conclusion calls citizenship our common bond, which is shared, not a private matter for each person." }
+        {
+          "id": "a",
+          "text": "our common bond.",
+          "explanation": "Correct. The booklet's conclusion says: Citizenship is our common bond."
+        },
+        {
+          "id": "b",
+          "text": "a temporary legal status.",
+          "explanation": "The booklet does not describe citizenship as temporary. Its conclusion calls it our common bond."
+        },
+        {
+          "id": "c",
+          "text": "a private matter for each person.",
+          "explanation": "The booklet's conclusion calls citizenship our common bond, which is shared, not a private matter for each person."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
@@ -787,16 +1279,28 @@
       "isValues": true,
       "topic": "p4-english",
       "section": "English as the national language",
-      "prompt": "Ana has just arrived in Australia and is learning English. How will this help her?",
+      "prompt": "Marco moved to Australia and asks if he should learn English. What is correct?",
       "options": [
-        { "id": "a", "text": "It will help her get an education and a job.", "explanation": "Correct. The booklet says learning English helps to get an education, a job, and better integrate into the community." },
-        { "id": "b", "text": "It means she must give up her first language.", "explanation": "The booklet says other languages are also valued in Australia. It does not say that learning English means giving up a first language." },
-        { "id": "c", "text": "It is needed to practise her religion.", "explanation": "The booklet says English helps with education, a job and integration into the community. It does not say English is needed for religion, and people may follow any religion they choose." }
+        {
+          "id": "a",
+          "text": "Yes, everyone living here should try to learn it.",
+          "explanation": "Correct. The booklet says people living in Australia should make an effort to learn English."
+        },
+        {
+          "id": "b",
+          "text": "No, English is not needed for education or work.",
+          "explanation": "The booklet says English helps people get an education and a job, and is essential for economic participation."
+        },
+        {
+          "id": "c",
+          "text": "No, because Australia has no national language.",
+          "explanation": "The booklet says Australian society values English as the national language of Australia."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "It is important to learn to speak English because it helps to get an education, a job, and better integrate into the community.",
-      "keyFact": "Learning English helps people get an education and a job, and integrate better into the community.",
+      "sourceQuote": "People living in Australia should make an effort to learn English.",
+      "keyFact": "People living in Australia should make an effort to learn English.",
       "origin": "generated",
       "difficulty": 3
     },
@@ -806,35 +1310,59 @@
       "isValues": true,
       "topic": "p4-english",
       "section": "English as the national language",
-      "prompt": "Grace is new to Australia and wants to take part in work and community life. Learning English is essential for",
+      "prompt": "In Australia, learning English is essential for",
       "options": [
-        { "id": "a", "text": "economic participation and social cohesion.", "explanation": "Correct. The booklet says English is essential for economic participation and social cohesion." },
-        { "id": "b", "text": "avoiding contact with the local community.", "explanation": "The booklet says learning English helps people better integrate into the community, which is the opposite of avoiding contact with it." },
-        { "id": "c", "text": "leaving the workforce entirely.", "explanation": "The booklet says English is essential for economic participation, so learning it does not lead to leaving the workforce." }
+        {
+          "id": "a",
+          "text": "economic participation and social cohesion.",
+          "explanation": "Correct. The booklet says English is essential for economic participation and social cohesion."
+        },
+        {
+          "id": "b",
+          "text": "keeping apart from the wider community.",
+          "explanation": "The booklet says learning English helps people better integrate into the community, so it is not essential for keeping apart from it."
+        },
+        {
+          "id": "c",
+          "text": "withdrawing from the workforce entirely.",
+          "explanation": "The booklet says English is essential for economic participation, the opposite of withdrawing from the workforce."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
       "sourceQuote": "It is important to learn to speak English because it helps to get an education, a job, and better integrate into the community. It is essential for economic participation and social cohesion.",
       "keyFact": "English is essential for economic participation and social cohesion in Australia.",
       "origin": "generated",
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": "p4b-044",
       "part": 4,
       "isValues": true,
       "topic": "p4-mateship-volunteering",
-      "section": "Compassion for those in need",
-      "prompt": "Ayesha gives her spare time each month to help a community group, and she wants to strengthen her local community. Volunteering helps to",
+      "section": "Our community",
+      "prompt": "A bushfire damages homes in Ayesha's town. What do Australians do in times of crisis?",
       "options": [
-        { "id": "a", "text": "look out for each other and strengthen the community.", "explanation": "Correct. The booklet says Australia has a strong tradition of community service and volunteering, to look out for each other and strengthen the community." },
-        { "id": "b", "text": "ask for payment in return for every hour given.", "explanation": "The glossary defines a volunteer as a person who gives their time without expecting payment, so volunteering does not ask for payment." },
-        { "id": "c", "text": "keep people in the community apart from each other.", "explanation": "The booklet says volunteering increases your integration into and sense of belonging to the community, so it does not keep people apart." }
+        {
+          "id": "a",
+          "text": "Come together and take care of each other.",
+          "explanation": "Correct. The booklet says in Australia we come together in times of crisis and take care of each other in good times and bad."
+        },
+        {
+          "id": "b",
+          "text": "Leave all recovery work to the government.",
+          "explanation": "The booklet says in Australia we come together in times of crisis, so recovery is not left to government alone."
+        },
+        {
+          "id": "c",
+          "text": "Help only people from their own community.",
+          "explanation": "The booklet says we take care of each other in good times and bad, not only people from our own community."
+        }
       ],
       "correctOptionId": "a",
       "sourceFile": "part4-australian-values.md",
-      "sourceQuote": "In this spirit of mateship, Australia has a strong tradition of community service and volunteering - to look out for each other and strengthen the community.",
-      "keyFact": "Australia's strong tradition of volunteering is to look out for each other and strengthen the community.",
+      "sourceQuote": "In Australia, we come together in times of crisis and take care of each other in good times and bad.",
+      "keyFact": "In Australia, we come together in times of crisis and take care of each other in good times and bad.",
       "origin": "generated",
       "difficulty": 3
     }

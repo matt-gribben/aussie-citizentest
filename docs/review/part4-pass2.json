@@ -1,0 +1,214 @@
+{
+  "findings": [
+    {
+      "id": "p4a-030",
+      "severity": "blocker",
+      "issue": "The stem 'Leo's family insists he marry a person they have chosen.' does not say that Leo lacks a free choice. The glossary defines forced marriage as 'a marriage where one or both of the couple did not have a free choice', so as written the scenario could be a consensual arranged marriage. The booklet does not make that unlawful. The keyed statement 'Forced marriage is against the law in Australia.' is true, but it does not clearly apply to the scenario. A learner who reads the scenario as an arranged marriage can defend option b ('It is lawful if the family's culture expects it.'). On a values question every item must be unambiguous. The first-pass fix ('someone he did not choose') was also weakened in the rewrite.",
+      "suggestedFix": "Make the absence of free choice explicit. Prompt: 'Leo's family is forcing him to marry someone against his will. What is correct?' (checked: unique in the bank). Keep the options, explanations, sourceQuote ('Some religious or cultural practices, such as polygamy (being married to more than one person at the same time) and forced marriage, are against the law in Australia and can result in severe legal penalties, including imprisonment.') and keyFact."
+    },
+    {
+      "id": "p4b-037",
+      "severity": "fix",
+      "issue": "This duplicates p4a-038: the same scenario (someone 'posts online urging people to damage public property at a protest'), the same sourceQuote ('It is also illegal to make false allegations or encourage others to break the law.'), the same keyed fact and near-identical distractors ('only words', 'protests are free from legal limits / always lawful'). Only the name changes (Kim vs Sarah). It uses the community-safety topic for a freedom-of-speech fact, so it adds nothing to that topic's coverage.",
+      "suggestedFix": "Keep p4a-038 (freedom of speech belongs to p4a) and retarget p4b-037 to the untested opening of 'Helping to keep our society safe'. Prompt: 'Who has responsibilities to help protect Australian society?' Options: (correct) 'Each of us living in Australia.' / 'The police and the courts alone.' / 'Mainly people who work in government.' Explanations: correct: 'Correct. The booklet says in Australia we each have responsibilities to help protect Australian society.'; b and c: 'The booklet says we each have responsibilities to help protect Australian society, for example by reporting a suspected serious crime, so it is not left to [the police and the courts / people in government].' sourceQuote: 'In Australia, we each have responsibilities to help protect Australian society.' section 'Helping to keep our society safe', difficulty 2, keyFact: 'In Australia, we each have responsibilities to help protect Australian society.' p4b then has 22 of 44 at difficulty 3 if p4b-043 is also relabelled (see below), which still meets the 50% rule."
+    },
+    {
+      "id": "p4a-043",
+      "severity": "fix",
+      "issue": "This duplicates p4b-032. Both test the overseas under-16 rule from the same angle, with the same pair of distractors ('only the laws of the country...' / 'no Australian laws once they leave'). The keyed option is also a giveaway: at 79 characters against 47 and 45, it is the only specific answer against two blanket ones. The question uses the topic p4-gender-equality-family for a Loyalty fact because p4a cannot use p4-loyalty.",
+      "suggestedFix": "Keep p4b-032 (it owns p4-loyalty; see its own finding) and retarget p4a-043 to the untested 'treated equally in courts of law' (retarget rather than delete: section 7.7 requires ids with no gaps). Prompt: 'In Australian courts of law, men and women are' (unique). Options: (correct) 'treated equally by the court.' / 'given rights according to gender.' / 'treated according to family custom.' Explanations: b: 'The booklet says men and women have equal rights in Australia and are treated equally in courts of law.'; c: 'Australian laws apply regardless of your background or culture, and the booklet says men and women are treated equally in courts of law.' sourceQuote: 'Both men and women have equal access to education and employment, can vote at elections, stand for parliament, join the Australian Defence Force and the police force, and are treated equally in courts of law.' section 'Equality of all people under the law', difficulty 1, keyFact: 'Men and women are treated equally in Australian courts of law.'"
+    },
+    {
+      "id": "p4a-005",
+      "severity": "fix",
+      "issue": "This is the third test of 'people in power must obey the law' (rule 12 allows two, from clearly different angles). p2a-006 uses the identical sourceQuote ('Everyone, including people who hold positions of power in the Australian community, must obey Australia's laws.'). p4a-003 asks the same scenario question (a wealthy business owner claims an exemption), and p4a-005 does it again with a senior manager.",
+      "suggestedFix": "Retarget it to the government as a principle item (not another 'someone claims an exemption' scenario like p4a-003), using the glossary 'Rule of Law' definition (assigned to p4a and untested in the bank). Prompt: 'Under the Rule of Law, the government' (unique). Options: (correct) 'is bound by the law, like all people.' / 'may set aside laws it does not like.' / 'makes the laws but need not obey them.' Explanations: correct: 'Correct. The glossary says that under the Rule of Law all people, including citizens and the government, are bound by the law.'; b: 'Under the Rule of Law no person or group is above the law, and the government is bound by the law like everyone else.'; c: 'The glossary says all people, including citizens and the government, are bound by the law, so making laws does not put the government above them.' sourceFile glossary-testable-section.md, section 'Rule of Law', sourceQuote: 'all people, including citizens and the government, are bound by the law', difficulty 2 (p4a still has 24 of 44 at difficulty 3 if p4a-016 becomes a scenario as suggested), keyFact: 'Under the Rule of Law, all people, including citizens and the government, are bound by the law.'"
+    },
+    {
+      "id": "p4a-016",
+      "severity": "fix",
+      "issue": "This tests the same fact from the same angle as p2a-015 ('Under freedom of association, people' => 'can decide not to join any organisation.'). Both are recall completions whose answer is 'you cannot be compelled to join'. The two 'required if...' distractors are also parallel to each other, which leaves the correct option as the odd one out.",
+      "suggestedFix": "Make it a joining scenario (p4a-015 already covers leaving). Prompt: 'Felix's friends insist he join their sports club. What is correct?' (unique). Options: (correct) 'He is free to decide; he cannot be compelled to join.' / 'He must join if all his friends are members.' / 'He may join only with his family's permission.' Explanations: b: 'The booklet says individuals cannot be compelled to join an organisation, whatever their friends do.'; c: 'The booklet says people are free to join any legal organisation. Joining is the person's own choice and needs no one's permission.' Keep the sourceQuote, set difficulty 3."
+    },
+    {
+      "id": "p4b-003",
+      "severity": "fix",
+      "issue": "This tests the same fact from the same recall angle as p2a-020 ('A 'fair go' means that what someone achieves should depend on' => 'their talents, work and effort.'). The keyed 'their hard work and talents.' is a near-synonym of p2a-020's answer.",
+      "suggestedFix": "Retarget it to the untested half of the fair-go paragraph. Prompt: 'An important aspect of fairness in Australian society is' (unique). Options: (correct) 'ensuring that everyone has the same legal rights.' / 'giving extra rights to long-established families.' / 'letting each community set its own laws.' Explanations: b: 'The booklet says people should not be limited by any kind of class distinction, and everyone, regardless of background, has the same legal rights.'; c: 'The booklet says Australian laws apply to all people in Australia, regardless of background or culture.' sourceQuote: 'Everyone, regardless of their background, is given an equal opportunity to achieve success in life, and ensuring that everyone has the same legal rights is an important aspect of fairness in Australian society.' section 'Equality of opportunity and a 'fair go'', difficulty 1, keyFact: 'Ensuring that everyone has the same legal rights is an important aspect of fairness in Australian society.'"
+    },
+    {
+      "id": "p4b-020",
+      "severity": "fix",
+      "issue": "This tests the same fact from the same angle as p1a-014 ('What is Australia's national language?' => 'English.'). Distractor a is also self-contradictory and absurd: the stem plus option reads 'Australian society values English as a language that Australian society does not value.'",
+      "suggestedFix": "Test the second half of the same sentence. Prompt: 'Australian society values English as the national language and as' (unique). Options: (correct) 'an important unifying element of society.' / 'a language needed only for government work.' / 'a language required only of new migrants.' Explanations: b: 'The booklet calls English an important unifying element of society that helps people get an education, a job and better integrate into the community.'; c: 'The booklet says people living in Australia should make an effort to learn English, not only new migrants.' Keep the sourceQuote ('Australian society values the English language as the national language of Australia, and as an important unifying element of society.'). keyFact: 'Australian society values English as the national language and an important unifying element of society.'"
+    },
+    {
+      "id": "p4b-042",
+      "severity": "fix",
+      "issue": "This is a light reworking of official question off-17 ('Why is it important for people living in Australia to learn English?' => 'Speaking English helps people get an education and a job.'). It uses the same sourceQuote, and the keyed 'It will help her get an education and a job.' is nearly the official answer (rule 11). The scenario only renames the stem. The item came from a first-pass coverage-gap suggestion, so this replaces that suggestion; please don't restore it.",
+      "suggestedFix": "Retarget it to the untested 'should make an effort' sentence. Avoid any distractor that turns on 'must' versus 'should': only applicants 'must undertake' to learn English, so 'only applicants need to' would be defensible. Prompt: 'Marco moved to Australia years ago and asks if he should learn English. What is correct?' (unique). Options: (correct) 'Yes, everyone living here should try to learn it.' / 'Yes, but only if he applies for citizenship.' / 'No, because Australia has no national language.' Explanations: correct: 'Correct. The booklet says people living in Australia should make an effort to learn English.'; b: 'The booklet says all people living in Australia should make an effort to learn English, not only people applying for citizenship.'; c: 'The booklet says Australian society values English as the national language of Australia.' sourceQuote: 'People living in Australia should make an effort to learn English.' section 'English as the national language', difficulty 3, keyFact: 'People living in Australia should make an effort to learn English.'"
+    },
+    {
+      "id": "p4b-044",
+      "severity": "fix",
+      "issue": "Three problems. (1) It tests the same fact and quote as official off-20 ('volunteering is important because' => 'it strengthens our community.'). (2) The stem gives the answer away: 'she wants to strengthen her local community' is echoed by the keyed 'look out for each other and strengthen the community.'. (3) Both distractors are absurd as completions of 'Volunteering helps to' ('ask for payment in return for every hour given.', 'keep people in the community apart from each other.'). The 23-word scenario is decoration, so the difficulty-3 label is not earned. The item came from a first-pass coverage-gap suggestion, so this replaces that suggestion; please don't restore it.",
+      "suggestedFix": "Retarget it to the untested crisis principle in the bushfire call-out. Prompt: 'A flood damages homes in Ayesha's town. What do Australians do in times of crisis?' (unique). Options: (correct) 'Come together and take care of each other.' / 'Leave all recovery work to the government.' / 'Help only people from their own community.' Explanations: b and c: 'The booklet says in Australia we come together in times of crisis and take care of each other in good times and bad.' (for c, add: 'Many multicultural communities helped people affected by the 2019-20 bushfires.'). sourceQuote: 'In Australia, we come together in times of crisis and take care of each other in good times and bad.' section 'Our community', difficulty 3, keyFact: 'In Australia, we come together in times of crisis and take care of each other in good times and bad.'"
+    },
+    {
+      "id": "p4b-009",
+      "severity": "fix",
+      "issue": "This is the same angle as p4b-001. Both ask what to do about a neighbour or coworker who holds different opinions, and the answer to both is 'respect them'. A learner meets the same item twice. The keyed option also echoes the stem ('different opinions and personal choices' => 'Respect the coworker's freedom, dignity, opinions and choices.').",
+      "suggestedFix": "Shift it to the 'freedom and dignity' half of the sentence. Prompt: 'Ben's coworkers mock a colleague for her personal choices. What should Ben remember?' (unique). Options: (correct) 'Everyone must respect the freedom and dignity of others.' / 'Mocking is fine if her choices seem unusual.' / 'Respect is owed only to people who agree with us.' Explanations: b and c: 'The booklet says individuals must respect the freedom and dignity of others, and their opinions and choices.' Keep the sourceQuote ('In Australia, individuals must respect the freedom and dignity of others, and their opinions and choices.') and difficulty 3."
+    },
+    {
+      "id": "p4a-032",
+      "severity": "fix",
+      "issue": "The first-pass finding is not resolved. The keyed option is still the longest (82 against 69 and 76), and it still joins the denials of both distractors ('never acceptable' answers a, 'criminal offence' answers c). A learner can pick it by construction alone.",
+      "suggestedFix": "Options: (correct) 'It is a criminal offence in Australia.' / 'It is allowed if it happens only once.' / 'It is a private matter for the couple.' Explanations: b: 'The booklet says physical violence against a spouse or partner is never acceptable, so a single incident is not allowed.'; c: 'The booklet says physical violence against a spouse or partner is a criminal offence in Australia, so it is not a private matter.' Keep the correct explanation and the sourceQuote ('Physical violence against a spouse or partner is never acceptable and it is a criminal offence in Australia.')."
+    },
+    {
+      "id": "p4a-025",
+      "severity": "fix",
+      "issue": "The keyed option 'not be given preferential treatment or discriminated against.' is just the negation of both distractors joined together. Distractor a means 'given preferential treatment' and c means 'discriminated against', so the item answers itself. Distractor c ('be discriminated against for their background.') is also absurd as something people 'should' receive.",
+      "suggestedFix": "Options: (correct) 'not be given preferential treatment or discriminated against.' / 'be treated according to the laws of their country of origin.' / 'receive extra protection if their family has lived here longest.' Explanations: b: 'The booklet says Australian laws apply to all people in Australia, regardless of background or culture.'; c: 'The booklet says the law is applied so that people from different backgrounds are not given preferential treatment.' Keep the sourceQuote ('The law is applied in Australia so that people from different backgrounds are not given preferential treatment, nor discriminated against.')."
+    },
+    {
+      "id": "p4a-027",
+      "severity": "fix",
+      "issue": "The two distractors are near-duplicates ('Tom must get the job, because employers usually prefer men.' and 'Tom should get the job, because men usually do that kind of work.'), so there is in effect one distractor, and the correct option is the odd one out.",
+      "suggestedFix": "Option a: 'Tom should get the job, because he applied first.' Explanation: 'The booklet says the law supports selecting the person with the best skills and experience for the job, not the first applicant.' (Booklet: 'When an organisation needs to fill a job, the law supports that they select the person with the best skills and experience for the job.')"
+    },
+    {
+      "id": "p4a-011",
+      "severity": "fix",
+      "issue": "It gives itself away by form. Both distractors begin 'Because ...' and the keyed option does not. The keyed option is also the longest (71 against 55 and 50) and repeats the stem ('protest peacefully' => 'peaceful public protest'). Distractor c ('Because protest is a way to avoid obeying the law.') is not a believable reason for protest being allowed.",
+      "suggestedFix": "Make the stem a reason completion with parallel clauses. Prompt: 'Australians are allowed to protest peacefully against the government because' (unique). Options: (correct) 'tolerance of peaceful protest is essential to democracy.' / 'the government has approved every protest group.' / 'protests are not covered by Australian law.' Explanations: b: 'The booklet gives the reason as tolerance of peaceful public protest being an essential part of democracy. It sets no approval requirement.'; c: 'The booklet says all protests must be within the law: peaceful, and not injuring any person or damaging property.' Keep the sourceQuote."
+    },
+    {
+      "id": "p4a-010",
+      "severity": "fix",
+      "issue": "Distractor c, 'They may meet in a park only if the local council approves it first.', is the kind of rule a learner may know from real life (councils can require permits for events in parks), so a careful learner can defend it. Distractor b combines two conditions ('only in private homes, with written government approval') and its explanation addresses only the first.",
+      "suggestedFix": "Option b: 'They may meet only in a private home.' Explanation: 'The booklet says people are free to meet in public or private places for social or political discussion, so they are not limited to private homes.' Option c: 'They may meet only if the government gives written approval.' Explanation: 'The booklet says people are free to meet in public or private places for social or political discussion. It sets no requirement for government approval.'"
+    },
+    {
+      "id": "p4a-006",
+      "severity": "fix",
+      "issue": "The keyed option 'will face penalties.' (20 characters) is conspicuously the shortest and plainest. It stands against two parallel 'excused/exempt if culture/religion' options of 44 to 48 characters, so the odd one out is the answer.",
+      "suggestedFix": "Balance the lengths. Options: (correct) 'will face penalties under Australian law.' / 'are excused because of their culture.' / 'are exempt because of their religion.' Keep the explanations and sourceQuote."
+    },
+    {
+      "id": "p4a-001",
+      "severity": "fix",
+      "issue": "The first-pass finding is not resolved. The distractors are still obviously not values ('tradition, obedience, rank, secrecy and inherited privilege.', 'wealth, power, status, fame and personal connections.'). They are also 5-item lists against a 4-item correct option, so the form gives the answer away as well.",
+      "suggestedFix": "Use plain 4-item lists in the same form and length as the correct option (55 characters), with nothing that echoes a booklet heading (avoid 'loyalty' and 'obedience', which echo 'Loyalty to Australia' and the Rule of Law). Options: 'tradition, duty, social rank and inherited status.' (50) / 'wealth, family connections, personal status and faith.' (54) Update the two explanations to name the new lists."
+    },
+    {
+      "id": "p4b-008",
+      "severity": "fix",
+      "issue": "It gives itself away by form. Both distractors share one pattern ('18 in every Australian state and territory.' / '14 in every Australian state and territory.'), and the keyed '16 or 17 depending on which state or territory you reside in.' is the only answer that varies and the longest (61 against 43 and 43). A learner can pick it without knowing the ages. The facts themselves are correct.",
+      "suggestedFix": "Make one distractor the same shape as the correct option. Option c: '18 or 19 depending on which state or territory you reside in.' Explanation: 'The booklet says the age of sexual consent is 16 or 17 depending on which state or territory you reside in, not 18 or 19.' Keep option a and the sourceQuote."
+    },
+    {
+      "id": "p4b-022",
+      "severity": "fix",
+      "issue": "The first-pass finding is not resolved. The distractors are now single words, but 'isolation.' and 'separation.' are the opposites of the scenario ('joins local clubs and adapts to her new society'), so the answer is still obvious. The first pass asked for booklet-confusable glossary terms.",
+      "suggestedFix": "Options: (correct) 'integration.' / 'mateship.' / 'self-sufficiency.' Explanations: b: 'The glossary defines mateship as helping and receiving help from others, especially in difficult times. Adapting to a new society is integration.'; c: 'The glossary defines self-sufficient as able to provide for your own needs, without the help of other people. Adapting so you can participate in a new society is integration.'"
+    },
+    {
+      "id": "p4b-025",
+      "severity": "fix",
+      "issue": "The keyed 'cyber abuse.' is a bare 12-character term, set against two absurd phrases ('a harmless joke between classmates.', 'a form of respectful disagreement.'). Repeated threats are plainly neither, so the question tests nothing.",
+      "suggestedFix": "Use parallel, novice-plausible terms. Options: (correct) 'cyber abuse.' / 'freedom of expression.' / 'peaceful disagreement.' Explanations: b: 'Freedom of expression must be lawful. Using technology to threaten someone is cyber abuse, which the booklet says is not accepted in Australia.'; c: 'Australians believe in peaceful disagreement and the right to be free from intimidation. Repeated threats are cyber abuse, not disagreement.'"
+    },
+    {
+      "id": "p4b-043",
+      "severity": "fix",
+      "issue": "Both distractors are absurd as completions of 'Learning English is essential for' ('avoiding contact with the local community.', 'leaving the workforce entirely.'). The scenario ('Grace is new to Australia and wants to take part in work and community life', 20 words) is decoration that points straight at the answer, so the difficulty-3 label is not earned.",
+      "suggestedFix": "Prompt: 'In Australia, learning English is essential for' (unique), difficulty 2 (p4b then has 22 of 44 at difficulty 3, exactly 50%, after p4b-037 also moves to difficulty 2). Options: (correct) 'economic participation and social cohesion.' / 'following a religion in Australia.' / 'joining a legal organisation.' Explanations: b: 'The booklet says Australia has no official national religion and people in Australia are free to follow any religion they choose. English is essential for economic participation and social cohesion.'; c: 'The booklet says people are free to join any legal organisation. English is essential for economic participation and social cohesion.' Keep the sourceQuote."
+    },
+    {
+      "id": "p4b-016",
+      "severity": "fix",
+      "issue": "Both distractors are absurd ('earn large amounts of money.', 'avoid contact with the local community.'), so the answer is obvious. The scenario ('Maria has free weekends...') has no bearing on the answer.",
+      "suggestedFix": "Options: (correct) 'share knowledge and learn new skills.' / 'replace paid work and earn an income.' / 'meet a legal duty that all residents have.' Explanations: b: 'The glossary defines a volunteer as a person who gives their time without expecting payment.'; c: 'The booklet says there are many opportunities for you to volunteer in Australia. It is an opportunity, not a legal duty.' Keep difficulty 3 (lowering it would take p4b below 50% at difficulty 3). Trim the stem to 15 words or fewer, e.g. 'Maria wants to volunteer at weekends. Volunteering is a great opportunity to'."
+    },
+    {
+      "id": "p4b-038",
+      "severity": "fix",
+      "issue": "Distractor a, 'refused to help the people affected.', puts a negative behaviour next to 'many multicultural communities' (rule 19 spirit). Distractor c, 'left all the recovery work to the government.', does the same. The first pass asked for neutral distractors. The booklet passage praises these communities, so the item should not show them in a negative light even as a wrong option.",
+      "suggestedFix": "Use only positive or neutral alternatives that the booklet does not describe. Prompt: 'In the booklet's 2019-20 bushfire example, many multicultural communities helped by' (unique). Options: (correct) 'collecting money, clothes and food donations.' / 'running the emergency evacuation centres.' / 'rebuilding homes that had been destroyed.' Explanations for b and c: 'The booklet says many multicultural communities worked to collect money, clothes and food donations to help people affected by the bushfires.' Keep the sourceQuote."
+    },
+    {
+      "id": "p4a-017",
+      "severity": "fix",
+      "issue": "The sourceQuote 'This means they must be peaceful, and must not injure any person or damage property.' has a dangling 'This means they', so on its own it does not say that it applies to protests. This is the same defect the first pass fixed in p4b-028.",
+      "suggestedFix": "sourceQuote: 'Australians can gather freely with others, including to protest against a government action or an organisation. However, all protests must be within the law. This means they must be peaceful, and must not injure any person or damage property.'"
+    },
+    {
+      "id": "p4b-034",
+      "severity": "fix",
+      "issue": "The sourceQuote starts at 'This includes creating or sharing racially offensive material...' and leaves out 'Racism has no place in Australia.', so it does not prove the keyed 'racism, which has no place in Australia, including online.'. The qualifier 'including online' also appears only on the keyed option, which makes it the longest (58 against 37 and 36).",
+      "suggestedFix": "sourceQuote: 'Racism has no place in Australia. This includes creating or sharing racially offensive material on the internet or other publications and making racially abusive comments in a public place or at a sporting event.' Keyed option: 'racism, which has no place in Australia.' That makes the keyed text identical to p4b-011's. This is acceptable, because the two items test different examples from the booklet line (sharing material online vs comments at a sporting event), and p4b-012 tests the bare principle."
+    },
+    {
+      "id": "p4b-035",
+      "severity": "fix",
+      "issue": "The sourceQuote 'Examples include sharing sexual photos or videos online without consent, stalking a person online, ...' does not say what these are examples of, so it does not prove that stalking a person online is cyber abuse.",
+      "suggestedFix": "sourceQuote: the full line, 'Online abuse is not accepted in Australia. This is sometimes called cyber abuse. Examples include sharing sexual photos or videos online without consent, stalking a person online, or making racially abusive comments about a person online. Many forms of cyber abuse are illegal in Australia.'"
+    },
+    {
+      "id": "p4a-037",
+      "severity": "fix",
+      "issue": "The keyed option is 'have the same freedom as other people.', but the sourceQuote 'Newspapers, television and radio outlets have the same freedom.' does not say what the media's freedom is the same as. The comparison with people comes from the previous sentence.",
+      "suggestedFix": "sourceQuote (two contiguous sentences on one line): 'People are also free to say and write what they think about any topic and to discuss their ideas with others. Newspapers, television and radio outlets have the same freedom.'"
+    },
+    {
+      "id": "p4a-024",
+      "severity": "fix",
+      "issue": "The explanation for option b ('can marry only if their religion allows it.') repeats the general marriage rule and never addresses religion, so it does not tell a learner who chose b why the religious condition is wrong.",
+      "suggestedFix": "Explanation b: 'Religious laws have no legal status in Australia. Under Australian law, two people can marry each other, including two men or two women.'"
+    },
+    {
+      "id": "p4b-032",
+      "severity": "fix",
+      "issue": "The stem asks 'Which Australian law still applies to her there?', but only the keyed option names a law. Distractors b ('None, because Australian laws stop at the border.') and c ('Only the laws of the country she is living in.') do not, so the stem alone picks a. The keyed option is also the longest (67 against 49 and 46). This is the same giveaway raised against p4a-043, and p4b-032 is the item being kept.",
+      "suggestedFix": "Prompt: 'Dana is an Australian citizen living overseas. What is correct?' (unique). Options: (correct) 'Some Australian laws still apply to her overseas.' / 'No Australian laws apply once she leaves Australia.' / 'Only the laws of the country she lives in apply.' Correct explanation: 'Correct. The booklet says some Australian laws must also be followed by Australian citizens overseas: for example, it is illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age.' sourceQuote: 'Some Australian laws must also be followed by Australian citizens even when they are overseas. For example, it's illegal for Australians to be involved in any sexual activity, here or overseas, with a child under 16 years of age.' Keep the keyFact, which names the under-16 rule."
+    },
+    {
+      "id": "p4a-019",
+      "severity": "fix",
+      "issue": "The keyed 'have no legal status.' (21 characters) is under half the length of both distractors (49 and 45), the same short-correct pattern as p4a-006.",
+      "suggestedFix": "Keyed option: 'have no legal status in Australia.' (35). Optionally trim a to 'override Australian law for their followers.'"
+    },
+    {
+      "id": "p4b-010",
+      "severity": "fix",
+      "issue": "The keyed option is the glossary definition word for word (73 characters), against trimmed distractors of 51 and 38, so it stands out by length and register.",
+      "suggestedFix": "Keyed option: 'show consideration for them, or for a decision they made.' (57). Option b: 'never question any decision that they make.' (43). Keep the explanations and sourceQuote."
+    },
+    {
+      "id": "p4b-031",
+      "severity": "fix",
+      "issue": "The keyed option is the glossary definition word for word (69 characters), against distractors of 47 and 40.",
+      "suggestedFix": "Keyed option: 'able to provide for your own needs without help.' (48). Keep the distractors, explanations and sourceQuote."
+    },
+    {
+      "id": "p4b-014",
+      "severity": "fix",
+      "issue": "The keyed option is the booklet sentence word for word (68 characters), against 51 and 50.",
+      "suggestedFix": "Keyed option: 'participate in society and contribute to the community.' (55). Keep the explanations and sourceQuote."
+    },
+    {
+      "id": "p4b-017",
+      "severity": "fix",
+      "issue": "The keyed 'a volunteer, who gives their time without expecting payment.' repeats the stem's 'expects no payment', and it is the longest option (60 against 44 and 46). The gloss gives the answer away.",
+      "suggestedFix": "Use bare terms: 'a volunteer.' / 'a contractor.' / 'a paid employee.' Keep the explanations, which already give each definition."
+    },
+    {
+      "id": "p4b-023",
+      "severity": "fix",
+      "issue": "The keyed option is the booklet clause word for word (67 characters), against 43 and 50.",
+      "suggestedFix": "Keyed option: 'report it to the authorities as soon as possible.' (49). Keep the explanation and sourceQuote, which name 'Australian government authorities'."
+    }
+  ]
+}

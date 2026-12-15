@@ -12,24 +12,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Melbourne.",
-          "explanation": "Correct. The booklet says Victoria's capital city is Melbourne."
-        },
-        {
-          "id": "b",
           "text": "Sydney.",
           "explanation": "Sydney is the capital city of New South Wales, not of Victoria."
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Hobart.",
           "explanation": "Hobart is the capital city of Tasmania, not of Victoria."
+        },
+        {
+          "id": "c",
+          "text": "Melbourne.",
+          "explanation": "Correct. The booklet says Victoria's capital city is Melbourne."
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "sourceFile": "part1-australia-and-its-people.md",
       "sourceQuote": "Victoria's capital city is Melbourne.",
-      "keyFact": "Victoria's capital city is Melbourne, while Sydney is the capital of New South Wales.",
+      "keyFact": "Victoria's capital city is Melbourne; Sydney is the capital of New South Wales.",
       "origin": "generated",
       "difficulty": 1
     },
@@ -110,12 +110,12 @@
         },
         {
           "id": "b",
-          "text": "Queensland, the second largest state.",
+          "text": "Queensland.",
           "explanation": "Queensland is the second largest state, not the largest."
         },
         {
           "id": "c",
-          "text": "Tasmania, the smallest state.",
+          "text": "Tasmania.",
           "explanation": "Tasmania is the smallest state, not the largest."
         }
       ],
@@ -136,8 +136,8 @@
       "options": [
         {
           "id": "a",
-          "text": "Western Australia.",
-          "explanation": "Western Australia is the largest state, not the second largest."
+          "text": "Victoria.",
+          "explanation": "Victoria is the smallest of the mainland states, not the second largest."
         },
         {
           "id": "b",
@@ -167,21 +167,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Victoria, the smallest mainland state.",
-          "explanation": "Victoria is the smallest mainland state, but the booklet says Tasmania is the smallest state."
+          "text": "Tasmania.",
+          "explanation": "Correct. The booklet says Tasmania is the smallest state, separated from the mainland by the Bass Strait."
         },
         {
           "id": "b",
-          "text": "Western Australia, the largest state.",
-          "explanation": "Western Australia is the largest state, not the smallest."
+          "text": "Victoria.",
+          "explanation": "Victoria is the smallest mainland state, but the booklet says Tasmania is the smallest state."
         },
         {
           "id": "c",
-          "text": "Tasmania, the smallest state.",
-          "explanation": "Correct. The booklet says Tasmania is the smallest state."
+          "text": "South Australia.",
+          "explanation": "South Australia is not the smallest state; the booklet names Tasmania as the smallest."
         }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "sourceFile": "part1-australia-and-its-people.md",
       "sourceQuote": "Tasmania is the smallest state, separated from the mainland by the Bass Strait.",
       "keyFact": "Tasmania is the smallest state; Victoria is the smallest mainland state.",
@@ -203,13 +203,13 @@
         },
         {
           "id": "b",
-          "text": "Queensland, the second largest state.",
-          "explanation": "Queensland is the second largest state; the booklet says New South Wales was the first colony established by the British."
+          "text": "Victoria.",
+          "explanation": "Victoria was not the first colony; the booklet says New South Wales was the first colony established by the British."
         },
         {
           "id": "c",
-          "text": "Tasmania, the smallest state.",
-          "explanation": "Tasmania is the smallest state, not the first colony; New South Wales was the first."
+          "text": "Tasmania.",
+          "explanation": "Tasmania was not the first colony; the booklet says New South Wales was the first."
         }
       ],
       "correctOptionId": "a",
@@ -229,7 +229,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Port Arthur, in Tasmania.",
+          "text": "Port Arthur.",
           "explanation": "Port Arthur is one of Tasmania's icons, not a Sydney icon."
         },
         {
@@ -239,7 +239,7 @@
         },
         {
           "id": "c",
-          "text": "Uluru, in the Northern Territory.",
+          "text": "Uluru.",
           "explanation": "Uluru is one of the Northern Territory's icons, not a Sydney icon."
         }
       ],
@@ -332,8 +332,8 @@
         },
         {
           "id": "c",
-          "text": "Melbourne.",
-          "explanation": "Melbourne is the capital city of Victoria, not the location of Parliament House or the High Court."
+          "text": "Perth.",
+          "explanation": "Perth is the capital city of Western Australia, not the location of Parliament House or the High Court."
         }
       ],
       "correctOptionId": "b",
@@ -390,7 +390,7 @@
         {
           "id": "b",
           "text": "Six points.",
-          "explanation": "Six is the number of states; the booklet says the star has seven points, one for each state and one for the territories."
+          "explanation": "Six is the number of states; the booklet says the star has seven points, six for the states and one for the territories."
         },
         {
           "id": "c",
@@ -415,8 +415,8 @@
       "options": [
         {
           "id": "a",
-          "text": "The six states, shown by the star points on the flag.",
-          "explanation": "The six states are represented by the points of the Commonwealth Star, not by the Union Jack."
+          "text": "The six states and federation.",
+          "explanation": "The shield of the Coat of Arms represents the six states and federation, not the Union Jack."
         },
         {
           "id": "b",
@@ -446,17 +446,17 @@
       "options": [
         {
           "id": "a",
-          "text": "The Torres Strait Islander people and their islands.",
-          "explanation": "The black lines on the Torres Strait Islander Flag represent Torres Strait Islander people; the black top half of this flag is for Aboriginal peoples."
+          "text": "The Torres Strait Islander people.",
+          "explanation": "The black lines on the Torres Strait Islander Flag represent Torres Strait Islander people; the black top half of this flag represents Aboriginal peoples."
         },
         {
           "id": "b",
-          "text": "The Commonwealth Star on the National Flag.",
-          "explanation": "The Commonwealth Star is on the National Flag; on the Aboriginal flag the black top half represents the Aboriginal peoples."
+          "text": "The earth.",
+          "explanation": "The bottom half is red and represents the earth, not the black top half."
         },
         {
           "id": "c",
-          "text": "The Aboriginal peoples of Australia.",
+          "text": "The Aboriginal peoples.",
           "explanation": "Correct. The booklet says the top half is black and represents the Aboriginal peoples of Australia."
         }
       ],
@@ -518,8 +518,8 @@
         },
         {
           "id": "c",
-          "text": "The stars of the Southern Cross.",
-          "explanation": "The Southern Cross is a group of stars on the National Flag; the booklet says the yellow circle represents the sun."
+          "text": "The Southern Cross.",
+          "explanation": "The Southern Cross is a group of stars on the National Flag, not the meaning of the yellow circle."
         }
       ],
       "correctOptionId": "b",
@@ -580,8 +580,8 @@
         },
         {
           "id": "c",
-          "text": "The white dancer's headdress.",
-          "explanation": "The booklet says the white dancer's headdress is a symbol for all Torres Strait Islanders, not the green stripes."
+          "text": "The black lines.",
+          "explanation": "The black lines represent the Torres Strait Islander people, not the land shown by the green stripes."
         }
       ],
       "correctOptionId": "a",
@@ -602,7 +602,7 @@
         {
           "id": "a",
           "text": "The island groups.",
-          "explanation": "The booklet says the points of the white star represent the island groups; the colour white symbolises peace."
+          "explanation": "The points of the white star represent the island groups; the colour white symbolises peace."
         },
         {
           "id": "b",
@@ -611,8 +611,8 @@
         },
         {
           "id": "c",
-          "text": "The blue panel in the centre.",
-          "explanation": "The blue panel in the centre of the flag represents the sea, not the colour white."
+          "text": "The sun.",
+          "explanation": "The yellow circle on the Aboriginal flag represents the sun; the colour white on this flag symbolises peace."
         }
       ],
       "correctOptionId": "b",
@@ -632,13 +632,13 @@
       "options": [
         {
           "id": "a",
-          "text": "The golden wattle, Australia's national flower.",
-          "explanation": "The golden wattle is the background of the Coat of Arms, not the shield in the centre."
+          "text": "Our history of British settlement.",
+          "explanation": "The Union Jack represents our history of British settlement, not the shield of the Coat of Arms."
         },
         {
           "id": "b",
-          "text": "The Commonwealth Star above the shield.",
-          "explanation": "The gold Commonwealth Star sits above the shield; the booklet does not say it represents the shield."
+          "text": "The island groups in the Torres Strait.",
+          "explanation": "The island groups in the Torres Strait are represented by the points of the white star on the Torres Strait Islander Flag."
         },
         {
           "id": "c",
@@ -668,8 +668,8 @@
         },
         {
           "id": "b",
-          "text": "A koala and a platypus.",
-          "explanation": "The booklet says a kangaroo and an emu support the shield, not a koala and a platypus."
+          "text": "A koala and a wombat.",
+          "explanation": "The booklet says a kangaroo and an emu support the shield, not a koala and a wombat."
         },
         {
           "id": "c",
@@ -854,13 +854,13 @@
         },
         {
           "id": "b",
-          "text": "only on Anzac Day, at dawn services in every state and territory.",
-          "explanation": "The booklet says the anthem is sung on occasions of national importance, not only on Anzac Day."
+          "text": "at the start of every meeting and event.",
+          "explanation": "The booklet says the anthem is sung on occasions of national importance, not at the start of every meeting and event."
         },
         {
           "id": "c",
-          "text": "at the start of every meeting, straight after the Acknowledgement of Country.",
-          "explanation": "The booklet says the anthem is sung on occasions of national importance, not at every meeting."
+          "text": "before the start of every school day.",
+          "explanation": "The booklet does not say the anthem is sung every school day. It says it is sung on occasions of national importance, including citizenship ceremonies and major sporting events."
         }
       ],
       "correctOptionId": "a",
@@ -890,8 +890,8 @@
         },
         {
           "id": "c",
-          "text": "Canberra.",
-          "explanation": "Canberra is the nation's capital, not the capital of Queensland."
+          "text": "Darwin.",
+          "explanation": "Darwin is the capital city of the Northern Territory, not of Queensland."
         }
       ],
       "correctOptionId": "b",
@@ -916,8 +916,8 @@
         },
         {
           "id": "b",
-          "text": "Brisbane.",
-          "explanation": "Brisbane is the capital city of Queensland, not of South Australia."
+          "text": "Hobart.",
+          "explanation": "Hobart is the capital city of Tasmania, not of South Australia."
         },
         {
           "id": "c",
@@ -927,7 +927,7 @@
       ],
       "correctOptionId": "c",
       "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "Adelaide, the capital city, has many examples of fine colonial architecture.",
+      "sourceQuote": "South Australia has a rugged coastline and many famous wine regions. Adelaide, the capital city, has many examples of fine colonial architecture.",
       "keyFact": "Adelaide is the capital of South Australia; Perth is the capital of Western Australia.",
       "origin": "generated",
       "difficulty": 1
@@ -989,7 +989,7 @@
       ],
       "correctOptionId": "b",
       "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "Darwin is the capital city.",
+      "sourceQuote": "The Northern Territory has a tropical environment in the north of the state and dry red desert in the south. Darwin is the capital city.",
       "keyFact": "Darwin is the capital of the Northern Territory; Canberra is the capital of the Australian Capital Territory.",
       "origin": "generated",
       "difficulty": 2
@@ -1040,7 +1040,7 @@
         },
         {
           "id": "b",
-          "text": "Tasmania, the smallest state.",
+          "text": "Tasmania.",
           "explanation": "Tasmania is the smallest state, but it is separated from the mainland, so it is not a mainland state."
         },
         {
@@ -1113,7 +1113,7 @@
       ],
       "correctOptionId": "c",
       "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "The Torres Strait Islands lie to the north of the state and the world-famous Great Barrier Reef runs along its eastern coast.",
+      "sourceQuote": "Queensland is the second largest state. Queensland's capital city is Brisbane. The Torres Strait Islands lie to the north of the state and the world-famous Great Barrier Reef runs along its eastern coast.",
       "keyFact": "The Great Barrier Reef runs along the eastern coast of Queensland.",
       "origin": "generated",
       "difficulty": 2
@@ -1133,21 +1133,21 @@
         },
         {
           "id": "b",
-          "text": "Tasmania, which has unspoilt wilderness.",
+          "text": "Tasmania.",
           "explanation": "The booklet describes Tasmania for its unspoilt wilderness landscapes, not for large mining projects."
         },
         {
           "id": "c",
-          "text": "Victoria, which has the 12 Apostles.",
-          "explanation": "The booklet names the 12 Apostles as one of Victoria's icons, not a mining state feature."
+          "text": "Victoria.",
+          "explanation": "The booklet names the 12 Apostles as one of Victoria's icons, not a mining feature."
         }
       ],
       "correctOptionId": "a",
       "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "The state is home to many large mining projects.",
+      "sourceQuote": "Western Australia is the largest state. Perth is the capital city of Western Australia. The east of the state is mostly desert, while the south-west is a rich agricultural and wine-growing area. The state is home to many large mining projects.",
       "keyFact": "Western Australia is home to many large mining projects; its south-west is a wine-growing area.",
       "origin": "generated",
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "p1b-038",
@@ -1231,8 +1231,8 @@
         },
         {
           "id": "c",
-          "text": "Cradle Mountain.",
-          "explanation": "The booklet names Cradle Mountain as one of Tasmania's icons, not Victoria's."
+          "text": "Uluru.",
+          "explanation": "The booklet names Uluru as one of the Northern Territory's icons, not Victoria's."
         }
       ],
       "correctOptionId": "a",
@@ -1252,8 +1252,8 @@
       "options": [
         {
           "id": "a",
-          "text": "Western Australia.",
-          "explanation": "Western Australia's icons are the Ningaloo Coast, Margaret River and the Kimberley region."
+          "text": "Queensland.",
+          "explanation": "The booklet names the Great Barrier Reef and tropical rainforests for Queensland, not the Barossa Valley."
         },
         {
           "id": "b",
@@ -1345,8 +1345,8 @@
       "options": [
         {
           "id": "a",
-          "text": "the Great Barrier Reef, along the Queensland coast.",
-          "explanation": "The booklet places the Great Barrier Reef along the eastern coast of Queensland, not in the ACT."
+          "text": "the Northern Territory's capital.",
+          "explanation": "The Northern Territory's capital is Darwin, which is not in the Australian Capital Territory."
         },
         {
           "id": "b",
@@ -1355,8 +1355,8 @@
         },
         {
           "id": "c",
-          "text": "the Torres Strait Islands.",
-          "explanation": "The Torres Strait Islands lie to the north of Queensland, not in the ACT."
+          "text": "the nation's largest city, Sydney.",
+          "explanation": "The booklet says Sydney is the nation's largest city, in New South Wales, not in the Australian Capital Territory."
         }
       ],
       "correctOptionId": "b",
@@ -1376,13 +1376,13 @@
       "options": [
         {
           "id": "a",
-          "text": "The Union Jack and the Southern Cross on the National Flag.",
+          "text": "The Union Jack and the Southern Cross.",
           "explanation": "The Union Jack and the Southern Cross are parts of the National Flag, not separately recognised flags."
         },
         {
           "id": "b",
-          "text": "The Commonwealth Star and the Coat of Arms, which are official symbols.",
-          "explanation": "The Commonwealth Star is part of the National Flag, and the Coat of Arms is an official symbol, not a flag; the booklet names only the Aboriginal and Torres Strait Islander flags."
+          "text": "The Commonwealth Star and the Coat of Arms.",
+          "explanation": "The Commonwealth Star is part of the National Flag, and the Coat of Arms is an official symbol, not a flag."
         },
         {
           "id": "c",
@@ -1407,17 +1407,17 @@
       "options": [
         {
           "id": "a",
-          "text": "A group of stars that can be seen in the southern sky.",
+          "text": "A group of stars.",
           "explanation": "Correct. The booklet says the Southern Cross is a group of stars that can be seen in the southern sky."
         },
         {
           "id": "b",
-          "text": "A symbol for all Torres Strait Islanders, from the dancer's headdress.",
+          "text": "A symbol for all Torres Strait Islanders.",
           "explanation": "The white dancer's headdress on the Torres Strait Islander Flag is the symbol for all Torres Strait Islanders, not the Southern Cross."
         },
         {
           "id": "c",
-          "text": "A symbol of the six states and of federation.",
+          "text": "A symbol of the six states and federation.",
           "explanation": "The six states are represented by the points of the Commonwealth Star, not by the Southern Cross."
         }
       ],
@@ -1469,12 +1469,12 @@
       "options": [
         {
           "id": "a",
-          "text": "Blue, white, red, black and yellow.",
-          "explanation": "The booklet says the Torres Strait Islander Flag is green, blue, black and white, not blue, white, red, black and yellow."
+          "text": "Blue, white and red.",
+          "explanation": "Blue, white and red are the colours of the Australian National Flag, not the Torres Strait Islander Flag."
         },
         {
           "id": "b",
-          "text": "Black, red and yellow, like the Aboriginal flag.",
+          "text": "Black, red and yellow.",
           "explanation": "Black, red and yellow are the colours of the Australian Aboriginal Flag, not the Torres Strait Islander Flag."
         },
         {
@@ -1510,8 +1510,8 @@
         },
         {
           "id": "c",
-          "text": "a symbol of the six states and federation.",
-          "explanation": "The booklet says the shield of the Coat of Arms represents the six states and federation, not the headdress."
+          "text": "a symbol of the six states.",
+          "explanation": "The six states are represented by the shield of the Coat of Arms, not by the headdress."
         }
       ],
       "correctOptionId": "a",
@@ -1531,8 +1531,8 @@
       "options": [
         {
           "id": "a",
-          "text": "the six states and one point for the territories.",
-          "explanation": "The six states and the territories are represented by the points of the Commonwealth Star on the National Flag."
+          "text": "the six states and the territories.",
+          "explanation": "The six states and the territories are represented by the points of the Commonwealth Star on the National Flag, not this flag."
         },
         {
           "id": "b",
@@ -1547,7 +1547,7 @@
       ],
       "correctOptionId": "b",
       "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "The points of the white star represent the island groups in the Torres Strait, and the colour white symbolises peace.",
+      "sourceQuote": "The points of the white star represent the island groups in the Torres Strait",
       "keyFact": "The points of the white star on the Torres Strait Islander Flag represent the island groups in the Torres Strait.",
       "origin": "generated",
       "difficulty": 2
@@ -1609,7 +1609,7 @@
       ],
       "correctOptionId": "a",
       "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "The Commonwealth Coat of Arms is the official symbol of the Commonwealth of Australia. It represents our national unity. It identifies the authority and property of the Commonwealth of Australia.",
+      "sourceQuote": "It identifies the authority and property of the Commonwealth of Australia.",
       "keyFact": "The Coat of Arms identifies the authority and property of the Commonwealth of Australia.",
       "origin": "generated",
       "difficulty": 3
@@ -1624,7 +1624,7 @@
       "options": [
         {
           "id": "a",
-          "text": "The Union Jack.",
+          "text": "The Union Jack flag.",
           "explanation": "The Union Jack is in the top left corner of the National Flag, not the background of the Coat of Arms."
         },
         {
@@ -1660,8 +1660,8 @@
         },
         {
           "id": "b",
-          "text": "the Torres Strait Islands.",
-          "explanation": "The booklet says the Coat of Arms represents our national unity; the Torres Strait Islands are not its meaning."
+          "text": "Aboriginal and Torres Strait Islander peoples.",
+          "explanation": "The booklet says Aboriginal and Torres Strait Islander peoples are represented on their own flags, not on the Coat of Arms."
         },
         {
           "id": "c",
@@ -1671,7 +1671,7 @@
       ],
       "correctOptionId": "c",
       "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "The Commonwealth Coat of Arms is the official symbol of the Commonwealth of Australia. It represents our national unity.",
+      "sourceQuote": "It represents our national unity.",
       "keyFact": "The Commonwealth Coat of Arms represents our national unity.",
       "origin": "generated",
       "difficulty": 3
@@ -1691,12 +1691,12 @@
         },
         {
           "id": "b",
-          "text": "The national gemstone, which is the opal.",
+          "text": "The opal.",
           "explanation": "The booklet says the opal is Australia's national gemstone, not the official symbol of the Commonwealth."
         },
         {
           "id": "c",
-          "text": "The golden wattle, which is the national flower.",
+          "text": "The golden wattle.",
           "explanation": "The booklet says the golden wattle is Australia's national flower, not the official symbol of the Commonwealth."
         }
       ],
@@ -1705,7 +1705,7 @@
       "sourceQuote": "The Commonwealth Coat of Arms is the official symbol of the Commonwealth of Australia.",
       "keyFact": "The Commonwealth Coat of Arms is the official symbol of the Commonwealth of Australia.",
       "origin": "generated",
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "p1b-056",
@@ -1775,28 +1775,28 @@
       "isValues": false,
       "topic": "p1-national-symbols",
       "section": "Australia's national colours",
-      "prompt": "Australia's national sports teams usually wear",
+      "prompt": "Australia's national colours come from",
       "options": [
         {
           "id": "a",
-          "text": "green and gold.",
-          "explanation": "Correct. The booklet says the uniforms of our national sports teams are usually green and gold."
+          "text": "the golden wattle.",
+          "explanation": "Correct. The booklet says Australia's national colours are green and gold, the colours of the golden wattle."
         },
         {
           "id": "b",
-          "text": "blue, white and red.",
-          "explanation": "Blue, white and red are the colours of the National Flag, not the usual uniform colours of the national sports teams."
+          "text": "the National Flag.",
+          "explanation": "The National Flag is blue, white and red; the national colours come from the golden wattle."
         },
         {
           "id": "c",
-          "text": "black, red and yellow.",
-          "explanation": "Black, red and yellow are the colours of the Aboriginal Flag, not the usual uniform colours of the national sports teams."
+          "text": "the opal.",
+          "explanation": "The opal is the national gemstone, not the source of the national colours."
         }
       ],
       "correctOptionId": "a",
       "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "The uniforms of our national sports teams are usually green and gold.",
-      "keyFact": "The uniforms of Australia's national sports teams are usually green and gold.",
+      "sourceQuote": "Australia's national colours are green and gold-the colours of the golden wattle.",
+      "keyFact": "Australia's national colours are green and gold, the colours of the golden wattle.",
       "origin": "generated",
       "difficulty": 2
     },
@@ -1810,7 +1810,7 @@
       "options": [
         {
           "id": "a",
-          "text": "the golden wattle flowering in spring.",
+          "text": "the golden wattle in spring.",
           "explanation": "The golden wattle is the national flower; the booklet's legend about the opal's colours is about a rainbow."
         },
         {
@@ -1841,13 +1841,13 @@
       "options": [
         {
           "id": "a",
-          "text": "national gemstone.",
-          "explanation": "The opal is Australia's national gemstone, for the whole nation rather than each state or territory."
+          "text": "Head of State.",
+          "explanation": "The glossary names one Head of State for Australia, the King or Queen of the United Kingdom, not one for each state."
         },
         {
           "id": "b",
-          "text": "national anthem.",
-          "explanation": "The booklet names 'Advance Australia Fair' as the one national anthem, not an anthem for each state or territory."
+          "text": "High Court of Australia.",
+          "explanation": "The High Court is a national institution in Canberra, not something each state and territory has."
         },
         {
           "id": "c",
@@ -1867,31 +1867,32 @@
       "part": 1,
       "isValues": false,
       "topic": "p1-national-anthem",
-      "section": "Australia's national anthem",
-      "prompt": "Australia's national anthem is sung at",
+      "section": "national anthem",
+      "prompt": "In Australia, a national anthem is a",
       "options": [
         {
           "id": "a",
-          "text": "major sporting events.",
-          "explanation": "Correct. The booklet says the anthem is sung on occasions of national importance, including at major sporting events."
+          "text": "national song.",
+          "explanation": "Correct. The glossary defines a national anthem as a national song."
         },
         {
           "id": "b",
-          "text": "every meeting, after the Acknowledgement of Country.",
-          "explanation": "The booklet says the anthem is sung on occasions of national importance, not at every meeting."
+          "text": "national flower.",
+          "explanation": "The national flower is the golden wattle, a plant emblem; the glossary defines a national anthem as a national song."
         },
         {
           "id": "c",
-          "text": "dawn services on Anzac Day only.",
-          "explanation": "The booklet says the anthem is sung on occasions of national importance, not only at Anzac Day services."
+          "text": "national flag.",
+          "explanation": "The national flag is blue, white and red; the glossary defines a national anthem as a national song."
         }
       ],
       "correctOptionId": "a",
-      "sourceFile": "part1-australia-and-its-people.md",
-      "sourceQuote": "It is sung on occasions of national importance, including at Australian citizenship ceremonies and major sporting events.",
-      "keyFact": "Australia's national anthem is sung on occasions of national importance, including major sporting events.",
+      "sourceFile": "glossary-testable-section.md",
+      "sourceQuote": "national song",
+      "sourceContext": "Australia's national anthem is 'Advance Australia Fair'.",
+      "keyFact": "The glossary defines a national anthem as a national song, and Australia's is 'Advance Australia Fair'.",
       "origin": "generated",
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

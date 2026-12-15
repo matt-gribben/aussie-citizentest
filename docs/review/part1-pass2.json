@@ -4,7 +4,7 @@
       "id": "p1a-039",
       "severity": "blocker",
       "issue": "Option c is defensible as also correct. The stem is 'In the first half of the 20th century, there were programs to encourage' and c is 'migrants from Europe after World War II.'. World War II ended inside the first half of the 20th century, and British migrants are themselves migrants from Europe. The booklet never says there were no programs for Europeans after the war; it only says a wave of non-British migration 'came'. A learner who knows the post-war assisted-migration schemes can defend c.",
-      "suggestedFix": "Replace c with an option the booklet rules out and that does not overlap the period or Europe, for example 'convicts to be transported from Great Britain.' (explanation: convicts were transported from 1788 because British jails could not hold the large number imprisoned; the 20th-century programs encouraged British migrants). Keep a and b. Keep the quote \"There were programs to actively encourage British migrants to settle here, and many did.\""
+      "suggestedFix": "Flip the item so that the period is the answer, which removes the overlap. For example: 'Programs to actively encourage British migrants to settle in Australia ran' with options 'in the first half of the 20th century.' (correct), 'during the gold rush of the 1850s.' and 'after the 1967 Referendum.'. Extend the quote within the same line: \"Throughout the first half of the 20th century, migration levels rose and fell. There were programs to actively encourage British migrants to settle here, and many did.\" If you keep the current stem, c must not mention Europe or any year after 1945."
     },
     {
       "id": "p1a-002",
@@ -43,6 +43,12 @@
       "suggestedFix": "Replace c with a completion that reads grammatically and that the booklet contradicts, for example 'show that English is the only language valued in Australia.'. Explanation: 'The booklet says other languages are also valued, including more than 100 distinct Aboriginal and Torres Strait Islander languages.' Avoid a 'Why should migrants learn English?' stem, because it would lightly reword official Q17."
     },
     {
+      "id": "p1a-017",
+      "severity": "fix",
+      "issue": "Two options eliminate each other. 'A Welcome to Country in English.' is a special case of 'A Welcome to Country.': if one were right, both would be. A test-wise learner discards both and is left with the key. This came from the first pass's own suggestion.",
+      "suggestedFix": "Replace c with a distinct practice, for example 'A smoking ceremony for the visitors.'. Explanation: 'A smoking ceremony is one of the forms a Welcome to Country can take, and a Welcome is performed by an Aboriginal or Torres Strait Islander custodian of the local region.'"
+    },
+    {
       "id": "p1a-019",
       "severity": "fix",
       "issue": "The overstatement from the first pass has moved, not gone. Option c 'A smoking ceremony performed by the Chair.' is explained as 'the Chair does not perform it'. The booklet never says a Chair cannot be a custodian. It says only that a Welcome is performed by an Aboriginal or Torres Strait Islander custodian of the local region.",
@@ -69,7 +75,7 @@
     {
       "id": "p1a-028",
       "severity": "fix",
-      "issue": "Duplicates p1a-002 in fact and angle. Both key 'the Aboriginal and Torres Strait Islander peoples' as the original or Indigenous people, against settler or convict distractors. The distractors ('Convicts who were sent on the First Fleet in 1788.' and 'Free settlers who came from Great Britain and Ireland.') are absurd as 'original inhabitants'. p1a-027 also keys the 'first inhabitants' line.",
+      "issue": "Absurd distractors. 'Who are the original inhabitants of the land in Australia?' is set against 'Convicts who were sent on the First Fleet in 1788.' and 'Free settlers who came from Great Britain and Ireland.', which no reader would take for original inhabitants. The fact is also heavily covered: p1a-002 keys the same peoples against settler and migrant distractors, and p1a-027 quotes 'Australia's first inhabitants are the Aboriginal and Torres Strait Islander peoples'. The item adds little.",
       "suggestedFix": "Re-angle to an untested Part 1 fact on the same topic, for example 'Indigenous cultures are' with options 'diverse and an important part of Australia's national identity.' (correct), 'one shared culture with a single language.' (wrong: the booklet says they are diverse and lists more than 100 distinct languages) and 'part of Australia's history but not its national identity.'. Quote: \"Indigenous cultures are diverse and an important part of Australia's national identity.\""
     },
     {
@@ -100,13 +106,13 @@
       "id": "p1a-046",
       "severity": "fix",
       "issue": "Duplicates p1a-024 in practice. Both key 25 April ('Anzac Day is commemorated on' / 'ANZAC landed at Gallipoli on') with the same distractor dates (26 January and 25 December). The untested parts of the same line, World War I and Turkiye, are left out.",
-      "suggestedFix": "Re-angle to an untested part of the line, for example 'In which country is Gallipoli, where the Australian and New Zealand Army Corps landed?' with options 'Türkiye.' (correct), 'New Zealand.' and 'Great Britain.'. Or 'During which war did the Australian and New Zealand Army Corps land at Gallipoli?' with 'World War I.' (correct), 'World War II.' (linked in the booklet to post-war migration) and a third war-shaped option. Quote: \"Anzac Day is named after the Australian and New Zealand Army Corps, which landed at Gallipoli in Türkiye during World War I on 25 April 1915.\""
+      "suggestedFix": "Re-angle to an untested part of the same line: 'In which country is Gallipoli, where the Australian and New Zealand Army Corps landed?' with options 'Türkiye.' (correct), 'New Zealand.' (the other nation in the corps' name) and 'Great Britain.' (where the First Fleet came from). Quote: \"Anzac Day is named after the Australian and New Zealand Army Corps, which landed at Gallipoli in Türkiye during World War I on 25 April 1915.\""
     },
     {
       "id": "p1a-047",
       "severity": "fix",
       "issue": "Effectively a two-option item. Option c 'The day of the First Fleet.' is not a day the booklet names. It is Australia Day under another description, so it duplicates option a. The question is also the reverse of official Q1.",
-      "suggestedFix": "Re-purpose it for the untested Australia Day fact (topic p1-australia-day): 'Which is the biggest annual public holiday in Australia?' with options 'Australia Day.' (correct), 'Anzac Day.' and 'New Year's Day.'. Quote: \"It is the biggest annual public holiday in Australia.\" If the Anzac topic count must stay, keep the stem and replace c with a third distinct day; do not use 'Remembrance Day', which would be defensible."
+      "suggestedFix": "The booklet names only two days, so use a completion stem on the untested Australia Day fact (topic p1-australia-day; the Anzac topic drops to 4, still above the minimum): 'Australia Day is' with options 'the biggest annual public holiday in Australia.' (correct), 'a solemn day to remember those who died in wars.' (Anzac Day) and 'the day the Australian Constitution came into effect.' (1 January 1901, Part 3). Quote: \"It is the biggest annual public holiday in Australia.\" Do not use 'Remembrance Day' as a distractor anywhere: it would be defensible."
     },
     {
       "id": "p1b-004",
@@ -175,6 +181,12 @@
       "suggestedFix": "Extend the quote within the same line: \"The Northern Territory has a tropical environment in the north of the state and dry red desert in the south. Darwin is the capital city.\" The 'state' quirk is allowed inside a quote; keep it out of the question's own text."
     },
     {
+      "id": "p1b-034",
+      "severity": "fix",
+      "issue": "The same padded label flagged in p1b-004, -006 and -007: 'Tasmania, the smallest state.' (29 chars) is set against the bare key 'Victoria.' (9). If the labels are stripped elsewhere and kept here, the bank is inconsistent and the bare key stands out.",
+      "suggestedFix": "Use bare options: 'Victoria.', 'Tasmania.' and 'South Australia.'. Keep the 'Tasmania is the smallest state but not on the mainland' point in Tasmania's explanation."
+    },
+    {
       "id": "p1b-036",
       "severity": "fix",
       "issue": "The sourceQuote 'The Torres Strait Islands lie to the north of the state and the world-famous Great Barrier Reef runs along its eastern coast.' never names Queensland, which is the keyed answer.",
@@ -187,16 +199,10 @@
       "suggestedFix": "Use bare options: 'Western Australia.', 'Tasmania.' and 'Victoria.'. Extend the quote within the same line: \"Western Australia is the largest state. Perth is the capital city of Western Australia. The east of the state is mostly desert, while the south-west is a rich agricultural and wine-growing area. The state is home to many large mining projects.\" The item is recall, so set the difficulty to 1 or 2."
     },
     {
-      "id": "p1b-043",
-      "severity": "fix",
-      "issue": "The sourceQuote 'dry red desert in the south.' is a lower-case sentence fragment that never names the Northern Territory, so it does not prove the key.",
-      "suggestedFix": "Use the full sentence: \"The Northern Territory has a tropical environment in the north of the state and dry red desert in the south.\" Keep 'state' only inside the quote."
-    },
-    {
       "id": "p1b-044",
       "severity": "fix",
-      "issue": "Two problems. a 'the Great Barrier Reef, along the Queensland coast.' says outright that it is not in the ACT. The sourceQuote 'It is home to the nation's capital city, Canberra.' never names the ACT.",
-      "suggestedFix": "Change a to 'the Great Barrier Reef.'. Extend the quote within the same line: \"The Australian Capital Territory is located between Sydney and Melbourne. It is home to the nation's capital city, Canberra.\""
+      "issue": "Option a 'the Great Barrier Reef, along the Queensland coast.' says outright that it is not in the ACT. With c 'the Torres Strait Islands.' also clearly elsewhere, the key wins by elimination.",
+      "suggestedFix": "Change a to 'the Great Barrier Reef.'. Better still, replace both distractors with ACT-confusable options, for example 'the Northern Territory's capital, Darwin.' and 'the nation's largest city, Sydney.' (the booklet says Sydney is the nation's largest city and Darwin is the NT capital)."
     },
     {
       "id": "p1b-045",
@@ -220,7 +226,7 @@
       "id": "p1b-054",
       "severity": "fix",
       "issue": "Absurd distractor. 'The Commonwealth Coat of Arms represents the Torres Strait Islands.' has no basis that would make a learner choose it, which leaves a two-way choice. The key 'our national unity.' is also the shortest option.",
-      "suggestedFix": "Replace b with a booklet meaning from another symbol, for example 'the earth, which has ceremonial significance.' (red on the Aboriginal flag). Do not use 'the six states and federation.', which is defensible because the shield is part of the Coat of Arms."
+      "suggestedFix": "Replace b with a plausible meaning the booklet assigns elsewhere, for example 'the Aboriginal and Torres Strait Islander peoples.' (explanation: they are represented on their own flags, black on the Aboriginal flag and the black lines on the Torres Strait Islander Flag; the Coat of Arms represents our national unity). Do not use 'the six states and federation.', which is defensible because the shield is part of the Coat of Arms, or 'Australia's native animals and plants.', which is arguable from the kangaroo, emu and wattle."
     },
     {
       "id": "p1b-055",

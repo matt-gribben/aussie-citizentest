@@ -1589,6 +1589,68 @@
       "keyFact": "A court is a place where legal cases are heard by a judge or magistrate.",
       "origin": "generated",
       "difficulty": 1
+    },
+    {
+      "id": "p3b-052",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parliament-houses",
+      "section": "The Senate",
+      "sourceFile": "part3-government-and-the-law.md",
+      "origin": "generated",
+      "prompt": "How many senators are there in total in the Senate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "76.",
+          "explanation": "Correct. The booklet says there is a total of 76 senators in the Senate."
+        },
+        {
+          "id": "b",
+          "text": "12.",
+          "explanation": "12 is the number of senators each state elects, not the total number of senators."
+        },
+        {
+          "id": "c",
+          "text": "Over 150.",
+          "explanation": "Over 150 is the number of members in the House of Representatives. The Senate has a total of 76 senators."
+        }
+      ],
+      "correctOptionId": "a",
+      "sourceQuote": "There is a total of 76 senators.",
+      "keyFact": "There are 76 senators in total: 12 from each state and 2 each from the ACT and the NT.",
+      "difficulty": 1
+    },
+    {
+      "id": "p3b-053",
+      "part": 3,
+      "isValues": false,
+      "topic": "p3-parliament-houses",
+      "section": "The Senate",
+      "sourceFile": "part3-government-and-the-law.md",
+      "origin": "generated",
+      "prompt": "How many senators do the ACT and the Northern Territory each elect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12.",
+          "explanation": "12 is the number of senators each state elects. The ACT and the Northern Territory elect two senators each."
+        },
+        {
+          "id": "b",
+          "text": "Two.",
+          "explanation": "Correct. The booklet says the Australian Capital Territory and Northern Territory elect two senators each."
+        },
+        {
+          "id": "c",
+          "text": "Six.",
+          "explanation": "The booklet says the Australian Capital Territory and Northern Territory elect two senators each, not six."
+        }
+      ],
+      "correctOptionId": "b",
+      "sourceQuote": "Each state elects 12 senators, and the Australian Capital Territory and Northern Territory elect two senators each.",
+      "keyFact": "The ACT and the Northern Territory elect two senators each; each state elects 12.",
+      "difficulty": 2
     }
   ]
 }

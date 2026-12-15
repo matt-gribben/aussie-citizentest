@@ -406,6 +406,32 @@ export function validateQuestion(q, ctx) {
     err('E_CORRECT_ID', `correctOptionId must be a, b or c, found ${show(q.correctOptionId)}`)
   }
 
+  // E_KEY_EXPLANATION_MISMATCH: by convention only the correct option's explanation starts with "Correct".
+  if (options && typeof q.correctOptionId === 'string') {
+    const startsCorrect = (text) => /^\s*Correct\b/.test(text)
+    const keyNotCorrect = []
+    const wrongSaysCorrect = []
+    for (const o of options) {
+      if (!isObject(o) || typeof o.id !== 'string' || typeof o.explanation !== 'string') continue
+      if (o.id === q.correctOptionId) {
+        if (!startsCorrect(o.explanation)) keyNotCorrect.push(o.id)
+      } else if (startsCorrect(o.explanation)) {
+        wrongSaysCorrect.push(o.id)
+      }
+    }
+    const parts = []
+    if (keyNotCorrect.length > 0) {
+      parts.push(`the correct option "${keyNotCorrect.join('", "')}" has an explanation that does not start with "Correct."`)
+    }
+    if (wrongSaysCorrect.length > 0) {
+      const many = wrongSaysCorrect.length > 1
+      parts.push(`wrong option${many ? 's' : ''} "${wrongSaysCorrect.join('", "')}" ${many ? 'have explanations that start' : 'has an explanation that starts'} with "Correct."`)
+    }
+    if (parts.length > 0) {
+      err('E_KEY_EXPLANATION_MISMATCH', `key and explanations disagree: ${parts.join('; ')}; correctOptionId is ${q.correctOptionId}`)
+    }
+  }
+
   // E_BANNED_PHRASE: prompt and option texts.
   const bannedCandidates = [['prompt', q.prompt]]
   options?.forEach((o, i) => bannedCandidates.push([`option ${i + 1} text`, isObject(o) ? o.text : undefined]))

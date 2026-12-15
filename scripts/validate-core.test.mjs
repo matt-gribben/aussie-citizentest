@@ -159,6 +159,29 @@ describe('validateQuestion', () => {
     expectCode(validateQuestion(withQ({ correctOptionId: 'd' }), ctx), 'E_CORRECT_ID')
   })
 
+  it('E_KEY_EXPLANATION_MISMATCH: a valid question has no key/explanation mismatch', () => {
+    expect(codes(validateQuestion(VALID, ctx))).not.toContain('E_KEY_EXPLANATION_MISMATCH')
+  })
+
+  it('E_KEY_EXPLANATION_MISMATCH: key on b while a\'s explanation says "Correct." names both options', () => {
+    const issues = validateQuestion(withQ({ correctOptionId: 'b' }), ctx)
+    const found = issues.find((i) => i.code === 'E_KEY_EXPLANATION_MISMATCH')
+    expect(found).toBeDefined()
+    expect(found.level).toBe('error')
+    expect(found.message).toContain('"a"')
+    expect(found.message).toContain('"b"')
+  })
+
+  it('E_KEY_EXPLANATION_MISMATCH: two "Correct." explanations name the wrong option', () => {
+    const options = structuredClone(VALID.options)
+    options[1].explanation = 'Correct. Two senators each are elected by the ACT and the NT, not by each state.'
+    const issues = validateQuestion(withQ({ options }), ctx)
+    const found = issues.find((i) => i.code === 'E_KEY_EXPLANATION_MISMATCH')
+    expect(found).toBeDefined()
+    expect(found.message).toContain('"b"')
+    expect(found.message).not.toContain('"c"')
+  })
+
   it('E_BANNED_PHRASE: "option A" in the prompt', () => {
     expectCode(validateQuestion(withQ({ prompt: 'Pick option A: how many senators does each state elect?' }), ctx), 'E_BANNED_PHRASE')
   })

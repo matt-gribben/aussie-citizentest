@@ -10,6 +10,10 @@ npm run dev          # http://localhost:5173
 npm run build        # static site in dist/ (host anywhere; uses hash routing)
 ```
 
+## Deploy
+
+Every push to `main` runs the tests, validates the question bank, builds, and publishes `dist/` to GitHub Pages via `.github/workflows/deploy.yml`. Live site: https://matt-gribben.github.io/aussie-citizentest/
+
 ## Checks
 
 ```bash
